@@ -1022,6 +1022,7 @@ textarea.qa{font-family:var(--f-disp);font-size:19px;line-height:1.45;text-align
 .tlw>div.cur i{background:var(--les)}
 .tlw>div b{font-size:13px;color:var(--ink)}
 .tlw s{position:absolute;left:0;right:0;border-top:2px dashed color-mix(in srgb,var(--wrn) 70%,transparent);text-decoration:none}
+.seg.tps button{display:flex;flex-direction:column;gap:2px;padding:8px 4px}.seg.tps button small{font-size:11px;font-weight:500;line-height:1.3;opacity:.85}
 .okc,.tlf b.okc{color:var(--ok)}.badc,.tlf b.badc{color:var(--bad)}
 .tlplan{display:flex;flex-direction:column;margin-top:8px}
 .tlpw{display:grid;grid-template-columns:86px 1fr;gap:12px;border-top:1px solid var(--line);padding:10px 0}
@@ -6908,8 +6909,11 @@ function pTline(){
       return '<div class="tlpw'+(j===0?' cur':'')+'"><span class="d">'+(j===0?'Bu hafta':trShort(W0.w))+'</span><div>'+W0.it.map(function(g){var p=tlTopicP(g[0]);
         return '<button data-act="topic" data-id="'+g[0]+'" class="'+(p>0?'on':'')+'"><b lang="de">'+esc(g[2])+'</b><span>'+g[1]+(p>0?' · '+(p>=2/3?'Uygula geçildi':'Öğren geçildi'):gpeek(g[0]).last?' · başlandı':'')+'</span></button>';}).join('')+(W0.it.length?'':'<span class="small muted">Yeni konu yok</span>')+'</div></div>';}).join('')+
     '<div class="tlpw"><span class="d">Sonra</span><div><span class="small muted">Pekiştirme, ara sınavlar ve deneme sınavları; sınava kadar karışık tekrar.</span></div></div></div></div>';
-  b+='<div class="card"><div class="eyebrow">Ayar</div><div class="lb" style="margin-top:8px">Haftada yeni konu</div><div class="seg">'+[2,3,4].map(function(n){return '<button class="'+(L.tpw===n?'on':'')+'" data-act="tpw" data-v="'+n+'">'+n+'</button>';}).join('')+'</div>'+
-    '<p class="note" style="margin-top:6px">3 konu: bütün konular yaklaşık 15-16 haftada biter; günde ortalama 35-45 dakika.</p>'+
+  /* tempo seçenekleri: bitiş tarihi ve günlük süre (uygulamanın adım süreleriyle: bir konunun dersleri ~76 dk, tekrarları ~50 dk, tablo bloğu günde ~12 dk; haftada 7 gün) */
+  var tmin=function(n){return Math.round((n*76+n*50)/7+12);},tend=function(n){return L.rem>0.01?addD(t,Math.round(L.rem/n*7)):null;};
+  b+='<div class="card"><div class="eyebrow">Ayar</div><div class="lb" style="margin-top:8px">Haftada yeni konu</div><div class="seg tps">'+[2,3,4].map(function(n){var e=tend(n),ok=!ex||!e||dd(e,ex)>=42;
+      return '<button class="'+(L.tpw===n?'on':'')+'" data-act="tpw" data-v="'+n+'"><b>'+n+'</b><small>'+(e?'biter ~'+trShort(e)+' '+e.slice(0,4):'')+'<br>günde ~'+tmin(n)+' dk'+(ex&&e&&!ok?' · sınava sıkışık':'')+'</small></button>';}).join('')+'</div>'+
+    '<p class="note" style="margin-top:6px">Süreler tablo, konu ve konu tekrarları dahil, haftada 7 gün çalışırsan ortalama; 5 gün çalışırsan ×1,4. Kelime çalışması ayrı (günde 10-15 dk önerilir). Bitiş = bütün konular öğrenildi; sonra sınava kadar tekrar ve deneme sınavları.</p>'+
     '<div class="lb" style="margin-top:10px">Sınav tarihi</div><input class="inp" type="date" data-in="exam" value="'+esc(ex||'')+'"></div>';
   return {t:'Zaman çizelgesi',b:b};
 }
