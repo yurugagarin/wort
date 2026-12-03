@@ -1022,6 +1022,7 @@ textarea.qa{font-family:var(--f-disp);font-size:19px;line-height:1.45;text-align
 .tlw>div.cur i{background:var(--les)}
 .tlw>div b{font-size:13px;color:var(--ink)}
 .tlw s{position:absolute;left:0;right:0;border-top:2px dashed color-mix(in srgb,var(--wrn) 70%,transparent);text-decoration:none}
+.okc,.tlf b.okc{color:var(--ok)}.badc,.tlf b.badc{color:var(--bad)}
 .tlplan{display:flex;flex-direction:column;margin-top:8px}
 .tlpw{display:grid;grid-template-columns:86px 1fr;gap:12px;border-top:1px solid var(--line);padding:10px 0}
 .tlpw:first-child{border-top:0}
@@ -6741,7 +6742,7 @@ function pKmap(){
 var KPACT={};
 var MAXK={tab:25,konu:50,tek:25},KPK={ez:'tab',gram:'konu',grv:'tek'};
 function kpOn(){return !!S.kp0;}
-function kpStart(){if(S.kp0)return;var t=today();S.kp0=t;
+function kpStart(){try{tlSnap();}catch(e){}if(S.kp0)return;var t=today();S.kp0=t;
   /* eski konulara başlangıç günü: ilk aşamanın tarihi (yeniden başlananlarda önceki kayıt) */
   G.forEach(function(g){var x=S.gx[g[0]];if(!x||x.s0)return;var v=[];[x.stg||{},(x.prev&&x.prev.stg)||{}].forEach(function(o){for(var k in o)if(/^\d{4}-\d\d-\d\d$/.test(String(o[k])))v.push(o[k]);});if(v.length)x.s0=v.sort()[0];});
   S.kpn0=tlProg();var d=day();d.kp=1;save();}
@@ -6762,7 +6763,7 @@ function kpDay(){var d=day();if(!S.kp0)return d;if(!d.kp)d.kp=1;
   if(!d.kRl||L.length!==n0){d.kRl=L;save();}
   return d;}
 /* açık öğrenme adımı kalmadıysa (Üret yarın açılacak, haftalık yeni konu sınırı doldu) konu bloğu yapılan kadarla tamam */
-function kpSync(){var d=kpDay(),nx=kpNextLearn(),n=d.kls||0;if(!nx){if(d.kcap!==n){d.kcap=n;save();}}else if(d.kcap!=null){delete d.kcap;save();}return d;}
+function kpSync(){try{tlSnap();}catch(e){}var d=kpDay(),nx=kpNextLearn(),n=d.kls||0;if(!nx){if(d.kcap!==n){d.kcap=n;save();}}else if(d.kcap!=null){delete d.kcap;save();}return d;}
 /* ---- deneme sayılır (25 Kasım) ----
    Bir aşamayı (Öğren testi, Uygula, Tekrar, Pekiştir, tablo adımları) sonuna kadar yaptıysan bugünkü görevin yapılmış sayılır.
    Geçtiysen tam puan; geçemediysen puan doğruluğun oranında kırılır (en az %40, en çok %80). Geçilemeyen aşama bugün
@@ -6850,21 +6851,37 @@ function tlProg(){return G.reduce(function(s,g){return s+tlTopicP(g[0]);},0);}
 function tlRate(){var t=today(),n=0,e0=t;G.forEach(function(g){var u=gpeek(g[0]).stg;u=u&&u.uret;if(u&&/^\d{4}/.test(u)&&dd(u,t)<28){n++;if(u<e0)e0=u;}});
   var st=S.start&&S.start<e0?S.start:e0,days=dd(st,t)+1;if(days<14)return -1;  /* iki haftadan az veri: tahmin plan temposuyla */
   return n/Math.min(4,days/7);}
+/* gerçek hız: günlük ilerleme kaydından (S.tlh, kısmi ilerleme: Öğren 1/3, Uygula 2/3, Üret 1) son 4 hafta; kayıt yoksa plan
+   başladığından beri (S.kp0, S.kpn0). 7 günden az veri varsa gerçek hız yok sayılır ve bu AÇIKÇA yazılır (plan hızı ayrı gösterilir). */
+function tlSnap(){var t=today(),P=Math.round(tlProg()*100)/100;S.tlh=S.tlh||{};if(S.tlh[t]!==P){S.tlh[t]=P;var ks=Object.keys(S.tlh).sort();while(ks.length>70)delete S.tlh[ks.shift()];}}
+function tlPace(){var t=today(),P=tlProg(),H=S.tlh||{},ks=Object.keys(H).sort(),from=null,P0=null,i;
+  var lim=addD(t,-28);for(i=0;i<ks.length;i++)if(ks[i]>=lim&&ks[i]<t){from=ks[i];P0=H[ks[i]];break;}
+  if(S.kp0&&S.kp0>=lim&&(!from||S.kp0<from)){from=S.kp0;P0=S.kpn0||0;}
+  if(!from){if(!S.kp0)return {r:-1,days:0};from=lim;P0=null;}
+  var days=dd(from,t);if(days<7||P0==null)return {r:-1,days:days};
+  return {r:Math.max(0,(P-P0)/(days/7)),days:days};}
 function tlPlan(){
-  var t=today(),tpw=S.set.tpw||3,real=tlRate(),r=real>=0.5?real:tpw,n=G.filter(function(g){return tlLearned(g[0]);}).length,P=tlProg(),cum=0;
+  var t=today(),tpw=S.set.tpw||3,pc=tlPace(),real=pc.r,r=real>=0.2?real:tpw,n=G.filter(function(g){return tlLearned(g[0]);}).length,P=tlProg(),cum=0;
   var bands=BANDS.map(function(b){var gs=G.filter(function(g){return g[1]===b;});return {b:b,n:gs.length,ok:gs.filter(function(g){return tlLearned(g[0]);}).length,p:gs.reduce(function(s,g){return s+tlTopicP(g[0]);},0)};});
   bands.forEach(function(B){cum+=B.n-B.p;B.end=B.ok>=B.n?null:addD(t,Math.max(1,Math.round(cum/r*7)));});
   var ahead=null;if(S.kp0){var w=dd(S.kp0,t)/7,exp=Math.min(G.length,(S.kpn0||0)+tpw*w);ahead=Math.round((P-exp)/tpw*7);}
-  return {n:n,P:P,rem:G.length-P,real:real,r:r,tpw:tpw,bands:bands,end:G.length-P>0.01?addD(t,Math.max(1,Math.round((G.length-P)/r*7))):null,ahead:ahead};}
-function tlAheadTxt(a){if(a==null)return '';if(Math.abs(a)<=2)return 'Plana göre zamanında';return 'Plana göre '+Math.abs(a)+' gün '+(a>0?'öndesin':'geridesin');}
+  var end=G.length-P>0.01?addD(t,Math.max(1,Math.round((G.length-P)/r*7))):null,endPlan=G.length-P>0.01?addD(t,Math.max(1,Math.round((G.length-P)/tpw*7))):null,
+    ex=S.set.exam,exGap=ex&&end?dd(end,addD(ex,-42)):null;  /* sınavdan önce ~6 hafta tekrar ve deneme sınavı payı */
+  return {n:n,P:P,rem:G.length-P,real:real,src:real>=0.2?'real':'plan',days:pc.days,r:r,tpw:tpw,bands:bands,end:end,endPlan:endPlan,exGap:exGap,ahead:ahead};}
+function tlNum(x){return String(Math.round(x*10)/10).replace('.',',');}
+function tlSpan(d){var a=Math.abs(d);return a>=60?Math.round(a/30)+' ay':a>=14?Math.round(a/7)+' hafta':a+' gün';}
+function tlExTxt(L){var ex=S.set.exam;if(L.exGap==null||!ex||!L.end)return '';var d2=dd(L.end,ex),who=L.src==='real'?'senin hızınla':'haftada '+L.tpw+' giderse';
+  return d2>=42?'yetişir: '+who+' konular sınavdan '+tlSpan(d2)+' önce biter':d2>=0?'sıkışık: '+who+' konular sınavdan '+tlSpan(d2)+' önce biter, tekrara az zaman kalır':'yetişmez: '+who+' konular sınavdan '+tlSpan(d2)+' sonra biter';}
+function tlAheadTxt(a){if(a==null)return '';var tp=S.set.tpw||3;if(Math.abs(a)<=2)return 'Haftada '+tp+' hedefine göre zamanında';return 'Haftada '+tp+' hedefinin '+Math.abs(a)+' gün '+(a>0?'önündesin':'gerisindesin');}
 function tlStrip(){
   var L=tlPlan(),wn=weekNewN(),ex=S.set.exam;
   var segs=L.bands.map(function(B){var w=B.n/G.length*100;return '<div class="tls" style="flex:'+B.n+'"><div class="tlb"><i style="width:'+Math.round(B.p/B.n*100)+'%"></i></div><div class="tll"><b>'+B.b+'</b><span>'+B.ok+' / '+B.n+(B.ok>=B.n?' ✓':B.end?' · ~'+trShort(B.end):'')+'</span></div></div>';}).join('');
   return '<button class="card tlc" data-act="tline"><div class="row"><div class="eyebrow">B1 yolu · haftada '+L.tpw+' yeni konu</div><div class="sp"></div>'+
     (L.ahead!=null?'<span class="tlst '+(L.ahead<-2?'bad':L.ahead>2?'ok':'')+'">'+esc(tlAheadTxt(L.ahead))+'</span>':'')+'<span class="chev">›</span></div>'+
     '<div class="tlr">'+segs+'</div>'+
-    '<div class="tlf"><span>Öğrenilen konu: <b>'+L.n+' / '+G.length+'</b></span><span>Bu hafta: <b>'+wn+' / '+L.tpw+'</b> yeni konu</span><span>'+(L.end?'Bu hızla son konu: <b>'+trDate(L.end)+'</b>':'Bütün konular öğrenildi')+'</span>'+
-    (ex?'<span>Sınav: <b>'+trDate(ex)+'</b> · '+Math.max(0,dd(today(),ex))+' gün</span>':'<span class="mut">Sınav tarihi yok</span>')+'</div></button>';
+    '<div class="tlf"><span>Öğrenilen konu: <b>'+L.n+' / '+G.length+'</b></span><span>Bu hafta: <b>'+wn+' / '+L.tpw+'</b> yeni konu</span>'+
+    (!L.end?'<span>Bütün konular öğrenildi</span>':L.src==='real'?'<span>Senin hızınla (haftada '+tlNum(L.real)+' konu) son konu: <b>'+trDate(L.end)+'</b></span>':'<span>Haftada '+L.tpw+' giderse son konu: <b>'+trDate(L.end)+'</b> <i class="mut">(gerçek hızın 7 günlük veriden sonra)</i></span>')+
+    (ex?'<span>Sınav: <b>'+trDate(ex)+'</b> · '+Math.max(0,dd(today(),ex))+' gün'+(L.exGap!=null?' · <b class="'+(L.exGap>=0?'okc':'badc')+'">'+esc(tlExTxt(L))+'</b>':'')+'</span>':'<span class="mut">Sınav tarihi yok</span>')+'</div></button>';
 }
 KPACT.tline=function(){openPage({kind:'tline'});};
 KPACT.tpw=function(b){S.set.tpw=+b.dataset.v;touch('set');save();toast('Tempo: haftada '+S.set.tpw+' yeni konu');if(X)drawPage();else render();};
@@ -6872,12 +6889,12 @@ function tlWeeks(n){var m=monday(today()),out=[];for(var i=n-1;i>=0;i--){var w0=
     G.forEach(function(g){var u=gpeek(g[0]).stg;u=u&&u.uret;if(u&&/^\d{4}/.test(u)&&u>=w0&&u<=w1)c++;});out.push({w:w0,n:c});}return out;}
 function pTline(){
   var L=tlPlan(),t=today(),ex=S.set.exam,W=tlWeeks(8),mx=Math.max(L.tpw,1,Math.max.apply(null,W.map(function(w){return w.n;})));
-  var b='<div><div class="eyebrow">Zaman çizelgesi</div><h1>B1 yolun</h1><p class="muted" style="margin-top:4px">A1\'i bildiğin için A2.1\'den başlıyoruz: 46 konu, sonra sınav hazırlığı. Tahmin son 4 haftadaki gerçek tempona göre; daha az veri varsa plan temposuna göre.</p></div>';
+  var b='<div><div class="eyebrow">Zaman çizelgesi</div><h1>B1 yolun</h1><p class="muted" style="margin-top:4px">A1\'i bildiğin için A2.1\'den başlıyoruz: 46 konu, sonra ~6 hafta sınav hazırlığı. Tarihler senin gerçek hızınla (son 4 hafta, yarım konular da sayılır); 7 günden az veri varsa haftada '+L.tpw+' hedefiyle ve öyle yazar. "Geride/önde" haftalık hedefe göredir; sınava yetişip yetişmediğin ayrıca yazar.</p></div>';
   b+='<div class="tlk">'+
     '<div class="card"><span class="eyebrow">Öğrenilen konu</span><b class="num">'+L.n+'<small> / '+G.length+'</small></b><span class="small muted">Üret\'i geçilen konu</span></div>'+
-    '<div class="card"><span class="eyebrow">Tempo · son 4 hafta</span><b class="num">'+(L.real<0?'—':String(Math.round(L.real*10)/10).replace('.',','))+'<small> / hafta</small></b><span class="small muted">'+(L.real<0?'2 haftalık veri birikince · ':'')+'plan: '+L.tpw+' / hafta</span></div>'+
-    '<div class="card"><span class="eyebrow">Son konu</span><b class="num" style="font-size:22px">'+(L.end?trDate(L.end):'tamam')+'</b><span class="small muted">'+esc(tlAheadTxt(L.ahead))+'</span></div>'+
-    '<div class="card"><span class="eyebrow">Sınav</span><b class="num" style="font-size:22px">'+(ex?trDate(ex):'—')+'</b><span class="small muted">'+(ex?Math.max(0,dd(t,ex))+' gün kaldı':'tarih yok')+'</span></div></div>';
+    '<div class="card"><span class="eyebrow">Senin hızın</span><b class="num">'+(L.src==='real'?tlNum(L.real):'—')+'<small> konu / hafta</small></b><span class="small muted">'+(L.src==='real'?'son '+Math.min(28,L.days)+' günün ilerlemesi (yarım konular da sayılır) · hedef '+L.tpw:'7 günlük veri birikince hesaplanır · hedef '+L.tpw+' / hafta')+'</span></div>'+
+    '<div class="card"><span class="eyebrow">Son konu</span><b class="num" style="font-size:22px">'+(L.end?trDate(L.end):'tamam')+'</b><span class="small muted">'+(L.end?(L.src==='real'?'senin hızınla':'haftada '+L.tpw+' giderse')+(L.src==='real'&&L.endPlan?' · haftada '+L.tpw+' giderse '+trDate(L.endPlan):''):'')+(L.ahead!=null?' · '+esc(tlAheadTxt(L.ahead)):'')+'</span></div>'+
+    '<div class="card"><span class="eyebrow">Sınav</span><b class="num" style="font-size:22px">'+(ex?trDate(ex):'—')+'</b><span class="small muted">'+(ex?Math.max(0,dd(t,ex))+' gün kaldı'+(L.exGap!=null?' · '+esc(tlExTxt(L)):''):'tarih yok')+'</span></div></div>';
   b+='<div class="card"><div class="eyebrow">Seviyeler</div><div class="tlr big">'+L.bands.map(function(B){return '<div class="tls" style="flex:'+B.n+'"><div class="tlb"><i style="width:'+Math.round(B.p/B.n*100)+'%"></i></div><div class="tll"><b>'+B.b+'</b><span>'+B.ok+' / '+B.n+(B.ok>=B.n?' · tamam':B.end?' · ~'+trDate(B.end):'')+'</span>'+(EXB[B.b]?'<button class="link" data-act="exopen" data-id="'+EXB[B.b]+'">Ara sınav</button>':'')+'</div></div>';}).join('')+'</div></div>';
   b+='<div class="card"><div class="row"><div class="eyebrow">Haftalık · öğrenilen konu</div><div class="sp"></div><span class="small muted">çizgi: hedef '+L.tpw+'</span></div><div class="tlw">'+
     W.map(function(w,i){return '<div class="'+(i===W.length-1?'cur':'')+'"><b class="num">'+w.n+'</b><i style="height:'+Math.round(w.n/mx*100)+'%"></i><span>'+trShort(w.w)+'</span></div>';}).join('')+
@@ -11822,6 +11839,7 @@ function mergeS(L,R){
   if(L.kp0||R.kp0){var k0=[L.kp0,R.kp0].filter(Boolean).sort()[0];M.kp0=k0;M.kpn0=k0===L.kp0?L.kpn0:R.kpn0;}
   var qr={};(L.qrep||[]).concat(R.qrep||[]).forEach(function(r){if(r&&r.id&&(!qr[r.id]||r.off))qr[r.id]=cp(r);});M.qrep=Object.keys(qr).map(function(k){return qr[k];}).slice(-200);
   M.ezk=cp(L.ezk||{});for(id in (R.ezk||{})){M.ezk[id]=M.ezk[id]||{};for(var rk in R.ezk[id]){var ea=M.ezk[id][rk],eb=R.ezk[id][rk],da=String(ea||'').replace('-',''),db=String(eb||'').replace('-','');if(ea==null||db>da||(db===da&&String(eb).charAt(0)!=='-'))M.ezk[id][rk]=eb;}}
+  M.tlh=cp(L.tlh||{});for(id in (R.tlh||{}))M.tlh[id]=Math.max(M.tlh[id]||0,R.tlh[id]);
   M.pek=cp(L.pek||{});for(id in (R.pek||{})){var pa=M.pek[id],pb=R.pek[id];if(!pa||(pb.u||0)>(pa.u||0))M.pek[id]=cp(pb);}
   M.ez=M.ez||{};for(id in (R.ez||{})){var x=M.ez[id],y=R.ez[id];if(!x){M.ez[id]=cp(y);continue;}
     var eb=cp(((y.n||0)>(x.n||0)||((y.n||0)===(x.n||0)&&(y.last||'')>(x.last||'')))?y:x);
