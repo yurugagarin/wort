@@ -3540,6 +3540,10 @@ function migrate(s){
      yanlış dondurulmuş puanı silinir, puan o günün kendi kuralıyla yeniden hesaplanır */
   if(!s.scfix){for(k in s.days){var d8=s.days[k];if(d8&&d8.sc0!=null&&(d8.kp||d8.gv!=null||d8.rs!=null||d8.rcap!=null||d8.wb||d8.rt)){delete d8.sc0;delete d8.mn0;}}s.scfix=1;}
   /* kontrol listesi: basamak 2'ye çıkan kart boşluk/yazma sorusunu, 3'e çıkan yazma sorusunu en az bir kez geçmiştir */
+  /* konu cümlesi kartları ("Cümleyi kur") kelime destesinden silinir; başka cihazdan gelse de her açılışta */
+  for(k in s.srs)if(k.indexOf('gs:')===0)delete s.srs[k];
+  if(s.gwq)s.gwq=s.gwq.filter(function(x){return String(x).indexOf('gs:')!==0;});
+  s.gs1=1;
   if(!s.ck1){for(k in s.srs){var q9=s.srs[k];if(!q9||q9.st==null||q9.ck)continue;if(q9.st>=2){q9.ck={c:1};if(q9.st>=3)q9.ck.w=1;}}s.ck1=1;}
   /* tur 2: seviye testinin işaretleri sıfırlanır; bütün konular baştan */
   if(!s.gs1&&typeof GBY!=='undefined'){var td0=today();for(k in s.gx){var g0=s.gx[k];if(g0&&g0.stg&&g0.stg.kur&&g0.stg.kur!=='test'&&GBY[k])GBY[k][4].slice(0,3).forEach(function(_,i){var kk='gs:'+k+':'+i;if(!s.srs[kk])s.srs[kk]={i:0,e:2.5,n:0,d:td0,a:td0,st:0,nw:1,u:Date.now()};});}s.gs1=1;}
@@ -6150,7 +6154,8 @@ function tstat(id){var x=gpeek(id);if(x.known||(stgAll(id)&&nRv(id)>=2&&!x.lapse
 function pct(p){return Math.round(p*100);}
 function tdue(id){var x=gpeek(id);return !!(stgAll(id)&&!x.known&&x.due&&x.due<=today());}
 /* konunun sıradaki adımı: {k: aşama ya da 'rv', wait: açılacağı gün} */
-function gsAdd(id){var g=GBY[id];if(!g)return;var t=today();g[4].slice(0,3).forEach(function(_,i){var k='gs:'+id+':'+i;if(!S.srs[k]&&!isBan(k))S.srs[k]={i:0,e:2.5,n:0,d:addD(t,2),a:t,st:0,nw:1,u:Date.now()};});}
+function gsAdd(id){return;  /* 3 Aralık: konu cümleleri kelime tekrarına girmez (cümle kurma konu çalışmasında) */
+  var g=GBY[id];if(!g)return;var t=today();g[4].slice(0,3).forEach(function(_,i){var k='gs:'+id+':'+i;if(!S.srs[k]&&!isBan(k))S.srs[k]={i:0,e:2.5,n:0,d:addD(t,2),a:t,st:0,nw:1,u:Date.now()};});}
 /* Konu temposu: günde S.set.tps (2) konu adımı. Adım = Tanı, Kur, Üret ya da tekrarı geçmek; Anla, Tanı'nın ön okumasıdır.
    Sıra: öncelikli konu → tekrar zamanı gelen → öğrenmekte olduğun konunun sıradaki aşaması (bugün adım atılmamış konu önce) →
    yeni konu (aynı anda en çok GLIM konu öğrenilir; tekrar bekleyen konular yeni konuyu engellemez) → aynı konunun bir sonraki aşaması. */
@@ -7181,7 +7186,7 @@ function buildQueue(){
 /* Yeni kelimenin aynı gün alıştırması: önce tek biçimde tanışma (tahmin + kart), bütün yeni kelimeler bitince sırayla
    Türkçesini sor (Almancasını görüp anlamını seç) → Almancasını sor (Türkçesinden seç) → cümle içinde (boşluk).
    Alıştırma takvimi değiştirmez ve puana girmez: ilk gerçek tekrar yine yarın. İlerleme gün kaydında: d.pr[id] = sıradaki adım. */
-function prSteps(id){var c=card(id);if(!c||id.indexOf('gs:')===0)return [];if(c.kalip||isPhrase(c)||/[…\/+]/.test(c.w))return ['de2tr','tr2de'];return clozeOf(c)?['de2tr','tr2de','cloze']:['de2tr','tr2de'];}
+function prSteps(id){var c=card(id);if(!c||id.indexOf('gs:')===0)return [];if(c.kalip||isPhrase(c)||/[…\/+]/.test(c.w))return ['de2tr','tr2de'];return ['de2tr','tr2de','write'];}
 function prLeft(id){var pr=day().pr;if(!pr||pr[id]==null||W.hard)return 0;return Math.max(0,prSteps(id).length-pr[id]);}
 function isPr(id){return !!S.srs[id]&&prLeft(id)>0;}
 /* kuyruk: tanışılacak yeni kelimeler · alıştırma turları (her turda her kelime bir kez) · tekrarlar */
@@ -8269,11 +8274,9 @@ function rvCard(c,big){
    Her kartta: parçalar, birlikte kullanıldığı kalıplar, kelime ailesi ve hafıza kancası. */
 /* yanlış bilinen kart oturumun sonunda başka bir soru türüyle döner: birkaç saniye önce gördüğün cevabı aynı biçimde
    tekrarlamak ezber olur, bilgi değil. Bu ikinci deneme takvimi değiştirmez (kart her durumda yarın yine gelir). */
-function rvRetryType(t,c){var cz=!!clozeOf(c);
-  if(c.kalip)return t==='write'?(kKey(c)?'cloze':'de2tr'):t==='cloze'?'de2tr':'write';
-  if(isPhrase(c))return t==='write'?'de2tr':'write';
-  if(t==='write')return cz?'cloze':'de2tr';
-  if(t==='cloze')return 'write';
+function rvRetryType(t,c){
+  if(c.kalip||isPhrase(c))return t==='write'?'tr2de':'write';
+  if(t==='write'||t==='cloze')return 'tr2de';
   if(t==='tr2de')return 'de2tr';
   if(t==='de2tr'||t==='listen')return 'tr2de';
   return 'write';}
@@ -8305,7 +8308,7 @@ function ownFor(c){
    Kalıplar, ifadeler ve konu cümleleri listesiz: onlarda yalnız aralık sayılır. "Zaten biliyorum" diyerek geçilen kelime (kn) listeden muaf. */
 var CKL={w:'Yazım',c:'Cümle',m:'Anlam',p:'Çoğul',f:'Perfekt'},CKT={write:'w',cloze:'c',listen:'m',de2tr:'m',plural:'p',perf:'f'};
 function ckReq(id){var c=card(id);if(!c||id.indexOf('gs:')===0||c.kalip||isPhrase(c)||/[…\/+]/.test(c.w))return [];
-  var r=['w'];if(clozeOf(c))r.push('c');r.push('m');if(c.p==='n'&&plural(c))r.push('p');if(c.p==='v'&&perfOf(c))r.push('f');return r;}
+  var r=['w'];r.push('m');if(c.p==='n'&&plural(c))r.push('p');if(c.p==='v'&&perfOf(c))r.push('f');return r;}
 function ckMiss(id){var s=S.srs[id];if(!s||s.kn)return [];var ck=s.ck||{};return ckReq(id).filter(function(k){return !ck[k];});}
 function isSat(id){var s=S.srs[id];return !!s&&(s.i||0)>=21&&!ckMiss(id).length;}
 function ckType(k){return k==='w'?'write':k==='c'?'cloze':k==='m'?(canSay()?'listen':'de2tr'):k==='p'?'plural':'perf';}
@@ -8321,15 +8324,15 @@ function rvType(id){
   /* yeni kelime önce iki şıklı soruyla pekişir: Almancasını gör → anlamını seç, sonra Türkçesini gör → Almancasını seç; yazmak ondan sonra */
   if(!c||/[…\/+]/.test(c.w))return 'tr2de';
   if(st<=0)return c.kalip||isPhrase(c)?'tr2de':'de2tr';
-  if(c.kalip&&st===1&&kKey(c))return 'cloze';   /* kalıpta ara basamak: önce anahtar kelimeyi yaz (Ich habe keine ___.) */
+  /* 3 Aralık: cümle içinde boşluk sorusu kaldırıldı (cümlenin gidişatından tahmin ediliyordu); kelime yalnız kelime olarak sorulur */
   if(st===1)return 'tr2de';
   if(isPhrase(c))return 'write';
   var cz=clozeOf(c);
-  if(st===2)return cz?'cloze':'write';
+  if(st===2)return 'write';
   if(st===3)return 'write';
   /* kontrol listesinde eksik olan tür önce sorulur (çoğul, Perfekt, anlam …); hepsi tamamsa türler karışık */
   var miss=ckMiss(id);if(miss.length)return ckType(miss[0]);
-  var pool=['write'];if(cz)pool.push('cloze');pool.push(canSay()?'listen':'de2tr');
+  var pool=['write','tr2de'];pool.push(canSay()?'listen':'de2tr');
   if(st>=4){if(c.p==='n'&&plural(c))pool.push('plural');if(c.p==='v'&&perfOf(c))pool.push('perf');}
   return pool[hash(id+today())%pool.length];
 }
