@@ -1,0 +1,126 @@
+{
+ "t": "Zaman bağlaçları: *bevor, während, seit(dem), bis*",
+ "b": [
+  [
+   "p",
+   "Dördü de yan cümle kurar: fiil en sona gider. Yan cümle başta gelirse ana cümle fiille başlar."
+  ],
+  [
+   "th",
+   [
+    "Bağlaç",
+    "Türkçe",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "bevor",
+    "-meden önce",
+    "*Bevor* ich ins Bett *gehe*, putze ich mir die Zähne."
+   ]
+  ],
+  [
+   "t",
+   [
+    "während",
+    "-irken",
+    "*Während* ich *koche*, höre ich Musik."
+   ]
+  ],
+  [
+   "t",
+   [
+    "seit / seitdem",
+    "-den beri",
+    "*Seit* ich in Köln *wohne*, fahre ich Rad."
+   ]
+  ],
+  [
+   "t",
+   [
+    "bis",
+    "-e kadar",
+    "Warte hier, *bis* ich *zurückkomme*."
+   ]
+  ],
+  [
+   "k",
+   "*seit* ile şimdiki zaman kullanılır: “-den beri oturuyorum” = *Seit* ich hier *wohne*. *vor* ve *nach* edattır (vor dem Essen); bağlaç olarak *bevor, nachdem*."
+  ],
+  [
+   "th",
+   [
+    "Edat (isimle)",
+    "Bağlaç (cümleyle)"
+   ]
+  ],
+  [
+   "t",
+   [
+    "*vor* dem Essen",
+    "*bevor* ich esse"
+   ]
+  ],
+  [
+   "t",
+   [
+    "*während* der Pause",
+    "*während* ich Pause mache"
+   ]
+  ],
+  [
+   "t",
+   [
+    "*seit* dem Umzug",
+    "*seit* ich umgezogen bin"
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Bevor ich gehe, ich rufe dich an.",
+    "Bevor ich gehe, rufe ich dich an.",
+    "yan cümle başta → fiil önce"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Vor ich schlafe, lese ich.",
+    "Bevor ich schlafe, lese ich.",
+    "bağlaç: bevor"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "___ ich koche, höre ich Musik. (-irken)",
+    "Während"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich warte, ___ du fertig bist. (-e kadar)",
+    "bis"
+   ]
+  ],
+  [
+   "q",
+   [
+    "___ er arbeitslos ist, hat er viel Zeit. (-den beri)",
+    "Seit"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "t": "Daha önceki geçmiş: *Plusquamperfekt* · *nachdem*",
+ "b": [
+  [
+   "p",
+   "Geçmişte iki olay varsa ve biri diğerinden önce olduysa, önce olanı Plusquamperfekt ile anlatırsın: “Vardığımızda film çoktan başlamıştı.” Kurulumu Perfekt gibidir; sadece *habe/bin* yerine *hatte/war*."
+  ],
+  [
+   "th",
+   [
+    "Perfekt",
+    "Plusquamperfekt"
+   ]
+  ],
+  [
+   "t",
+   [
+    "ich *habe* gegessen",
+    "ich *hatte* gegessen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "er *ist* gekommen",
+    "er *war* gekommen"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Als wir ankamen, *hatte* der Film schon *begonnen*.",
+    "Vardığımızda film çoktan başlamıştı."
+   ]
+  ],
+  [
+   "s",
+   "nachdem: -dikten sonra"
+  ],
+  [
+   "p",
+   "*nachdem* yan cümlesinde önce olan iş Plusquamperfekt, ana cümle Präteritum (ya da Perfekt) olur."
+  ],
+  [
+   "x",
+   [
+    "*Nachdem* ich gegessen *hatte*, *ging* ich spazieren.",
+    "Yemek yedikten sonra yürüyüşe çıktım."
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Nachdem* sie nach Hause gekommen *war*, rief sie an.",
+    "Eve geldikten sonra aradı. (kommen → war)"
+   ]
+  ],
+  [
+   "k",
+   "haben mı sein mı: Perfekt'teki gibi (hareket ve hâl değişimi → sein). Yan cümle → *hatte/war* en sonda. Zarf “ondan sonra” = *danach* + fiil."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Nachdem ich gegessen habe, ging ich spazieren.",
+    "Nachdem ich gegessen hatte, ging ich spazieren.",
+    "önceki geçmiş → hatte"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Nachdem sie angekommen hatte, …",
+    "Nachdem sie angekommen war, …",
+    "ankommen → war"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Nach ich die E-Mail geschrieben hatte, …",
+    "Nachdem ich die E-Mail geschrieben hatte, …",
+    "bağlaç: nachdem"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Als wir ankamen, ___ der Film schon begonnen.",
+    "hatte"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Nachdem sie nach Hause gekommen ___, rief sie mich an.",
+    "war"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Der Zug war schon ___, als ich kam. (abfahren)",
+    "abgefahren"
+   ]
+  ]
+ ]
+}

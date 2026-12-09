@@ -1,0 +1,116 @@
+{
+ "t": "Geçmişte olmayan: *hätte … gemacht* · *wäre … gekommen*",
+ "b": [
+  [
+   "p",
+   "“Bilseydim gelmezdim”, “Aramalıydın” gibi geçmişte gerçekleşmemiş durumlar için Konjunktiv II'nin geçmiş biçimi kullanılır: *hätte/wäre* + Partizip II."
+  ],
+  [
+   "th",
+   [
+    "Bugün (olmayan)",
+    "Geçmiş (olmamış)"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Ich *würde* kommen.",
+    "Ich *wäre gekommen*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Ich *würde* helfen.",
+    "Ich *hätte geholfen*."
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Wenn* ich das gewusst *hätte*, *wäre* ich nicht gekommen.",
+    "Bunu bilseydim gelmezdim."
+   ]
+  ],
+  [
+   "s",
+   "Pişmanlık ve eleştiri: hätte … sollen"
+  ],
+  [
+   "p",
+   "“-meliydim / -meliydin” için *hätte* + mastar + *sollen* (iki mastar yan yana, *gesollt* değil)."
+  ],
+  [
+   "x",
+   [
+    "Ich *hätte* mehr lernen *sollen*. · Du *hättest* mich anrufen *sollen*.",
+    "Daha çok çalışmalıydım. · Beni aramalıydın."
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Fast hätte* ich den Termin vergessen.",
+    "Az kalsın randevuyu unutuyordum."
+   ]
+  ],
+  [
+   "k",
+   "haben mı sein mı: Perfekt'teki gibi (gehen, kommen, bleiben → *wäre*). Modal ile: *hätte … sollen/können/müssen* (mastar)."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich hätte gern mitgekommen.",
+    "Ich wäre gern mitgekommen.",
+    "mitkommen → wäre"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich hätte das nicht machen gesollt.",
+    "Ich hätte das nicht machen sollen.",
+    "modal: mastar"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Wenn ich Zeit hätte gehabt, …",
+    "Wenn ich Zeit gehabt hätte, …",
+    "çekimli fiil en sonda"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Wenn ich Zeit gehabt ___, wäre ich gekommen.",
+    "hätte"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich ___ gern mitgekommen, aber ich war krank.",
+    "wäre"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Du hättest mich anrufen ___.",
+    "sollen"
+   ]
+  ]
+ ]
+}

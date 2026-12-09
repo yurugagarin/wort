@@ -1,0 +1,123 @@
+{
+ "t": "Gelecek: *Futur I* (*werden* + mastar)",
+ "b": [
+  [
+   "p",
+   "Geleceği anlatmak için çoğu zaman şimdiki zaman + zaman ifadesi yeter (*Morgen fahre ich nach Berlin*). Futur I ise söz, tahmin ve kesin plan için kullanılır: *werden* 2. yerde, mastar en sonda."
+  ],
+  [
+   "th",
+   [
+    "werden",
+    "örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "ich werde",
+    "Ich *werde* dich morgen *anrufen*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "du wirst",
+    "Du *wirst* das *schaffen*!"
+   ]
+  ],
+  [
+   "t",
+   [
+    "er/sie wird",
+    "Es *wird* morgen *regnen*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "wir/sie werden",
+    "Wir *werden* nächstes Jahr *heiraten*."
+   ]
+  ],
+  [
+   "s",
+   "Tahmin: wohl"
+  ],
+  [
+   "x",
+   [
+    "Er *wird wohl* krank *sein*.",
+    "Muhtemelen hastadır."
+   ]
+  ],
+  [
+   "s",
+   "Yan cümlede *werden* en sonda"
+  ],
+  [
+   "x",
+   [
+    "Ich glaube, dass er pünktlich *kommen wird*.",
+    "Zamanında geleceğini düşünüyorum."
+   ]
+  ],
+  [
+   "k",
+   "Futur: *werden* + mastar sonda (ayrılan fiil birleşir: *anrufen*). Değişim *werden*'ı ile karıştırma: *Ich werde müde* (yoruluyorum) ama *Ich werde schlafen* (uyuyacağım)."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Er wird kommt morgen.",
+    "Er wird morgen kommen.",
+    "mastar sonda"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich glaube, dass er wird kommen.",
+    "Ich glaube, dass er kommen wird.",
+    "yan cümle → wird sonda"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Morgen ich werde dich anrufen.",
+    "Morgen werde ich dich anrufen.",
+    "fiil 2. yerde"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Morgen ___ es regnen.",
+    "wird"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich werde dich morgen ___. (anrufen)",
+    "anrufen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Du ___ das schon schaffen!",
+    "wirst"
+   ]
+  ]
+ ]
+}
