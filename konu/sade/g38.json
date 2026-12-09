@@ -1,0 +1,114 @@
+{
+ "t": "İlgi zamiri 3: *was, wo, worüber*",
+ "b": [
+  [
+   "p",
+   "İlgi cümlesi bazen bir isme değil, bir kelimeye ya da bütün cümleye bağlanır. O zaman *der/die/das* değil *was*, *wo* ya da *wo(r) + edat* kullanılır."
+  ],
+  [
+   "th",
+   [
+    "Ne zaman?",
+    "Zamir",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "alles, nichts, etwas, vieles, das …",
+    "was",
+    "Das ist alles, *was* ich weiß."
+   ]
+  ],
+  [
+   "t",
+   [
+    "en üstünlükten sonra",
+    "was",
+    "Das ist das Beste, *was* ich je gegessen habe."
+   ]
+  ],
+  [
+   "t",
+   [
+    "bütün cümleye",
+    "was",
+    "Er hat bestanden, *was* mich freut."
+   ]
+  ],
+  [
+   "t",
+   [
+    "yer (şehir, ülke, ev …)",
+    "wo",
+    "Die Stadt, *wo* ich geboren bin."
+   ]
+  ],
+  [
+   "t",
+   [
+    "edatlı fiil + bütün cümle",
+    "wo(r) + edat",
+    "Sie hat mich eingeladen, *worüber* ich mich freue."
+   ]
+  ],
+  [
+   "k",
+   "İsimden sonra *der/die/das* (das Buch, *das* …). *alles/nichts/etwas* ve en üstünlükten sonra *was*. Edatlı fiilde şey için *wo(r)*: *worüber, worauf, wofür*."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Das ist alles, das ich weiß.",
+    "Das ist alles, was ich weiß.",
+    "alles → was"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Das Buch, was ich lese …",
+    "Das Buch, das ich lese …",
+    "isim → das"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Er hat gelogen, über was ich mich ärgere.",
+    "Er hat gelogen, worüber ich mich ärgere.",
+    "wo(r)+edat"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Es gibt nichts, ___ ich lieber esse.",
+    "was"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Wir fahren nach Izmir, ___ meine Eltern wohnen.",
+    "wo"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Er kommt immer zu spät, ___ ich mich ärgere. (sich ärgern über)",
+    "worüber"
+   ]
+  ]
+ ]
+}

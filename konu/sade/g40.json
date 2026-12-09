@@ -1,0 +1,154 @@
+{
+ "t": "İsim-fiil kalıpları: *eine Entscheidung treffen*",
+ "b": [
+  [
+   "p",
+   "Bazı anlamlar tek fiille değil, bir isim + belli bir fiille söylenir. Anlam isimden gelir; fiil kalıp olarak ezberlenir (Türkçede “karar vermek”, “soru sormak” gibi). B1 yazma ve konuşmada çok işe yarar."
+  ],
+  [
+   "th",
+   [
+    "Kalıp",
+    "Türkçe",
+    "Tek fiil"
+   ]
+  ],
+  [
+   "t",
+   [
+    "eine Entscheidung *treffen*",
+    "karar vermek",
+    "entscheiden"
+   ]
+  ],
+  [
+   "t",
+   [
+    "eine Frage *stellen*",
+    "soru sormak",
+    "fragen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "einen Antrag *stellen*",
+    "başvuru yapmak",
+    "beantragen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Rücksicht *nehmen* auf",
+    "saygı göstermek, düşünmek",
+    "—"
+   ]
+  ],
+  [
+   "t",
+   [
+    "sich Mühe *geben*",
+    "çaba göstermek",
+    "sich bemühen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "einen Gefallen *tun*",
+    "iyilik yapmak",
+    "—"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Kontakt *aufnehmen* mit",
+    "irtibata geçmek",
+    "kontaktieren"
+   ]
+  ],
+  [
+   "t",
+   [
+    "in Frage *kommen*",
+    "söz konusu olmak",
+    "—"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Platz *nehmen*",
+    "oturmak (kibar)",
+    "sich setzen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "in Kraft *treten*",
+    "yürürlüğe girmek",
+    "—"
+   ]
+  ],
+  [
+   "k",
+   "Fiili Türkçeden çevirme: karar *machen* değil *treffen*, soru *machen* değil *stellen*, iyilik *machen* değil *tun*."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich muss eine Entscheidung machen.",
+    "Ich muss eine Entscheidung treffen.",
+    "treffen"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Kannst du mir einen Gefallen machen?",
+    "Kannst du mir einen Gefallen tun?",
+    "tun"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich habe einen Antrag gemacht.",
+    "Ich habe einen Antrag gestellt.",
+    "stellen"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Darf ich Ihnen eine Frage ___?",
+    "stellen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Wir müssen bald eine Entscheidung ___.",
+    "treffen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Das kommt nicht in ___!",
+    "Frage"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "t": "n-Deklination: *der Kollege → den Kollegen*",
+ "b": [
+  [
+   "p",
+   "Bazı eril isimler Nominativ dışındaki her hâlde *-n* ya da *-en* alır. Hepsi erildir ve çoğu insan ya da hayvandır."
+  ],
+  [
+   "th",
+   [
+    "Tür",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "-e ile biten canlılar",
+    "der Kollege, der Junge, der Kunde, der Neffe, der Franzose, der Hase"
+   ]
+  ],
+  [
+   "t",
+   [
+    "-ent, -ant, -ist",
+    "der Student, der Präsident, der Praktikant, der Polizist, der Tourist"
+   ]
+  ],
+  [
+   "t",
+   [
+    "birkaç tane daha",
+    "der Mensch, der Herr, der Nachbar, der Bär"
+   ]
+  ],
+  [
+   "th",
+   [
+    "",
+    "der Kollege",
+    "der Student"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Nominativ",
+    "der Kollege",
+    "der Student"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Akkusativ",
+    "den Kolleg*en*",
+    "den Student*en*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Dativ",
+    "dem Kolleg*en*",
+    "dem Student*en*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Genitiv",
+    "des Kolleg*en*",
+    "des Student*en*"
+   ]
+  ],
+  [
+   "k",
+   "Nominativ'te ek yok; geri kalan her yerde *-(e)n*. Genitiv'de *-s* yok: *des Nachbarn*, *des Präsidenten*."
+  ],
+  [
+   "x",
+   [
+    "Ich kenne den neuen *Kollegen*. · Ich helfe dem *Nachbarn*.",
+    "Yeni iş arkadaşını tanıyorum. · Komşuya yardım ediyorum."
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich kenne den Student.",
+    "Ich kenne den Studenten.",
+    "Akkusativ → -en"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Das Haus des Nachbars.",
+    "Das Haus des Nachbarn.",
+    "Genitiv → -n"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Der Polizisten hat mir geholfen.",
+    "Der Polizist hat mir geholfen.",
+    "Nominativ ek yok"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Ich spreche mit dem ___. (Student)",
+    "Studenten"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Der ___ kauft Brot. (Kunde, Nominativ)",
+    "Kunde"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Hast du den ___ gesehen? (Polizist)",
+    "Polizisten"
+   ]
+  ]
+ ]
+}

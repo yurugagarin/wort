@@ -1,0 +1,114 @@
+{
+ "t": "Sıfat gibi fiil: *das schlafende Kind · das gekochte Ei*",
+ "b": [
+  [
+   "p",
+   "Fiilden sıfat yapılabilir. İki biçim var ve anlamları farklıdır. Sonra normal sıfat gibi ek alırlar."
+  ],
+  [
+   "th",
+   [
+    "Biçim",
+    "Nasıl",
+    "Anlam",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Partizip I",
+    "mastar + d",
+    "şu an yapan (-an, -en)",
+    "das schlaf*end*e Kind (uyuyan çocuk)"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Partizip II",
+    "ge-…-t / ge-…-en",
+    "yapılmış, bitmiş (-mış)",
+    "das gekocht*e* Ei (haşlanmış yumurta)"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Die *steigenden* Mieten sind ein Problem.",
+    "Artan kiralar bir sorun. (artıyorlar → Partizip I)"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Wir suchen eine *möblierte* Wohnung.",
+    "Eşyalı (eşyalandırılmış) bir daire arıyoruz. (Partizip II)"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Sie spricht *fließend* Deutsch.",
+    "Akıcı Almanca konuşuyor. (zarf olunca ek yok)"
+   ]
+  ],
+  [
+   "k",
+   "Etken ve şu an → Partizip I (*-end*). Edilgen ya da bitmiş → Partizip II. İsmin önünde sıfat eki unutulmaz: *das lachend-e Baby, mit dem bellend-en Hund*."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Das schlafend Kind ist ruhig.",
+    "Das schlafende Kind ist ruhig.",
+    "sıfat eki"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Der gekommende Zug …",
+    "Der ankommende Zug …",
+    "etken → Partizip I"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Vorsicht vor dem bellende Hund!",
+    "Vorsicht vor dem bellenden Hund!",
+    "Dativ → -en"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Das ___ Kind liegt im Bett. (schlafen, P. I)",
+    "schlafende"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich esse gern ___ Eier. (kochen, P. II)",
+    "gekochte"
+   ]
+  ],
+  [
+   "q",
+   [
+    "In der ___ Woche habe ich frei. (kommen)",
+    "kommenden"
+   ]
+  ]
+ ]
+}

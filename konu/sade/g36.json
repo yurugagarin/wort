@@ -1,0 +1,123 @@
+{
+ "t": "*lassen*: yaptırmak ve izin vermek",
+ "b": [
+  [
+   "p",
+   "*lassen* iki anlamda kullanılır: bir işi başkasına yaptırmak (*Ich lasse mein Auto reparieren* = arabamı tamir ettiriyorum) ve izin vermek (*Lass mich gehen* = gitmeme izin ver). İkinci fiil *zu*'suz mastar olarak en sona gider."
+  ],
+  [
+   "th",
+   [
+    "lassen",
+    "çekim"
+   ]
+  ],
+  [
+   "t",
+   [
+    "ich lasse",
+    "wir lassen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "du *lässt*",
+    "ihr lasst"
+   ]
+  ],
+  [
+   "t",
+   [
+    "er/sie *lässt*",
+    "sie/Sie lassen"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Ich *lasse* mir die Haare *schneiden*.",
+    "Saçımı kestiriyorum."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Meine Eltern *lassen* mich nicht allein *reisen*.",
+    "Ailem yalnız seyahat etmeme izin vermiyor."
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Lass uns* einen Kaffee trinken!",
+    "Hadi bir kahve içelim!"
+   ]
+  ],
+  [
+   "s",
+   "Perfekt: iki mastar"
+  ],
+  [
+   "p",
+   "Perfekt'te *gelassen* değil, iki mastar yan yana: *Ich habe mein Auto reparieren lassen*."
+  ],
+  [
+   "k",
+   "lassen + mastar (zu yok). Perfekt: *habe … reparieren lassen*. Präteritum: *ließ*."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich habe mein Auto reparieren gelassen.",
+    "Ich habe mein Auto reparieren lassen.",
+    "iki mastar"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Er lässt zu reparieren das Fahrrad.",
+    "Er lässt das Fahrrad reparieren.",
+    "zu yok, mastar sonda"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Du lasst immer alles liegen.",
+    "Du lässt immer alles liegen.",
+    "du lässt"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Ich ___ mein Auto reparieren.",
+    "lasse"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Sie hat sich die Haare färben ___.",
+    "lassen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "___ mich bitte in Ruhe! (du)",
+    "Lass"
+   ]
+  ]
+ ]
+}

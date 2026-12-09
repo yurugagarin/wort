@@ -1,0 +1,106 @@
+{
+ "t": "*ohne … zu* (-meden) · *statt … zu* (-mek yerine)",
+ "b": [
+  [
+   "p",
+   "İki kalıp da *zu* + mastar ile kurulur ve aynı özne için kullanılır. Özneler farklıysa *ohne dass / statt dass* + yan cümle gelir."
+  ],
+  [
+   "th",
+   [
+    "Kalıp",
+    "Türkçe",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "ohne … zu",
+    "-meden",
+    "Er ging, *ohne* ein Wort *zu sagen*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "statt … zu",
+    "-mek yerine",
+    "*Statt zu lernen*, sieht er fern."
+   ]
+  ],
+  [
+   "t",
+   [
+    "ohne dass",
+    "(başkası) -meden",
+    "Er kam herein, *ohne dass* ich es *merkte*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "statt dass",
+    "(başkası) -ceğine",
+    "*Statt dass* du *meckerst*, hilf mir!"
+   ]
+  ],
+  [
+   "k",
+   "Mastar en sonda, önünde *zu*; ayrılan fiilde *zu* ortaya girer: *ohne anzurufen*. Yan cümle başta ise ana cümle fiille başlar: *Statt zu arbeiten, schläft er*."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Er ging ohne zu sagen ein Wort.",
+    "Er ging, ohne ein Wort zu sagen.",
+    "zu + mastar en sonda"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Statt zu arbeiten, er schläft.",
+    "Statt zu arbeiten, schläft er.",
+    "fiil önce"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich bin gegangen, ohne dass ich mich verabschiede.",
+    "Ich bin gegangen, ohne mich zu verabschieden.",
+    "aynı özne → ohne … zu"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Sie verließ das Zimmer, ___ die Tür zu schließen.",
+    "ohne"
+   ]
+  ],
+  [
+   "q",
+   [
+    "___ den Bus zu nehmen, gehe ich zu Fuß.",
+    "Statt"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Er hat das Auto gekauft, ohne es ___. (ausprobieren)",
+    "auszuprobieren"
+   ]
+  ]
+ ]
+}
