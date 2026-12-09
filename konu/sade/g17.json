@@ -1,0 +1,137 @@
+{
+ "t": "*zu* + mastar: *Ich habe keine Lust, zu kochen.*",
+ "b": [
+  [
+   "p",
+   "Bazı ifadelerden sonra ikinci fiil *zu* + mastar olarak en sona gelir: “yemek yapmaya hevesim yok”, “erken kalkmak zor”. Modal fiillerden sonra ise *zu* yoktur."
+  ],
+  [
+   "s",
+   "Bunlardan sonra zu + mastar"
+  ],
+  [
+   "th",
+   [
+    "İfade",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Lust / Zeit haben",
+    "Ich habe keine Zeit, ins Kino *zu gehen*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "versuchen, vergessen, anfangen, aufhören",
+    "Vergiss nicht, die Tür *abzuschließen*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "vorhaben, hoffen",
+    "Ich habe vor, den Job *zu wechseln*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Es ist schwer / wichtig / verboten …",
+    "Es ist wichtig, genug *zu trinken*."
+   ]
+  ],
+  [
+   "s",
+   "Ayrılan fiilde zu ortaya girer"
+  ],
+  [
+   "th",
+   [
+    "Fiil",
+    "zu ile"
+   ]
+  ],
+  [
+   "t",
+   [
+    "aufstehen",
+    "auf*zu*stehen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "anrufen",
+    "an*zu*rufen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "einkaufen",
+    "ein*zu*kaufen"
+   ]
+  ],
+  [
+   "k",
+   "Modal fiil (können, müssen, wollen, möchten, sollen, dürfen) varsa zu YOK: Ich muss früh *aufstehen*."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich muss heute zu arbeiten.",
+    "Ich muss heute arbeiten.",
+    "modal → zu yok"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Es ist schwer, zu aufstehen.",
+    "Es ist schwer, aufzustehen.",
+    "zu ortaya"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Er versucht, zu Deutsch lernen.",
+    "Er versucht, Deutsch zu lernen.",
+    "zu hemen mastardan önce"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Ich habe keine Lust, heute ___. (kochen)",
+    "zu kochen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Vergiss nicht, mich ___. (anrufen)",
+    "anzurufen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich will heute nicht ___. (kochen, modal)",
+    "kochen"
+   ]
+  ]
+ ]
+}

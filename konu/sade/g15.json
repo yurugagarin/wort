@@ -1,0 +1,129 @@
+{
+ "t": "Edilgen (Passiv): *Das Auto wird repariert.*",
+ "b": [
+  [
+   "p",
+   "Edilgen cümlede işi kimin yaptığı önemli değildir; yapılan iş önemlidir: “Araba tamir ediliyor.” Almancada *werden* + Partizip II ile kurulur."
+  ],
+  [
+   "s",
+   "Kural: werden 2. yerde, Partizip sonda"
+  ],
+  [
+   "th",
+   [
+    "Etken (man)",
+    "Edilgen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Man repariert das Auto.",
+    "Das Auto *wird* repariert."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Man spricht hier Deutsch.",
+    "Hier *wird* Deutsch gesprochen."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Man putzt die Fenster.",
+    "Die Fenster *werden* geputzt."
+   ]
+  ],
+  [
+   "th",
+   [
+    "werden",
+    "çekim"
+   ]
+  ],
+  [
+   "t",
+   [
+    "ich werde",
+    "wir werden"
+   ]
+  ],
+  [
+   "t",
+   [
+    "du wirst",
+    "ihr werdet"
+   ]
+  ],
+  [
+   "t",
+   [
+    "er/sie/es wird",
+    "sie/Sie werden"
+   ]
+  ],
+  [
+   "k",
+   "Nesne özne olur: *den* Tisch → *der* Tisch *wird* … Çoğul özne → *werden*. Partizip her zaman en sonda."
+  ],
+  [
+   "s",
+   "İşi yapan önemliyse: *von* + Dativ"
+  ],
+  [
+   "x",
+   [
+    "Der Patient wird *vom* Arzt untersucht.",
+    "Hasta doktor tarafından muayene ediliyor."
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Die Briefe wird geschrieben.",
+    "Die Briefe werden geschrieben.",
+    "çoğul → werden"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Das Haus wird gebaut von einer Firma.",
+    "Das Haus wird von einer Firma gebaut.",
+    "Partizip en sonda"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Das Auto ___ repariert. (werden)",
+    "wird"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Die Fenster werden jeden Freitag ___. (putzen)",
+    "geputzt"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Hier ___ Häuser gebaut. (werden)",
+    "werden"
+   ]
+  ]
+ ]
+}

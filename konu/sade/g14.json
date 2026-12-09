@@ -1,0 +1,170 @@
+{
+ "t": "Kibar tavsiye ve dilek: *solltest, würde, hätte gern, wäre gern*",
+ "b": [
+  [
+   "p",
+   "Konjunktiv II ile kibar tavsiye verirsin, dilek söylersin ve gerçek olmayan bir durumu anlatırsın (… olsa, … yapardım). En çok dört kalıp lazım."
+  ],
+  [
+   "th",
+   [
+    "Kalıp",
+    "Anlam",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "du *solltest* + mastar",
+    "-meli (tavsiye)",
+    "Du *solltest* mehr schlafen."
+   ]
+  ],
+  [
+   "t",
+   [
+    "An deiner Stelle *würde* ich …",
+    "Senin yerinde olsam …",
+    "An deiner Stelle *würde* ich zum Arzt gehen."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Ich *hätte* gern …",
+    "… isterdim (bir şey)",
+    "Ich *hätte* gern einen Garten."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Ich *wäre* gern …",
+    "… olmak isterdim",
+    "Ich *wäre* gern am Meer."
+   ]
+  ],
+  [
+   "s",
+   "Gerçek olmayan koşul"
+  ],
+  [
+   "p",
+   "*Wenn* + *hätte/wäre* (ya da *würde* + mastar), sonra *würde* + mastar: “… olsa … yapardım”."
+  ],
+  [
+   "x",
+   [
+    "*Wenn* ich mehr Zeit *hätte*, *würde* ich mehr Sport *machen*.",
+    "Daha çok vaktim olsa daha çok spor yapardım."
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Wenn* ich du *wäre*, *würde* ich das Angebot *nehmen*.",
+    "Senin yerinde olsam teklifi alırdım."
+   ]
+  ],
+  [
+   "k",
+   "Çoğu fiilde *würde* + mastar yeter. *sein* ve *haben* için kısa biçimi kullan: *wäre, hätte*. Tavsiye: *sollte*."
+  ],
+  [
+   "th",
+   [
+    "",
+    "sollen",
+    "werden",
+    "haben",
+    "sein"
+   ]
+  ],
+  [
+   "t",
+   [
+    "ich",
+    "sollte",
+    "würde",
+    "hätte",
+    "wäre"
+   ]
+  ],
+  [
+   "t",
+   [
+    "du",
+    "solltest",
+    "würdest",
+    "hättest",
+    "wärst"
+   ]
+  ],
+  [
+   "t",
+   [
+    "er/sie",
+    "sollte",
+    "würde",
+    "hätte",
+    "wäre"
+   ]
+  ],
+  [
+   "t",
+   [
+    "wir/sie",
+    "sollten",
+    "würden",
+    "hätten",
+    "wären"
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Wenn ich Zeit habe, würde ich kommen.",
+    "Wenn ich Zeit hätte, würde ich kommen.",
+    "gerçek dışı → hätte"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Wenn ich du wäre, ich würde das kaufen.",
+    "Wenn ich du wäre, würde ich das kaufen.",
+    "yan cümle başta → fiil önce"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Du ___ weniger Kaffee trinken. (sollen, tavsiye)",
+    "solltest"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Wenn ich reich ___, würde ich viel reisen. (sein)",
+    "wäre"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich ___ gern ein Haus am See. (haben)",
+    "hätte"
+   ]
+  ]
+ ]
+}

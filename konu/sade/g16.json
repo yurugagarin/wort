@@ -1,0 +1,136 @@
+{
+ "t": "İlgi cümlesi 1: *der Mann, der … / den …*",
+ "b": [
+  [
+   "p",
+   "Bir ismi bir cümleyle anlatmak için ilgi cümlesi kullanılır: “yanımda oturan adam”. Türkçede *-an, -dığı* ekleriyle yaparız; Almancada isimden sonra virgül, ilgi zamiri ve fiili sonda bir yan cümle gelir."
+  ],
+  [
+   "s",
+   "İlgi zamiri: çoğu artikelle aynı"
+  ],
+  [
+   "th",
+   [
+    "",
+    "eril",
+    "dişil",
+    "nötr",
+    "çoğul"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Nominativ (özne)",
+    "der",
+    "die",
+    "das",
+    "die"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Akkusativ (nesne)",
+    "*den*",
+    "die",
+    "das",
+    "die"
+   ]
+  ],
+  [
+   "k",
+   "Cinsiyet ve sayı isimden, hâl yan cümleden gelir: yan cümlede o kişi özne mi (*der*), nesne mi (*den*)?"
+  ],
+  [
+   "x",
+   [
+    "Das ist der Mann, *der* neben mir *wohnt*.",
+    "Bu, yanımda oturan adam. (der = özne)"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Das ist der Mann, *den* ich gestern *gesehen habe*.",
+    "Bu, dün gördüğüm adam. (ich sehe den Mann → den)"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Die Kinder, *die* dort *spielen*, sind laut.",
+    "Orada oynayan çocuklar gürültülü."
+   ]
+  ],
+  [
+   "s",
+   "İki cümleyi birleştirmek"
+  ],
+  [
+   "p",
+   "İkinci cümledeki zamiri (*er, sie, ihn, es*) ilgi zamirine çevir, fiili sona at."
+  ],
+  [
+   "x",
+   [
+    "Ich habe einen Hund. *Er* heißt Max. → Ich habe einen Hund, *der* Max *heißt*.",
+    "Max adında bir köpeğim var."
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Das ist der Mann, der ich kenne.",
+    "Das ist der Mann, den ich kenne.",
+    "nesne → den"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich habe einen Freund, der wohnt in Köln.",
+    "Ich habe einen Freund, der in Köln wohnt.",
+    "fiil sona"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Das Buch, was ich lese …",
+    "Das Buch, das ich lese …",
+    "isimden sonra das"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Das ist der Film, ___ ich dir empfohlen habe.",
+    "den"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Die Frau, ___ dort steht, ist meine Chefin.",
+    "die"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Das Kind, ___ dort spielt, ist mein Sohn.",
+    "das"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "t": "Edatlı fiiller: *warten auf, denken an* · *worauf / darauf*",
+ "b": [
+  [
+   "p",
+   "Bazı fiiller hep aynı edatla kullanılır: *warten auf* (beklemek), *denken an* (düşünmek), *sich freuen auf* (dört gözle beklemek). Edat ve hâl fiille birlikte ezberlenir; Türkçeye göre tahmin edilmez."
+  ],
+  [
+   "th",
+   [
+    "Fiil",
+    "Türkçe",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "warten auf + A",
+    "beklemek",
+    "Ich warte *auf den* Bus."
+   ]
+  ],
+  [
+   "t",
+   [
+    "denken an + A",
+    "düşünmek",
+    "Ich denke *an dich*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "sich freuen auf + A",
+    "dört gözle beklemek",
+    "Wir freuen uns *auf den* Urlaub."
+   ]
+  ],
+  [
+   "t",
+   [
+    "sich freuen über + A",
+    "(olmuş şeye) sevinmek",
+    "Sie freut sich *über das* Geschenk."
+   ]
+  ],
+  [
+   "t",
+   [
+    "sich interessieren für + A",
+    "ilgilenmek",
+    "Er interessiert sich *für* Musik."
+   ]
+  ],
+  [
+   "t",
+   [
+    "sprechen über + A",
+    "hakkında konuşmak",
+    "Wir sprechen *über das* Projekt."
+   ]
+  ],
+  [
+   "t",
+   [
+    "träumen von + D",
+    "hayal etmek",
+    "Ich träume *von einem* Haus."
+   ]
+  ],
+  [
+   "t",
+   [
+    "helfen bei + D",
+    "… konusunda yardım etmek",
+    "Hilfst du mir *beim* Umzug?"
+   ]
+  ],
+  [
+   "s",
+   "Soru ve cevap: şey mi kişi mi?"
+  ],
+  [
+   "p",
+   "Şey için *wo(r) + edat* ile sorulur, *da(r) + edat* ile cevap verilir. Edat ünlüyle başlıyorsa araya *r* girer: *worauf, darauf, woran, daran*. Kişi için edat + *wen/wem* ve edat + zamir kullanılır."
+  ],
+  [
+   "th",
+   [
+    "",
+    "şey",
+    "kişi"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Soru",
+    "*Worauf* wartest du?",
+    "*Auf wen* wartest du?"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Cevap",
+    "Ich warte *darauf*.",
+    "Ich warte *auf ihn*."
+   ]
+  ],
+  [
+   "k",
+   "Şey: wo- ile sor, da- ile cevap ver. Kişi: edat + wen/wem, edat + ihn/sie/ihm."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich warte für den Bus.",
+    "Ich warte auf den Bus.",
+    "warten auf"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Auf was wartest du?",
+    "Worauf wartest du?",
+    "şey: wo(r)+edat"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich interessiere mich für es.",
+    "Ich interessiere mich dafür.",
+    "şey: da(r)+edat"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Ich denke oft ___ meine Familie. (denken …)",
+    "an"
+   ]
+  ],
+  [
+   "q",
+   [
+    "___ freust du dich? – Auf das Wochenende.",
+    "Worauf"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Freust du dich auf die Reise? – Ja, ich freue mich sehr ___.",
+    "darauf"
+   ]
+  ],
+  [
+   "q",
+   [
+    "___ wen wartest du? – Auf meine Schwester.",
+    "Auf"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "t": "Sonuç bildiren *deshalb / deswegen / darum*",
+ "b": [
+  [
+   "p",
+   "“Bu yüzden” demek için *deshalb, deswegen, darum* kullanılır (üçü aynı anlamda). Bunlar bağlaç değil zarftır: cümlenin ilk yerine oturur ve fiil hemen arkasından gelir."
+  ],
+  [
+   "s",
+   "Kural: deshalb + fiil + özne"
+  ],
+  [
+   "x",
+   [
+    "Es regnet, *deshalb bleibe ich* zu Hause.",
+    "Yağmur yağıyor, bu yüzden evde kalıyorum."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Ich bin müde. *Darum gehe ich* ins Bett.",
+    "Yorgunum. Bu yüzden yatıyorum."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Der Bus kam nicht, *deswegen bin ich* zu spät *gekommen*.",
+    "Otobüs gelmedi, bu yüzden geç kaldım."
+   ]
+  ],
+  [
+   "th",
+   [
+    "Neden",
+    "Sonuç"
+   ]
+  ],
+  [
+   "t",
+   [
+    "weil (fiil sonda): Ich bleibe zu Hause, weil es *regnet*.",
+    "deshalb (fiil hemen sonra): Es regnet, deshalb *bleibe ich* zu Hause."
+   ]
+  ],
+  [
+   "k",
+   "*weil* nedeni verir ve fiili sona yollar. *deshalb* sonucu verir ve fiil hemen arkasından gelir. İkisini karıştırma."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich bin müde, deshalb ich gehe ins Bett.",
+    "Ich bin müde, deshalb gehe ich ins Bett.",
+    "deshalb → fiil hemen sonra"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich bin müde, weil ich habe schlecht geschlafen.",
+    "Ich bin müde, weil ich schlecht geschlafen habe.",
+    "weil → fiil sona"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Es regnet, deshalb ___ ich zu Hause. (bleiben)",
+    "bleibe"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Er hat keine Zeit, deswegen ___ er nicht. (kommen)",
+    "kommt"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich war krank, darum ___ ich nicht zur Arbeit gegangen.",
+    "bin"
+   ]
+  ]
+ ]
+}

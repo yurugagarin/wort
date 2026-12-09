@@ -1,0 +1,123 @@
+{
+ "t": "Dolaylı soru: *Weißt du, wo …* · *ob*",
+ "b": [
+  [
+   "p",
+   "Bir soruyu başka bir cümlenin içine koyunca (Biliyor musun…, Söyleyebilir misiniz…) soru yan cümle olur ve çekimli fiil en sona gider. Bu daha kibar bir soru biçimidir."
+  ],
+  [
+   "s",
+   "Kural: fiil sona"
+  ],
+  [
+   "th",
+   [
+    "Düz soru",
+    "Dolaylı soru"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Wo *ist* der Bahnhof?",
+    "Können Sie mir sagen, wo der Bahnhof *ist*?"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Wann *beginnt* der Kurs?",
+    "Weißt du, wann der Kurs *beginnt*?"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Was *kostet* das?",
+    "Ich möchte wissen, was das *kostet*."
+   ]
+  ],
+  [
+   "s",
+   "Evet/hayır sorusu → *ob*"
+  ],
+  [
+   "p",
+   "Soru kelimesi yoksa (Geliyor mu? Vakti var mı?) dolaylı soruda *ob* (-ip -mediği) kullanılır."
+  ],
+  [
+   "x",
+   [
+    "Kommt er heute? → Ich weiß nicht, *ob* er heute *kommt*.",
+    "Bugün gelip gelmediğini bilmiyorum."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Hat sie Zeit? → Ich frage mich, *ob* sie Zeit *hat*.",
+    "Vakti olup olmadığını merak ediyorum."
+   ]
+  ],
+  [
+   "k",
+   "Soru kelimesi varsa onu kullan (wo, wann, was, wie …), yoksa *ob*. Her ikisinde de fiil en sonda. *wenn* ve *dass* burada olmaz."
+  ],
+  [
+   "s",
+   "Modal ve Perfekt"
+  ],
+  [
+   "x",
+   [
+    "Ich weiß nicht, was ich machen *soll*. · Sie fragt, warum du nicht gekommen *bist*.",
+    "Ne yapacağımı bilmiyorum. · Neden gelmediğini soruyor."
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Weißt du, wo ist die Post?",
+    "Weißt du, wo die Post ist?",
+    "fiil sona"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich weiß nicht, wenn er Zeit hat.",
+    "Ich weiß nicht, ob er Zeit hat.",
+    "evet/hayır → ob"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Weißt du, wann der Zug ___? (kommen)",
+    "kommt"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich frage mich, ___ er morgen Zeit hat.",
+    "ob"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Können Sie mir sagen, wie viel das Ticket ___? (kosten)",
+    "kostet"
+   ]
+  ]
+ ]
+}

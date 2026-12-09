@@ -1,0 +1,143 @@
+{
+ "t": "Sıfat ekleri 2: *ein/kein* ile ve artikelsiz",
+ "b": [
+  [
+   "p",
+   "Sıfat bir ismin önüne gelince ek alır. *der/die/das* ile bunu gördün. Şimdi iki durum daha var: önde *ein, kein, mein* gibi bir kelime varsa ve hiç artikel yoksa."
+  ],
+  [
+   "s",
+   "Kural: cinsiyeti kim gösteriyor?"
+  ],
+  [
+   "p",
+   "Almancada cinsiyet ve hâl bir yerde mutlaka görünmeli. *ein* bunu bazen göstermez (*ein* eril de olabilir nötr de). O zaman işi sıfat üstlenir ve *der/das* ekini alır: *-er* (der), *-es* (das)."
+  ],
+  [
+   "th",
+   [
+    "",
+    "eril",
+    "dişil",
+    "nötr",
+    "çoğul"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Nominativ",
+    "ein gut*er* Plan",
+    "eine gut*e* Idee",
+    "ein gut*es* Buch",
+    "meine gut*en* Bücher"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Akkusativ",
+    "einen gut*en* Plan",
+    "eine gut*e* Idee",
+    "ein gut*es* Buch",
+    "meine gut*en* Bücher"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Dativ",
+    "einem gut*en* Plan",
+    "einer gut*en* Idee",
+    "einem gut*en* Buch",
+    "meinen gut*en* Büchern"
+   ]
+  ],
+  [
+   "k",
+   "*ein* sessiz kalırsa (eril Nom., nötr Nom./Akk.) sıfat konuşur: *-er / -es*. Geri kalan her yerde *-e* ya da *-en*. Dativ hep *-en*."
+  ],
+  [
+   "s",
+   "Artikel hiç yoksa"
+  ],
+  [
+   "p",
+   "Önde hiçbir şey yoksa sıfat artikelin ekini kendisi taşır: *der → -er, das → -es, die → -e*, Akkusativ eril *-en*, Dativ *-em/-er*."
+  ],
+  [
+   "x",
+   [
+    "Ich trinke gern *heißen* Tee. · *Kaltes* Wasser ist gesund.",
+    "Sıcak çayı severim. · Soğuk su sağlıklıdır."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Mit *freundlichen* Grüßen",
+    "Saygılarımla (çoğul Dativ: -en)"
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Das ist ein neue Computer.",
+    "Das ist ein neuer Computer.",
+    "ein sessiz → sıfat -er"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich habe ein großer Hund.",
+    "Ich habe einen großen Hund.",
+    "Akkusativ eril: einen …-en"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Frischer Brot ist lecker.",
+    "Frisches Brot ist lecker.",
+    "das Brot → -es"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Das ist ein ___ Film. (spannend)",
+    "spannender"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Wir wohnen in einer ___ Wohnung. (klein)",
+    "kleinen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich trinke gern ___ Kaffee. (stark, artikelsiz)",
+    "starken"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Das ist kein ___ Problem. (groß)",
+    "großes"
+   ]
+  ]
+ ]
+}

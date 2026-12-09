@@ -1,0 +1,112 @@
+{
+ "t": "İki nesne: *Ich gebe dem Kellner das Geld · Ich gebe es ihm*",
+ "b": [
+  [
+   "p",
+   "*geben, schenken, zeigen, schicken, bringen, erklären, leihen* gibi fiiller iki nesne alır: kime? (Dativ, genelde kişi) ve ne? (Akkusativ, genelde şey). Sıra kuralı üç satırdır."
+  ],
+  [
+   "th",
+   [
+    "Durum",
+    "Sıra",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "İki isim",
+    "Dativ → Akkusativ",
+    "Ich gebe *dem Kellner* *das Geld*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Bir zamir",
+    "zamir önce",
+    "Ich gebe *ihm* das Geld. · Ich gebe *es* dem Kellner."
+   ]
+  ],
+  [
+   "t",
+   [
+    "İki zamir",
+    "Akkusativ → Dativ",
+    "Ich gebe *es ihm*."
+   ]
+  ],
+  [
+   "k",
+   "İsimler: kime, sonra ne. Zamir öne geçer. İki zamir: önce *es/ihn/sie*, sonra *ihm/ihr/mir*."
+  ],
+  [
+   "x",
+   [
+    "Die Fotos? Ich zeige *sie dir* morgen.",
+    "Fotoğrafları sana yarın gösteririm."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Kannst du *mir das Salz* geben? – Ja, ich gebe *es dir*.",
+    "Bana tuzu verebilir misin? – Evet, veriyorum."
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich gebe ihm es.",
+    "Ich gebe es ihm.",
+    "iki zamir: Akk → Dat"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich gebe das Geld dem Kellner.",
+    "Ich gebe dem Kellner das Geld.",
+    "iki isim: Dat → Akk"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich zeige dich die Fotos.",
+    "Ich zeige dir die Fotos.",
+    "kime? → Dativ dir"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Das Buch? Ich leihe ___ dir. (onu)",
+    "es"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich schenke ___ Mutter Blumen. (meine, Dativ)",
+    "meiner"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Den Kuchen? Ich bringe ___ morgen. (onu size)",
+    "ihn euch"
+   ]
+  ]
+ ]
+}
