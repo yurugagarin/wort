@@ -1,0 +1,119 @@
+{
+ "t": "Değişim fiili *werden*: *Ich werde müde.*",
+ "b": [
+  [
+   "p",
+   "*werden* bir değişimi anlatır: olmak, haline gelmek. Türkçede çoğu zaman *-laşmak, -leşmek* gibi eklerle karşılanır: *Es wird kalt* = Hava soğuyor. *Ich bin müde* (yorgunum) bir durumdur; *ich werde müde* (yoruluyorum) değişimdir."
+  ],
+  [
+   "th",
+   [
+    "werden",
+    "çekim"
+   ]
+  ],
+  [
+   "t",
+   [
+    "ich werde",
+    "wir werden"
+   ]
+  ],
+  [
+   "t",
+   [
+    "du *wirst*",
+    "ihr werdet"
+   ]
+  ],
+  [
+   "t",
+   [
+    "er/sie/es *wird*",
+    "sie/Sie werden"
+   ]
+  ],
+  [
+   "k",
+   "du *wirst* ve er *wird*: kökte e → i. Perfekt: *ist … geworden*. Präteritum: *wurde*."
+  ],
+  [
+   "s",
+   "Sıfatla, meslekle, yaşla"
+  ],
+  [
+   "x",
+   [
+    "Das Wetter *wird* besser. · Im Winter *wird* es früh dunkel.",
+    "Hava düzeliyor. · Kışın erken kararıyor."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Sie will Ärztin *werden*. · Er *ist* Vater *geworden*.",
+    "Doktor olmak istiyor. (meslekte artikel yok) · Baba oldu."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Ich *werde* morgen 30.",
+    "Yarın 30 yaşına giriyorum."
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Du wirdst müde.",
+    "Du wirst müde.",
+    "du wirst"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Er hat Vater geworden.",
+    "Er ist Vater geworden.",
+    "Perfekt sein ile"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich werde nervöse.",
+    "Ich werde nervös.",
+    "sıfat ek almaz"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Im Winter ___ es früh dunkel.",
+    "wird"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Du ___ ja ganz rot!",
+    "wirst"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Er ist letztes Jahr Vater ___.",
+    "geworden"
+   ]
+  ]
+ ]
+}

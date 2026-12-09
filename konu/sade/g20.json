@@ -1,0 +1,121 @@
+{
+ "t": "Nereye, nerede, nereden: *zu, nach, bei, aus, von*",
+ "b": [
+  [
+   "p",
+   "Yön ve yer bildiren bu beş edat hep Dativ alır. Hangisini seçeceğin, gittiğin yerin türüne bağlıdır: kişi mi, şehir mi, ev mi?"
+  ],
+  [
+   "th",
+   [
+    "Soru",
+    "Kişi / kurum",
+    "Şehir / ülke",
+    "Ev"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Nereye? (Wohin?)",
+    "*zu* (zum Arzt, zu Oma)",
+    "*nach* (nach Berlin)",
+    "*nach Hause*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Nerede? (Wo?)",
+    "*bei* (beim Arzt, bei Oma)",
+    "*in* (in Berlin)",
+    "*zu Hause*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Nereden? (Woher?)",
+    "*von* (vom Arzt)",
+    "*aus* (aus der Türkei)",
+    "*von zu Hause*"
+   ]
+  ],
+  [
+   "k",
+   "Eve gidiyorum: *nach Hause*. Evdeyim: *zu Hause*. Doktora: *zum* Arzt, doktordayım: *beim* Arzt."
+  ],
+  [
+   "s",
+   "Kısaltmalar"
+  ],
+  [
+   "p",
+   "zu + dem = *zum*, zu + der = *zur*, bei + dem = *beim*, von + dem = *vom*."
+  ],
+  [
+   "s",
+   "Artikelli ülkeler"
+  ],
+  [
+   "x",
+   [
+    "Ich fliege *in die* Türkei. · Ich komme *aus der* Türkei.",
+    "die Türkei, die Schweiz: nach değil in die / aus der"
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich gehe zu Hause.",
+    "Ich gehe nach Hause.",
+    "yön → nach Hause"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich gehe nach dem Arzt.",
+    "Ich gehe zum Arzt.",
+    "kişi → zu"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Sie kommt von Italien.",
+    "Sie kommt aus Italien.",
+    "köken → aus"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Ich bin heute ___ Hause.",
+    "zu"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Morgen fliegen wir ___ Istanbul.",
+    "nach"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Er wohnt noch ___ seinen Eltern.",
+    "bei"
+   ]
+  ]
+ ]
+}

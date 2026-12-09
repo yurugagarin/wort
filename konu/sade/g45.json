@@ -1,0 +1,156 @@
+{
+ "t": "Belirsiz zamirler: *jemand, niemand, etwas, nichts, man*",
+ "b": [
+  [
+   "p",
+   "Belli olmayan kişi ya da şeyler için kullanılırlar. *niemand* ve *nichts* zaten olumsuzdur; yanlarına *nicht* gelmez."
+  ],
+  [
+   "th",
+   [
+    "Zamir",
+    "Türkçe",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "jemand",
+    "biri",
+    "Hat *jemand* angerufen?"
+   ]
+  ],
+  [
+   "t",
+   [
+    "niemand",
+    "kimse",
+    "*Niemand* war da."
+   ]
+  ],
+  [
+   "t",
+   [
+    "etwas",
+    "bir şey",
+    "Möchtest du *etwas* trinken?"
+   ]
+  ],
+  [
+   "t",
+   [
+    "nichts",
+    "hiçbir şey",
+    "Ich habe *nichts* gegessen."
+   ]
+  ],
+  [
+   "t",
+   [
+    "man",
+    "insan, genel özne",
+    "Hier *darf man* nicht rauchen."
+   ]
+  ],
+  [
+   "s",
+   "*einer / keiner*: bir tane, hiçbiri"
+  ],
+  [
+   "p",
+   "İsmi tekrar etmemek için *ein/kein* zamir gibi kullanılır ve cinsiyete göre ek alır."
+  ],
+  [
+   "th",
+   [
+    "",
+    "eril",
+    "dişil",
+    "nötr"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Nom.",
+    "einer / keiner",
+    "eine / keine",
+    "eins / keins"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Akk.",
+    "einen / keinen",
+    "eine / keine",
+    "eins / keins"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Hast du einen Stift? – Ja, ich habe *einen*. · Nein, ich habe *keinen*.",
+    "Kalemin var mı? – Evet, var. · Hayır, yok."
+   ]
+  ],
+  [
+   "k",
+   "*man* + fiilin *er* çekimi: man *spricht*, man *kann*. *niemand/nichts* + nicht = hata."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich habe nicht nichts gemacht.",
+    "Ich habe nichts gemacht.",
+    "çift olumsuz yok"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Hast du ein Auto? – Nein, ich habe kein.",
+    "… – Nein, ich habe keins.",
+    "zamir: keins"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Man sprechen hier Deutsch.",
+    "Man spricht hier Deutsch.",
+    "man → er çekimi"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Hat ___ meinen Schlüssel gesehen? (biri)",
+    "jemand"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich kenne hier ___. (kimse)",
+    "niemanden"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Hast du ein Handy? – Nein, ich habe ___.",
+    "keins"
+   ]
+  ]
+ ]
+}
