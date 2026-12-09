@@ -1,0 +1,118 @@
+{
+ "t": "Zıtlık: *obwohl* (-e rağmen) · *trotzdem* (yine de)",
+ "b": [
+  [
+   "p",
+   "İkisi de beklenmeyen bir sonucu anlatır ama cümle yapıları farklıdır. *obwohl* yan cümle kurar (fiil sona), *trotzdem* ana cümlede ilk yere oturur (fiil hemen arkasından)."
+  ],
+  [
+   "th",
+   [
+    "",
+    "Kalıp",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "obwohl",
+    "obwohl + … + fiil sonda",
+    "Ich gehe spazieren, *obwohl* es *regnet*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "trotzdem",
+    "trotzdem + fiil + özne",
+    "Es regnet. *Trotzdem gehe ich* spazieren."
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Obwohl* ich krank *bin*, *gehe ich* zur Arbeit.",
+    "Hasta olmama rağmen işe gidiyorum. (yan cümle başta → ana cümle fiille başlar)"
+   ]
+  ],
+  [
+   "k",
+   "*obwohl* = “-e rağmen”, fiili sona yollar. *trotzdem* = “yine de”, fiil hemen arkasında. Aynı ikili: *weil / deshalb*."
+  ],
+  [
+   "th",
+   [
+    "Neden / sonuç",
+    "Zıtlık"
+   ]
+  ],
+  [
+   "t",
+   [
+    "weil … fiil sonda",
+    "obwohl … fiil sonda"
+   ]
+  ],
+  [
+   "t",
+   [
+    "deshalb + fiil",
+    "trotzdem + fiil"
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Obwohl es regnet, wir gehen spazieren.",
+    "Obwohl es regnet, gehen wir spazieren.",
+    "yan cümle başta → fiil önce"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Es regnet. Trotzdem wir gehen spazieren.",
+    "Es regnet. Trotzdem gehen wir spazieren.",
+    "trotzdem + fiil"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich trinke Kaffee, trotzdem ich müde bin.",
+    "Ich trinke Kaffee, obwohl ich müde bin.",
+    "fiil sonda → obwohl"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Ich gehe zur Arbeit, ___ ich krank bin.",
+    "obwohl"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Sie ist müde. ___ arbeitet sie weiter.",
+    "Trotzdem"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Obwohl es spät war, ___ die Kinder nicht müde. (sein, Prät.)",
+    "waren"
+   ]
+  ]
+ ]
+}

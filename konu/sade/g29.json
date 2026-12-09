@@ -1,0 +1,106 @@
+{
+ "t": "İki parçalı bağlaçlar: *sowohl … als auch, weder … noch …*",
+ "b": [
+  [
+   "p",
+   "Bu bağlaçlar iki şeyi birlikte bağlar. Parçalar kalıp olarak ezberlenir."
+  ],
+  [
+   "th",
+   [
+    "Bağlaç",
+    "Türkçe",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "sowohl … als auch",
+    "hem … hem de",
+    "Ich spreche *sowohl* Türkisch *als auch* Deutsch."
+   ]
+  ],
+  [
+   "t",
+   [
+    "weder … noch",
+    "ne … ne de",
+    "Ich habe *weder* Zeit *noch* Geld."
+   ]
+  ],
+  [
+   "t",
+   [
+    "entweder … oder",
+    "ya … ya da",
+    "*Entweder* du kommst mit, *oder* du bleibst zu Hause."
+   ]
+  ],
+  [
+   "t",
+   [
+    "nicht nur … sondern auch",
+    "sadece … değil, … de",
+    "Sie ist *nicht nur* klug, *sondern auch* nett."
+   ]
+  ],
+  [
+   "k",
+   "*weder … noch* zaten olumsuz: yanına *kein/nicht* gelmez. *sowohl*'un eşi *als auch* (auch düşmez). *nicht nur*'un eşi *sondern auch* (aber değil)."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich trinke weder Kaffee oder Tee.",
+    "Ich trinke weder Kaffee noch Tee.",
+    "weder → noch"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Sie ist nicht nur schön, aber auch klug.",
+    "Sie ist nicht nur schön, sondern auch klug.",
+    "sondern auch"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich habe weder keinen Hunger noch Durst.",
+    "Ich habe weder Hunger noch Durst.",
+    "çift olumsuz yok"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Er trinkt ___ Kaffee noch Tee.",
+    "weder"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Wir fahren entweder nach Spanien ___ nach Italien.",
+    "oder"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Das Hotel war sowohl billig ___ sauber.",
+    "als auch"
+   ]
+  ]
+ ]
+}

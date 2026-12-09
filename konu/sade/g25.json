@@ -1,0 +1,145 @@
+{
+ "t": "İlgi cümlesi 2: Dativ (*dem, der, denen*) ve edatlı",
+ "b": [
+  [
+   "p",
+   "İlgi cümlesinde zamir yan cümledeki göreve göre hâl alır. Fiil Dativ istiyorsa (*helfen, danken, gehören*) ya da önünde Dativ edatı varsa (*mit, bei, von*) ilgi zamiri Dativ olur."
+  ],
+  [
+   "th",
+   [
+    "",
+    "eril",
+    "dişil",
+    "nötr",
+    "çoğul"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Nominativ",
+    "der",
+    "die",
+    "das",
+    "die"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Akkusativ",
+    "den",
+    "die",
+    "das",
+    "die"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Dativ",
+    "*dem*",
+    "*der*",
+    "*dem*",
+    "*denen*"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Das ist der Freund, *dem* ich oft *helfe*.",
+    "Bu, sık sık yardım ettiğim arkadaş. (helfen + Dativ)"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Die Leute, *denen* ich geschrieben habe, …",
+    "Yazdığım insanlar … (çoğul Dativ: denen)"
+   ]
+  ],
+  [
+   "s",
+   "Edatlı ilgi cümlesi: edat zamirin önünde"
+  ],
+  [
+   "x",
+   [
+    "Das ist die Kollegin, *mit der* ich arbeite.",
+    "Bu, birlikte çalıştığım meslektaş."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Die Stadt, *in der* ich wohne, ist schön.",
+    "Oturduğum şehir güzel."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Der Urlaub, *auf den* ich mich freue, …",
+    "Dört gözle beklediğim tatil … (sich freuen auf + Akk)"
+   ]
+  ],
+  [
+   "k",
+   "Edat başa gelir ve hâli edat belirler: *mit dem / mit der / mit denen*, *auf den / auf die*. Çoğul Dativ: *denen* (den değil)."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Das ist der Freund, den ich helfe.",
+    "Das ist der Freund, dem ich helfe.",
+    "helfen → Dativ"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Die Stadt, der ich wohne in.",
+    "Die Stadt, in der ich wohne.",
+    "edat zamirin önüne"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Die Leute, dem ich geschrieben habe …",
+    "Die Leute, denen ich geschrieben habe …",
+    "çoğul → denen"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Das ist der Kollege, mit ___ ich trainiere.",
+    "dem"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Die Kinder, ___ ich Deutsch beibringe, sind nett.",
+    "denen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Die Firma, bei ___ er arbeitet, ist groß.",
+    "der"
+   ]
+  ]
+ ]
+}

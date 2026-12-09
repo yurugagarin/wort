@@ -1,0 +1,139 @@
+{
+ "t": "Genitiv: *das Auto des Mannes* · *wegen, trotz, während*",
+ "b": [
+  [
+   "p",
+   "Genitiv sahipliği gösterir (“adamın arabası”). Konuşmada çoğu zaman *von* + Dativ ile söylenir (*das Auto von meinem Vater*), ama yazıda ve sınavda Genitiv beklenir."
+  ],
+  [
+   "th",
+   [
+    "",
+    "eril",
+    "dişil",
+    "nötr",
+    "çoğul"
+   ]
+  ],
+  [
+   "t",
+   [
+    "belirli",
+    "*des* Mann*es*",
+    "*der* Frau",
+    "*des* Kind*es*",
+    "*der* Kinder"
+   ]
+  ],
+  [
+   "t",
+   [
+    "belirsiz / iyelik",
+    "eines / meines Vater*s*",
+    "einer / meiner Mutter",
+    "eines / meines Buch*es*",
+    "meiner Eltern"
+   ]
+  ],
+  [
+   "k",
+   "Eril ve nötr isim *-s* ya da *-es* alır (tek heceli: *-es*). Dişil ve çoğul isim değişmez. Artikel: *des* (eril/nötr), *der* (dişil/çoğul)."
+  ],
+  [
+   "s",
+   "Genitiv alan edatlar"
+  ],
+  [
+   "th",
+   [
+    "Edat",
+    "Türkçe",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "wegen",
+    "yüzünden",
+    "*Wegen des* Regens bleiben wir zu Hause."
+   ]
+  ],
+  [
+   "t",
+   [
+    "trotz",
+    "-e rağmen",
+    "*Trotz der* Kälte gehen wir spazieren."
+   ]
+  ],
+  [
+   "t",
+   [
+    "während",
+    "sırasında",
+    "*Während des* Films hat er geschlafen."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Das ist das Auto *meines Bruders*.",
+    "Bu, ağabeyimin arabası."
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "das Auto des Vater",
+    "das Auto des Vaters",
+    "eril → -s"
+   ]
+  ],
+  [
+   "w",
+   [
+    "die Farbe des Tasche",
+    "die Farbe der Tasche",
+    "dişil → der"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Trotz der Müdigkeit er hat weitergearbeitet.",
+    "Trotz der Müdigkeit hat er weitergearbeitet.",
+    "edat grubu başta → fiil 2."
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Das ist das Fahrrad ___ Lehrers.",
+    "des"
+   ]
+  ],
+  [
+   "q",
+   [
+    "___ des Unfalls war die Straße gesperrt. (yüzünden)",
+    "Wegen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Die Wohnung meines ___ ist groß. (Bruder)",
+    "Bruders"
+   ]
+  ]
+ ]
+}

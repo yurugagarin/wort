@@ -1,0 +1,104 @@
+{
+ "t": "Amaç: *um … zu* · *damit*",
+ "b": [
+  [
+   "p",
+   "“… için, … diye” anlamında. Seçim öznelere bağlıdır: iki cümlede de aynı kişi ise *um … zu*, farklı kişiler ise *damit*."
+  ],
+  [
+   "th",
+   [
+    "Özne",
+    "Kalıp",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "aynı",
+    "um + … + zu + mastar",
+    "Ich lerne Deutsch, *um* in Deutschland *zu arbeiten*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "farklı",
+    "damit + yan cümle (fiil sonda)",
+    "Ich spreche langsam, *damit* du mich *verstehst*."
+   ]
+  ],
+  [
+   "k",
+   "*um … zu*: mastar en sonda, önünde *zu* (ayrılan fiilde ortada: *um abzunehmen*). *damit*: fiil sonda. Soru: *Wozu?* (ne için?)"
+  ],
+  [
+   "x",
+   [
+    "Er geht ins Fitnessstudio, *um abzunehmen*.",
+    "Kilo vermek için spor salonuna gidiyor."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Die Eltern arbeiten viel, *damit* die Kinder studieren *können*.",
+    "Çocuklar okuyabilsin diye ebeveynler çok çalışıyor."
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Ich lerne Deutsch, um in Deutschland arbeiten.",
+    "Ich lerne Deutsch, um in Deutschland zu arbeiten.",
+    "zu eksik"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich spreche laut, um du mich hörst.",
+    "Ich spreche laut, damit du mich hörst.",
+    "özne farklı → damit"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Sie kauft Gemüse, um zu kochen eine Suppe.",
+    "Sie kauft Gemüse, um eine Suppe zu kochen.",
+    "zu + mastar en sonda"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Ich lerne viel, ___ die Prüfung zu bestehen.",
+    "um"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich erkläre es noch einmal, ___ alle es verstehen.",
+    "damit"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Er geht ins Fitnessstudio, um ___. (abnehmen)",
+    "abzunehmen"
+   ]
+  ]
+ ]
+}

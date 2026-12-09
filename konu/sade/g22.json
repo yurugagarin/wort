@@ -1,0 +1,112 @@
+{
+ "t": "Zaman: *als* mi *wenn* mi?",
+ "b": [
+  [
+   "p",
+   "İkisi de “-dığında” demektir. Seçim zamana ve tekrara bağlıdır. İkisi de yan cümle kurar; fiil sona gider."
+  ],
+  [
+   "th",
+   [
+    "",
+    "Ne zaman?",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "*als*",
+    "geçmişte bir kez ya da bir dönem",
+    "*Als* ich ein Kind *war*, wohnte ich in Ankara."
+   ]
+  ],
+  [
+   "t",
+   [
+    "*wenn*",
+    "geçmişte her seferinde (immer wenn)",
+    "*Immer wenn* ich ihn *anrief*, war er weg."
+   ]
+  ],
+  [
+   "t",
+   [
+    "*wenn*",
+    "şimdi ya da gelecek",
+    "*Wenn* ich Zeit *habe*, lese ich."
+   ]
+  ],
+  [
+   "k",
+   "Geçmiş + bir kez → *als*. Geri kalan her şey → *wenn*. Soru “ne zaman?” ise *wann* (Weißt du, *wann* der Film beginnt?)."
+  ],
+  [
+   "x",
+   [
+    "*Als* ich nach Deutschland *kam*, konnte ich kein Deutsch.",
+    "Almanya'ya geldiğimde Almanca bilmiyordum. (bir kez)"
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Wenn* du in Hamburg *bist*, ruf mich an.",
+    "Hamburg'a varınca beni ara. (gelecek)"
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Wenn ich ein Kind war, spielte ich viel.",
+    "Als ich ein Kind war, spielte ich viel.",
+    "geçmiş dönem → als"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Als ich morgen frei habe, …",
+    "Wenn ich morgen frei habe, …",
+    "gelecek → wenn"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Wann ich in Istanbul war, …",
+    "Als ich in Istanbul war, …",
+    "wann sadece soru"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "___ ich 18 wurde, habe ich den Führerschein gemacht.",
+    "Als"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Immer ___ es schneit, freuen sich die Kinder.",
+    "wenn"
+   ]
+  ],
+  [
+   "q",
+   [
+    "___ du Hilfe brauchst, sag Bescheid.",
+    "Wenn"
+   ]
+  ]
+ ]
+}
