@@ -1,0 +1,120 @@
+{
+ "t": "Edilgen 2: geçmiş ve modal (*wurde, ist … worden, muss … werden*)",
+ "b": [
+  [
+   "p",
+   "Edilgenin şimdiki zamanını biliyorsun (*Das Auto wird repariert*). Geçmişte ve modal fiille de kurulur; sadece *werden* değişir, Partizip II yine en sondadır."
+  ],
+  [
+   "th",
+   [
+    "Zaman",
+    "Kalıp",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Präsens",
+    "wird + Partizip",
+    "Das Haus *wird* gebaut."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Präteritum",
+    "*wurde* + Partizip",
+    "Das Haus *wurde* 1950 gebaut."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Perfekt",
+    "*ist* + Partizip + *worden*",
+    "Das Haus *ist* gebaut *worden*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Modal",
+    "*muss / kann / darf* + Partizip + *werden*",
+    "Das Haus *muss* renoviert *werden*."
+   ]
+  ],
+  [
+   "k",
+   "Edilgen Perfekt'te *worden* (ge- yok); *geworden* sadece “oldu” anlamında: *Er ist Vater geworden*. Modal edilgende sonda mastar *werden*."
+  ],
+  [
+   "x",
+   [
+    "Mein Fahrrad *ist* gestohlen *worden*!",
+    "Bisikletim çalındı!"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Hier *darf* nicht geparkt *werden*.",
+    "Burada park edilemez."
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Das Auto ist repariert geworden.",
+    "Das Auto ist repariert worden.",
+    "edilgen → worden"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Die Briefe wurde gestern geschickt.",
+    "Die Briefe wurden gestern geschickt.",
+    "çoğul → wurden"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Der Termin hat abgesagt worden.",
+    "Der Termin ist abgesagt worden.",
+    "sein ile"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Das Museum ___ 1890 eröffnet. (Prät.)",
+    "wurde"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Das Paket ist gestern gebracht ___.",
+    "worden"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Die Rechnung muss bis Freitag bezahlt ___.",
+    "werden"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "t": "Keşke ve -mış gibi: *Wenn ich doch …!* · *als ob*",
+ "b": [
+  [
+   "p",
+   "Konjunktiv II ile gerçekleşmemiş dilek (keşke) ve gerçek olmayan karşılaştırma (-mış gibi) anlatılır."
+  ],
+  [
+   "s",
+   "Keşke"
+  ],
+  [
+   "th",
+   [
+    "Bugün",
+    "Geçmiş"
+   ]
+  ],
+  [
+   "t",
+   [
+    "*Wenn* ich *doch* mehr Zeit *hätte*!",
+    "*Hätte* ich *doch* mehr *gelernt*!"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Ich *wünschte*, du *wärst* hier.",
+    "*Wäre* ich *doch* zu Hause *geblieben*!"
+   ]
+  ],
+  [
+   "s",
+   "-mış gibi: als ob"
+  ],
+  [
+   "p",
+   "*als ob* yan cümle kurar, fiil sonda ve Konjunktiv II: *Er tut so, als ob er krank wäre.*"
+  ],
+  [
+   "x",
+   [
+    "Er tut so, *als ob* er alles *wüsste*.",
+    "Her şeyi biliyormuş gibi davranıyor."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Du siehst aus, *als ob* du nicht geschlafen *hättest*.",
+    "Hiç uyumamış gibi görünüyorsun."
+   ]
+  ],
+  [
+   "k",
+   "Keşke: *Wenn ich doch … hätte/wäre!* ya da fiille başla: *Hätte ich doch …!* · -mış gibi: *als ob* + … + *wäre/hätte/würde* en sonda."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Wenn ich doch mehr Geld habe!",
+    "Wenn ich doch mehr Geld hätte!",
+    "gerçek dışı → hätte"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Sie tut so, als ob sie ist krank.",
+    "Sie tut so, als ob sie krank wäre.",
+    "fiil sona, Konj. II"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Wenn ich doch fliegen kann!",
+    "Wenn ich doch fliegen könnte!",
+    "könnte"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Wenn ich doch mehr Zeit ___! (haben)",
+    "hätte"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Er tut so, als ob er krank ___. (sein)",
+    "wäre"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Hätte ich doch nur mehr ___! (lernen)",
+    "gelernt"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "t": "*indem* (-erek) · *sodass* (öyle ki)",
+ "b": [
+  [
+   "p",
+   "İkisi de yan cümle kurar, fiil sona gider. *indem* bir işi NASIL yaptığını, *sodass* bir şeyin SONUCUNU anlatır."
+  ],
+  [
+   "th",
+   [
+    "Bağlaç",
+    "Soru",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "indem",
+    "Nasıl? (yöntem)",
+    "Ich lerne Wörter, *indem* ich sie *aufschreibe*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "sodass",
+    "Sonuç ne oldu?",
+    "Es regnete stark, *sodass* wir zu Hause *blieben*."
+   ]
+  ],
+  [
+   "t",
+   [
+    "so … dass",
+    "o kadar … ki",
+    "Ich war *so* müde, *dass* ich sofort *einschlief*."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Wie bleibst du fit? – *Indem* ich jeden Tag Rad *fahre*.",
+    "Nasıl formda kalıyorsun? – Her gün bisiklete binerek."
+   ]
+  ],
+  [
+   "k",
+   "*indem* = -erek (Türkçedeki -arak). *sodass* tek kelime; *so* bir sıfatın önündeyse *dass* ayrı: *so laut, dass …*"
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Er spart Geld, indem kocht er selbst.",
+    "Er spart Geld, indem er selbst kocht.",
+    "fiil sona"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Der Bus kam nicht, indem ich zu spät kam.",
+    "Der Bus kam nicht, sodass ich zu spät kam.",
+    "sonuç → sodass"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich habe so viel gegessen, sodass ich müde bin.",
+    "Ich habe so viel gegessen, dass ich müde bin.",
+    "so … dass"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Ich verbessere mein Deutsch, ___ ich Filme sehe.",
+    "indem"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Es schneite stark, ___ die Schule geschlossen wurde.",
+    "sodass"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Er war ___ krank, dass er nicht arbeiten konnte.",
+    "so"
+   ]
+  ]
+ ]
+}

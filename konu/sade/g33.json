@@ -1,0 +1,108 @@
+{
+ "t": "*je … desto*: ne kadar … o kadar",
+ "b": [
+  [
+   "p",
+   "İki şeyin birlikte arttığını ya da azaldığını anlatır. İki yarısında da karşılaştırma (*mehr, besser, älter*) kullanılır ama fiilin yeri farklıdır."
+  ],
+  [
+   "th",
+   [
+    "Yarım",
+    "Kalıp"
+   ]
+  ],
+  [
+   "t",
+   [
+    "1. yarım (yan cümle)",
+    "*Je* + karşılaştırma + … + fiil sonda"
+   ]
+  ],
+  [
+   "t",
+   [
+    "2. yarım (ana cümle)",
+    "*desto / umso* + karşılaştırma + fiil + özne"
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Je mehr* ich *lerne*, *desto mehr verstehe ich*.",
+    "Ne kadar çok öğrenirsem o kadar çok anlıyorum."
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Je älter* er *wird*, *desto ruhiger wird er*.",
+    "Yaşlandıkça daha sakin oluyor."
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Je früher*, *desto besser*.",
+    "Ne kadar erken o kadar iyi. (kısa kalıp)"
+   ]
+  ],
+  [
+   "k",
+   "Je … fiil SONDA, desto … fiil HEMEN SONRA. İkisinde de karşılaştırma: gut → besser, viel → mehr, gern → lieber."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Je mehr ich lerne, desto ich verstehe mehr.",
+    "Je mehr ich lerne, desto mehr verstehe ich.",
+    "desto + karşılaştırma + fiil"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Je mehr du übst, desto gut sprichst du.",
+    "Je mehr du übst, desto besser sprichst du.",
+    "karşılaştırma: besser"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Je länger ich warte, je nervöser werde ich.",
+    "Je länger ich warte, desto nervöser werde ich.",
+    "ikinci yarım: desto"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Je mehr ich esse, desto ___ werde ich. (dick)",
+    "dicker"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Je früher du kommst, desto mehr Zeit ___. (wir haben)",
+    "haben wir"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Je ___ die Wohnung ist, desto höher ist die Miete. (groß)",
+    "größer"
+   ]
+  ]
+ ]
+}
