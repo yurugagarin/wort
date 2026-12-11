@@ -332,3 +332,13 @@ Sorun: konu görevi günde tek aşamayla bitiyordu, günün konusu gün boyu sab
 - [x] Masaüstünde bir işi tutup başka güne sürükle-bırak. Telefonda günler renkli çizgiler; güne dokununca ayrıntı.
 - [x] Ajanda ve "+ ekle"ye Kelime çalışması satırı; satıra dokununca Kelime sekmesi o seviyede açılır; o gün o seviyede 10 kelimelik yazarak çalışma bitince satır kendiliğinden ✓. Ajanda'da tatil / kelime günü / yoğun gün etiketleri. "Planı baştan oluştur" tatilleri, pazar ayarını ve kelime satırlarını korur.
 - [x] Denetim: tatil (1 gün +1, kaldırınca geri), 9 günlük tatil aralığı (+8 çalışma günü), yoğun gün (−1, geri alınca eski hâl), kelime günü (+1/geri), her gün kelime (plan oynamaz), gün aşırı (+11/geri), pazar aç/kapa (aynı plana döner), sürükle-bırak, kelime oturumu → ✓, yenileme sonrası sekme; masaüstü ve telefon; eski testler (genel, ajanda, kelime) hatasız.
+
+## Tur 35 · Konuları ben yerleştiririm, tekrarlar pazar (11 Aralık)
+- [x] Ajanda: otomatik konu planı kaldırıldı. Geçişte toplu üretilmiş yapılmamış işler silinir; ✓ konulan konular, elle eklenen işler ve tatiller kalır; ✓ konuların tekrarları kurulur.
+- [x] Konuyu güne kullanıcı koyar: günün altındaki "+ konu ekle", konu listesindeki tarih kutusu, Takvim'de "Seç" sonra güne dokun ya da sürükle. Pazara konu konmaz.
+- [x] Tekrar programı yalnız pazar: konu ✓ olunca ilk tekrar ilk pazar, sonra 2, 4, 8 hafta sonra (Zorlandım: 1 hafta sonra yeniden). Kaçırılan tekrar sonraki pazara kayar; "Kaçırılan tekrarlar" kartı. Planlanan konuların tekrarları takvimde soluk tahmin.
+- [x] Konu sayfası (Ajanda'dan): sade anlatım + bu konunun ezber tabloları; tam anlatımda "Önce bunları bil", okuma ve konu sayfasındaki sekmeli bölüm (Ders / Tablolar / Kelimeler / Örnekler / Notlarım) aynen; tekrar günü kartı (Hatırladım / Zorlandım / Geri al).
+- [x] Takvim: yıl bakışı gün numaralı küçük aylar (en az 6 ay, sınav ayına kadar); pazar hücrelerinde "↻ N tekrar"; yan tarafta konu listesi.
+- [x] Yeni sekmeler: Tablolar (kolay ezberleme yöntemi, seviye/durum süzgeçleri, takvim, bütün tablolar), Geçmiş (gün gün ne çalıştım + not). Kelime sekmesine takvim (ezberlenen, yazılan, elle eklenen "bugün 10 kelime").
+- [x] Eski bölümler (Bugün, Yol, Kütüphane, Ben) sağ üste taşındı; telefonda "Eski ▾" menüsü. Hiçbiri silinmedi.
+- [x] Denetim: eski otomatik planlı veriden geçiş, yerleştirme yolları, pazar reddi, tekrar işaretleme, takvim, kelime takvimi, geçmiş notu, eski sekmeler, sayfa yenileme, telefon; 46 sade anlatım, smoke ve kelime testleri hatasız.
