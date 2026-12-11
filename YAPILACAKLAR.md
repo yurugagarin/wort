@@ -342,3 +342,11 @@ Sorun: konu görevi günde tek aşamayla bitiyordu, günün konusu gün boyu sab
 - [x] Yeni sekmeler: Tablolar (kolay ezberleme yöntemi, seviye/durum süzgeçleri, takvim, bütün tablolar), Geçmiş (gün gün ne çalıştım + not). Kelime sekmesine takvim (ezberlenen, yazılan, elle eklenen "bugün 10 kelime").
 - [x] Eski bölümler (Bugün, Yol, Kütüphane, Ben) sağ üste taşındı; telefonda "Eski ▾" menüsü. Hiçbiri silinmedi.
 - [x] Denetim: eski otomatik planlı veriden geçiş, yerleştirme yolları, pazar reddi, tekrar işaretleme, takvim, kelime takvimi, geçmiş notu, eski sekmeler, sayfa yenileme, telefon; 46 sade anlatım, smoke ve kelime testleri hatasız.
+
+## Tur 36 · Ekle listesi, ilerleme çubukları, takvimde sırayla yerleştir, kelime kaldır (11 Aralık)
+- [x] Tıklamadan sonra "yenileniyor" hissi: aynı sekmede/sayfada yeniden çizimde açılış animasyonu oynamaz (yalnız sekme ya da sayfa değişince); sayfa ve takvim yan sütunu kaydırma yerini korur.
+- [x] Ajanda: her günde "+ konu · kelime · tekrar ekle" listesi; seçtiğin an eklenir ("Ekle" yok, başka güne geçince kaybolmaz), bir güne birden çok şey. Sıradaki konu "→ … · sıradaki". Kelime çalışması (A1 … B1.2, konu kelimeleri) ve genel tekrar da listede; pazar yalnız genel tekrar ve kelime.
+- [x] Ajanda üstünde 4 ince çubuk: A2.1, A2.2, B1.1, B1.2 · çalışılan konu yüzdesi (ve oturan). Dokununca o seviyenin konu listesi.
+- [x] Takvim: "Sırayla yerleştir" → güne dokun, konu konur ve sıradaki konu seçili gelir (Atla / Bitti); küçük aylarda da dokunarak. Takvimdeki konuya dokun → başka güne dokun: taşınır. Gün ayrıntısı geniş ekranda solda yapışık, dar ekranda alttan açılır; takvim aşağı itilmez, sayfa kaymaz.
+- [x] Yapışık öğeler çalışmıyordu (html/body overflow-x:hidden): overflow-x:clip ile düzeltildi; üst başlık eskisi gibi kaymaz.
+- [x] Kelime: her satırda ✕ ile listeden kaldır (S.ban, eşitlenir), "Kaldırdıklarım" süzgecinde Geri al; kaldırılanlar sayılara ve yazarak çalışmaya girmez.
