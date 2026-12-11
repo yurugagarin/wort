@@ -350,3 +350,11 @@ Sorun: konu görevi günde tek aşamayla bitiyordu, günün konusu gün boyu sab
 - [x] Takvim: "Sırayla yerleştir" → güne dokun, konu konur ve sıradaki konu seçili gelir (Atla / Bitti); küçük aylarda da dokunarak. Takvimdeki konuya dokun → başka güne dokun: taşınır. Gün ayrıntısı geniş ekranda solda yapışık, dar ekranda alttan açılır; takvim aşağı itilmez, sayfa kaymaz.
 - [x] Yapışık öğeler çalışmıyordu (html/body overflow-x:hidden): overflow-x:clip ile düzeltildi; üst başlık eskisi gibi kaymaz.
 - [x] Kelime: her satırda ✕ ile listeden kaldır (S.ban, eşitlenir), "Kaldırdıklarım" süzgecinde Geri al; kaldırılanlar sayılara ve yazarak çalışmaya girmez.
+
+## Tur 37 · Tekrar günlerini ben koyarım; Takvimdekiler listesi; ✕ ile çıkar (11 Aralık)
+- [x] Otomatik pazar tekrarı (1-2-4-8 hafta, Hatırladım/Zorlandım, kaçırılan tekrarlar) kaldırıldı. Yerine "↻ Tekrar" satırı: + ekle listesinden istenen güne konur; açınca o güne kadar çalışılan ve planlanan bütün konular listelenir (son tekrardan beri gelenler üstte). Her konuya "tekrar ettim" ✓ (e.dn); hepsi ✓ olunca tekrar tamam.
+- [x] Takvim · Tatil ve pazar tekrarları: "Her pazara tekrar koy" (sınav tarihine kadar, yoksa 6 ay) ve "Gelecek pazarlardaki boş tekrarları kaldır". Ajanda'da tekrar günü yoksa aynı düğme.
+- [x] Takvim sağ sütun "Takvimdekiler": konan ve çalışılan konular tarih sırasıyla (Taşı, ✕), altında tekrar günleri. Sol liste yalnız henüz konmamış konular ("N kaldı"). Dar ekranda sağ liste sol listenin altında.
+- [x] ✕ ile çıkar: Ajanda ve gün paneli satırlarında, Takvimdekiler listesinde, takvim hücresinde (fare üstündeyken). Çıkarınca "Geri al" düğmeli bildirim (5 sn). Çalışıldı işaretli konu çıkarılırken sorar.
+- [x] "Bunları tekrar programına al" → "Takvime “çalışıldı” olarak ekle" (eski bölümde çalışılan konular).
+- [x] Konu sayfası tekrar listesinden açılınca "Tekrar ettim ✓" kartı; değilse "Çalışıldı … · son tekrar …". Geçmiş: tekrar edilen konular o günde.
