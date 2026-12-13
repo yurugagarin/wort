@@ -1,0 +1,52 @@
+# g50 · Zustandspassiv: sein + Partizip II (B1.2)
+Y|Die Tür ___ geöffnet. Komm rein! (durum: açık)|ist||Durum, sonuç → *sein* + Partizip II.
+Y|Pass auf, das Fenster ___ gerade geöffnet. (süreç: biri şu an açıyor)|wird||Süreç (*gerade*) → *werden* + Partizip II.
+Y|Am Sonntag sind die Geschäfte ___. (schließen)|geschlossen||*schließen* → Partizip II *geschlossen*.
+Y|Rauchen ist hier ___. (verbieten)|verboten||*verbieten* → *verboten* (yasak).
+Y|Als wir ankamen, ___ der Tisch schon gedeckt. (sein, geçmiş)|war||Geçmişteki durum → *war* + Partizip II.
+Y|Der Tisch ist für 20 Uhr ___. (reservieren)|reserviert||*reservieren* → *reserviert* (ge- yok: -ieren fiilleri).
+Y|Keine Sorge, das Problem ist schon ___. (lösen)|gelöst||*lösen* → *gelöst*.
+Y|Das Konzert ist ___. Es gibt keine Karten mehr. (ausverkaufen)|ausverkauft||*ausverkauft* = biletleri tükenmiş.
+Y|Die Arbeit ist ___. Wir können nach Hause gehen. (erledigen)|erledigt||*erledigen* → *erledigt* (halledilmiş).
+Y|Das Bad ist schon ___. (putzen)|geputzt||*putzen* → *geputzt*.
+Y|Gestern ___ das Museum geschlossen. (sein, geçmiş)|war||Geçmişteki durum → *war*.
+Y|Das Formular muss bis Freitag ausgefüllt ___. (durum)|sein||Modal + Partizip II + *sein*: cumaya kadar doldurulmuş olmalı.
+Y|Mein Auto ___ endlich repariert. Ich kann es abholen. (durum)|ist||Tamir bitti, sonuç → *ist repariert*.
+Y|Die Bank ___ heute bis 16 Uhr geöffnet. (durum)|ist||Açık olma durumu → *ist geöffnet*.
+S|Die Bäckerei ___ heute geschlossen. (durum: kapalı)|ist|wird|hat|Durum → *ist geschlossen*. *wird geschlossen* kapatılma işini anlatır.
+S|Pssst! Das Baby ___ gerade gebadet. (süreç)|wird|ist|hat|Süreç (*gerade*) → *wird gebadet*.
+S|Als ich nach Hause kam, ___ die Küche schon sauber und aufgeräumt.|war|wurde|hatte|Geldiğimde iş bitmiş, sonuç görünüyor → durum: *war … aufgeräumt*.
+S|Der Parkplatz ist ___.|reserviert|reservieren|reservierte|*sein* + Partizip II → *reserviert*.
+S|Das Problem ist schon ___.|gelöst|lösen|gelösen|*sein* + Partizip II → *gelöst*.
+S|Das Fenster ist geöffnet. Wer hat es ___?|geöffnet|öffnet|geöffnen|Perfekt: *hat … geöffnet* (aktif cümle).
+S|Ich habe die Tür abgeschlossen. Jetzt ist die Tür ___.|abgeschlossen|abschließen|abschloss|Sonuç durumu: *ist abgeschlossen* (Partizip II).
+S|Hier ist das Parken ___.|verboten|verbietet|verbot|*sein* + Partizip II → *verboten*.
+H|Rauchen ist hier verbieten.|Rauchen ist hier verboten.||*sein* + Partizip II: *verboten*.
+H|Das Problem ist schon gelösen.|Das Problem ist schon gelöst.||Partizip II *gelöst*.
+H|Die Tür hat geöffnet.|Die Tür ist geöffnet.||Durum edilgeni *sein* ile kurulur.
+H|Als wir kamen, ist der Tisch schon gedeckt.|Als wir kamen, war der Tisch schon gedeckt.||Geçmişteki durum → *war*.
+H|Das Museum ist montags geschlossen.|=|Doğru: durum, *sein* + Partizip II.
+H|Der Tisch ist für vier Personen reserviert.|=|Doğru.
+H|Das Formular muss bis Montag ausgefüllt sein.|=|Doğru: modal + Partizip II + *sein*.
+H|Das Konzert ist ausverkaufen.|Das Konzert ist ausverkauft.||Partizip II *ausverkauft*.
+D|Durum edilgenine çevir.|Die Tür wird geöffnet.|Die Tür ist geöffnet.||Süreç (*wird*) → durum (*ist*).
+D|Durum edilgenine çevir.|Das Auto wird repariert.|Das Auto ist repariert.||*wird repariert* → *ist repariert*.
+D|Durum edilgenine çevir (geçmiş).|Das Fenster wurde geschlossen.|Das Fenster war geschlossen.||*wurde* → *war*.
+D|Aktif cümlenin sonucunu söyle (durum).|Ich habe den Tisch gedeckt.|Der Tisch ist gedeckt.||Sonuç → *ist* + Partizip II.
+D|Aktif cümlenin sonucunu söyle (durum).|Wir haben das Problem gelöst.|Das Problem ist gelöst.||Sonuç → *ist gelöst*.
+D|Aktif cümlenin sonucunu söyle (durum).|Der Hausmeister hat die Heizung repariert.|Die Heizung ist repariert.||Sonuç → *ist repariert*.
+D|Süreç edilgenine çevir.|Die Tür ist geschlossen.|Die Tür wird geschlossen.||Durum (*ist*) → süreç (*wird*).
+D|Geçmişe çevir.|Das Geschäft ist geschlossen.|Das Geschäft war geschlossen.||Geçmişteki durum → *war*.
+C|Kapı açık.|Die Tür ist geöffnet.|Die Tür ist offen.|açık (durum) → *ist geöffnet* (ya da *offen*).
+C|Dükkân pazar günleri kapalı.|Das Geschäft ist sonntags geschlossen.|Das Geschäft ist am Sonntag geschlossen./Sonntags ist das Geschäft geschlossen./Am Sonntag ist das Geschäft geschlossen./Das Geschäft ist sonntags zu./Der Laden ist sonntags geschlossen.|kapalı → *ist geschlossen*.
+C|Burada sigara içmek yasak.|Rauchen ist hier verboten.|Hier ist Rauchen verboten./Das Rauchen ist hier verboten./Hier ist das Rauchen verboten.|yasak → *ist verboten*.
+C|Masa çoktan kurulu.|Der Tisch ist schon gedeckt.|Der Tisch ist bereits gedeckt.|kurulu → *ist gedeckt*.
+C|Bütün biletler tükenmiş.|Alle Karten sind ausverkauft.|Alle Tickets sind ausverkauft./Die Karten sind ausverkauft./Die Tickets sind ausverkauft.|tükenmiş → *sind ausverkauft*.
+C|Geldiğimizde müze kapalıydı.|Als wir kamen, war das Museum geschlossen.|Als wir ankamen, war das Museum geschlossen./Das Museum war geschlossen, als wir kamen./Das Museum war geschlossen, als wir ankamen.|kapalıydı → *war geschlossen*.
+K|Die Bank ist heute bis 16 Uhr geöffnet.|Banka bugün saat 16'ya kadar açık.|Heute ist die Bank bis 16 Uhr geöffnet.
+K|Der Tisch ist für vier Personen reserviert.|Masa dört kişi için ayrılmış.|
+K|Als wir kamen, war das Museum geschlossen.|Geldiğimizde müze kapalıydı.|Das Museum war geschlossen, als wir kamen.
+K|Hier ist das Rauchen verboten.|Burada sigara içmek yasak.|Das Rauchen ist hier verboten.
+O|Liebe Kursteilnehmer, vom 23. Dezember bis zum 2. Januar ist die Sprachschule geschlossen. Das Sekretariat ist ab dem 3. Januar wieder geöffnet. Bitte beachten Sie: Die Kurse im Januar sind schon fast ausgebucht. Nur wenige Plätze sind noch frei.|Sevgili kursiyerler, 23 Aralık'tan 2 Ocak'a kadar dil okulu kapalı. Sekreterlik 3 Ocak'tan itibaren yeniden açık. Lütfen dikkat: Ocak kursları neredeyse dolmuş durumda. Yalnızca birkaç yer boş.|Wann ist das Sekretariat wieder geöffnet?~Ab dem 3. Januar.~Ab dem 23. Dezember.~Ab dem 2. Januar.|Wie ist die Situation bei den Kursen im Januar?~Es gibt nur noch wenige Plätze.~Alle Kurse fallen aus.~Es gibt noch viele Plätze.
+O|Als ich am Montag ins Büro kam, war alles anders: Die Fenster waren geöffnet, die Tische waren aufgeräumt und die Computer waren ausgeschaltet. Auf meinem Tisch lag ein Zettel: „Heute ist das Büro wegen Renovierung geschlossen. Bitte arbeiten Sie von zu Hause.“|Pazartesi büroya geldiğimde her şey farklıydı: Pencereler açıktı, masalar toplanmıştı ve bilgisayarlar kapalıydı. Masamda bir not duruyordu: "Bugün büro tadilat nedeniyle kapalı. Lütfen evden çalışın."|Wie waren die Computer?~Ausgeschaltet.~Eingeschaltet.~Kaputt.|Warum ist das Büro geschlossen?~Wegen einer Renovierung.~Wegen eines Feiertags.~Wegen eines Streiks.
+O|Hinweis im Schwimmbad: Das Hallenbad ist vom 1. bis 15. Juli geschlossen, weil das Dach repariert wird. Das Freibad ist in dieser Zeit täglich von 8 bis 20 Uhr geöffnet. Hunde sind im Freibad nicht erlaubt.|Yüzme havuzunda duyuru: Kapalı havuz 1-15 Temmuz arasında kapalı, çünkü çatı tamir ediliyor. Açık havuz bu süre içinde her gün 8'den 20'ye kadar açık. Açık havuza köpek girmesine izin verilmiyor.|Warum ist das Hallenbad geschlossen?~Das Dach wird repariert.~Das Wasser ist zu kalt.~Es gibt zu viele Gäste.|Was ist im Freibad nicht erlaubt?~Hunde.~Kinder.~Essen.

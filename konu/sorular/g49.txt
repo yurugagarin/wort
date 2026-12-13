@@ -1,0 +1,52 @@
+# g49 · Relativsätze im Genitiv: dessen, deren (B1.2)
+Y|Das ist der Mann, ___ Auto gestohlen wurde.|dessen||Sahip *der Mann* eril → *dessen* (onun arabası).
+Y|Ich kenne eine Frau, ___ Sohn Pilot ist.|deren||Sahip *die Frau* dişil → *deren*.
+Y|Das Kind, ___ Fahrrad kaputt ist, weint.|dessen||Sahip *das Kind* nötr → *dessen*.
+Y|Die Nachbarn, ___ Hund immer bellt, ziehen aus.|deren||Sahip çoğul → *deren*.
+Y|Wir suchen eine Wohnung, ___ Miete nicht zu hoch ist.|deren||Sahip *die Wohnung* dişil → *deren*.
+Y|Der Kollege, mit ___ Hilfe ich das geschafft habe, heißt Ali.|dessen||Edat önde, sahip eril: *mit dessen Hilfe*.
+Y|Das ist die Firma, bei ___ Chef ich mich beworben habe.|deren||Sahip *die Firma* dişil → *deren*; edat önde.
+Y|Der Schüler, dessen Heft auf dem Tisch ___, ist schon nach Hause gegangen. (liegen)|liegt||İlgi cümlesi yan cümledir: fiil en sonda.
+Y|Meine Freundin, ___ Eltern in Izmir wohnen, fliegt im Sommer nach Hause.|deren||Sahip *die Freundin* → *deren*.
+Y|Das Hotel, ___ Zimmer sehr klein waren, war trotzdem teuer.|dessen||Sahip *das Hotel* nötr → *dessen*.
+Y|Ich habe einen Nachbarn, ___ Tochter Ärztin ist.|dessen||Sahip *der Nachbar* eril → *dessen* (*Tochter* dişil olsa da).
+Y|Die Studenten, ___ Prüfung morgen ist, lernen in der Bibliothek.|deren||Sahip çoğul → *deren*.
+Y|Der Arzt, ___ Praxis neben uns ist, ist sehr freundlich.|dessen||Sahip *der Arzt* → *dessen*.
+Y|Die Stadt, ___ Altstadt so schön ist, heißt Bamberg.|deren||Sahip *die Stadt* → *deren*.
+S|Das ist der Lehrer, ___ Kurs ich besuche.|dessen|deren|den|Sahip *der Lehrer* eril → *dessen* (onun kursu).
+S|Die Frau, ___ Koffer verloren gegangen ist, wartet am Schalter.|deren|dessen|die|Sahip *die Frau* → *deren*; zamir sahibe bakar, *Koffer*'e değil.
+S|Die Kinder, ___ Eltern noch arbeiten, bleiben in der Schule.|deren|denen|dessen|Çoğul sahip → *deren*. *denen* Dativ (onlara) olurdu.
+S|Das Auto, ___ Motor kaputt ist, steht in der Werkstatt.|dessen|deren|das|Sahip *das Auto* nötr → *dessen*.
+S|Ich habe einen Freund, dessen ___ in Berlin wohnt.|Bruder|der Bruder|den Bruder|*dessen* artikel görevi görür; arkasındaki isim artikelsiz.
+S|Das ist die Kollegin, ___ ich gestern geholfen habe.|der|deren|die|Burada sahiplik yok: *helfen* Dativ ister → *der* (ona yardım ettiğim).
+S|Das ist die Kollegin, ___ Mann bei der Bahn arbeitet.|deren|der|die|Sahiplik (kocası) → *deren*.
+S|Der Film, ___ Ende ich nicht verstanden habe, war sehr lang.|dessen|deren|den|Sahip *der Film* eril → *dessen* (sonunu anlamadığım film).
+H|Das ist der Mann, deren Auto kaputt ist.|Das ist der Mann, dessen Auto kaputt ist.||Sahip eril (*der Mann*) → *dessen*.
+H|Ich kenne eine Frau, dessen Sohn Pilot ist.|Ich kenne eine Frau, deren Sohn Pilot ist.||Sahip dişil (*die Frau*) → *deren*.
+H|Die Wohnung, deren die Miete hoch ist, gefällt mir nicht.|Die Wohnung, deren Miete hoch ist, gefällt mir nicht.||*deren*'den sonra artikel gelmez.
+H|Der Freund, dessen Bruder wohnt in Berlin, kommt morgen.|Der Freund, dessen Bruder in Berlin wohnt, kommt morgen.||İlgi cümlesinde fiil sona gider.
+H|Die Nachbarn, deren Hund immer bellt, ziehen aus.|=|Doğru: çoğul sahip → *deren*, fiil sonda.
+H|Das Kind, dessen Fahrrad kaputt ist, weint.|=|Doğru: nötr sahip → *dessen*.
+H|Die Kinder, dessen Eltern arbeiten, essen in der Schule.|Die Kinder, deren Eltern arbeiten, essen in der Schule.||Çoğul sahip → *deren*.
+H|Der Kollege, mit deren Hilfe ich das geschafft habe, heißt Ali.|Der Kollege, mit dessen Hilfe ich das geschafft habe, heißt Ali.||Sahip *der Kollege* eril → *dessen*.
+D|*dessen* ile birleştir.|Das ist der Mann. Sein Auto wurde gestohlen.|Das ist der Mann, dessen Auto gestohlen wurde.||*sein* → *dessen*; ilgi cümlesinde fiil sonda.
+D|*deren* ile birleştir.|Ich kenne eine Frau. Ihr Sohn ist Pilot.|Ich kenne eine Frau, deren Sohn Pilot ist.||*ihr* → *deren*.
+D|*dessen* ile birleştir.|Das Kind weint. Sein Fahrrad ist kaputt.|Das Kind, dessen Fahrrad kaputt ist, weint.||İlgi cümlesi ismin hemen arkasına gelir.
+D|*deren* ile birleştir.|Die Nachbarn ziehen aus. Ihr Hund bellt immer.|Die Nachbarn, deren Hund immer bellt, ziehen aus.||Çoğul *ihr* → *deren*.
+D|*deren* ile birleştir.|Wir suchen eine Wohnung. Ihre Miete ist nicht zu hoch.|Wir suchen eine Wohnung, deren Miete nicht zu hoch ist.||*ihre Miete* → *deren Miete*.
+D|*mit dessen* ile birleştir.|Der Kollege heißt Ali. Mit seiner Hilfe habe ich das geschafft.|Der Kollege, mit dessen Hilfe ich das geschafft habe, heißt Ali.||Edat önde: *mit seiner Hilfe* → *mit dessen Hilfe*.
+D|*deren* ile birleştir.|Meine Freundin fliegt im Sommer nach Hause. Ihre Eltern wohnen in Izmir.|Meine Freundin, deren Eltern in Izmir wohnen, fliegt im Sommer nach Hause.||*ihre Eltern* → *deren Eltern*.
+D|*dessen* ile birleştir.|Das Hotel war teuer. Seine Zimmer waren klein.|Das Hotel, dessen Zimmer klein waren, war teuer.||*seine Zimmer* → *dessen Zimmer*.
+C|Arabası çalınan adam polise gitti.|Der Mann, dessen Auto gestohlen wurde, ist zur Polizei gegangen.|Der Mann, dessen Auto gestohlen worden ist, ist zur Polizei gegangen./Der Mann, dessen Auto gestohlen wurde, ging zur Polizei./Der Mann, dessen Auto gestohlen worden ist, ging zur Polizei.|arabası → *dessen Auto*.
+C|Oğlu pilot olan bir kadın tanıyorum.|Ich kenne eine Frau, deren Sohn Pilot ist.||oğlu (kadının) → *deren Sohn*.
+C|Kirası düşük bir daire arıyorum.|Ich suche eine Wohnung, deren Miete niedrig ist.|Ich suche eine Wohnung, deren Miete nicht hoch ist./Ich suche eine Wohnung, deren Miete günstig ist.|kirası → *deren Miete*.
+C|Köpeği hep havlayan komşular taşınıyor.|Die Nachbarn, deren Hund immer bellt, ziehen aus.|Die Nachbarn, deren Hund ständig bellt, ziehen aus./Die Nachbarn, deren Hund immer bellt, ziehen um.|köpekleri → *deren Hund*.
+C|Bisikleti bozuk olan çocuk ağlıyor.|Das Kind, dessen Fahrrad kaputt ist, weint.||bisikleti → *dessen Fahrrad*.
+C|Bu, yardımıyla Almanca öğrendiğim öğretmen.|Das ist der Lehrer, mit dessen Hilfe ich Deutsch gelernt habe.|Das ist die Lehrerin, mit deren Hilfe ich Deutsch gelernt habe.|yardımıyla → *mit dessen Hilfe* (kadın öğretmen: *mit deren Hilfe*).
+K|Das ist der Mann, dessen Auto gestohlen wurde.|Bu, arabası çalınan adam.|
+K|Ich kenne eine Frau, deren Sohn Pilot ist.|Oğlu pilot olan bir kadın tanıyorum.|
+K|Wir suchen eine Wohnung, deren Miete nicht zu hoch ist.|Kirası çok yüksek olmayan bir daire arıyoruz.|
+K|Die Nachbarn, deren Kinder laut sind, wohnen oben.|Çocukları gürültücü olan komşular yukarıda oturuyor.|
+O|Wohnungsanzeige: Wir vermieten eine helle 3-Zimmer-Wohnung, deren Küche ganz neu ist. Das Haus, dessen Garten alle Mieter nutzen dürfen, liegt in einer ruhigen Straße. Die Vermieterin, deren Büro im Erdgeschoss ist, zeigt Ihnen die Wohnung gern am Samstag.|Daire ilanı: Mutfağı yepyeni olan aydınlık bir 3 odalı daire kiraya veriyoruz. Bahçesini bütün kiracıların kullanabildiği bina sakin bir sokakta. Ofisi zemin katta olan ev sahibi size daireyi cumartesi memnuniyetle gösterir.|Was ist an der Küche besonders?~Sie ist ganz neu.~Sie ist sehr groß.~Sie hat einen Balkon.|Wo ist das Büro der Vermieterin?~Im Erdgeschoss.~Im Garten.~In einer anderen Straße.
+O|Gestern habe ich einen Mann getroffen, dessen Hund meinen Ball gestohlen hatte. Er hat sich entschuldigt und mir ein Eis gekauft. Seine Frau, deren Laden neben dem Park ist, hat mir dann noch ein Buch geschenkt. So nette Leute!|Dün, köpeği topumu çalmış olan bir adamla karşılaştım. Özür diledi ve bana dondurma aldı. Dükkânı parkın yanında olan karısı da bana bir kitap hediye etti. Ne hoş insanlar!|Was hatte der Hund gemacht?~Er hatte den Ball gestohlen.~Er hatte das Eis gegessen.~Er hatte die Frau gebissen.|Was hat die Frau geschenkt?~Ein Buch.~Ein Eis.~Einen Ball.
+O|Unser Kurs hat eine neue Lehrerin, deren Unterricht allen gefällt. Sie kommt aus Hamburg, dessen Hafen sie uns auf Fotos gezeigt hat. Ein Kursteilnehmer, dessen Deutsch schon sehr gut ist, hilft den anderen bei den Hausaufgaben.|Kursumuzun, dersi herkesin hoşuna giden yeni bir öğretmeni var. Hamburglu ve bize Hamburg limanını fotoğraflarda gösterdi. Almancası zaten çok iyi olan bir kursiyer diğerlerine ödevlerde yardım ediyor.|Woher kommt die neue Lehrerin?~Aus Hamburg.~Aus Berlin.~Aus München.|Wer hilft bei den Hausaufgaben?~Ein Kursteilnehmer mit sehr gutem Deutsch.~Die neue Lehrerin.~Niemand.

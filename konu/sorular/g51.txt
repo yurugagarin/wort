@@ -1,0 +1,52 @@
+# g51 · Wortbildung: isim ve sıfat türetme (B1.2)
+Y|Ich suche eine neue ___. (wohnen)|Wohnung||*wohnen* → *die Wohnung* (daire).
+Y|Wir brauchen schnell eine ___ für das Problem. (lösen)|Lösung||*lösen* → *die Lösung* (çözüm).
+Y|___ Kochen höre ich gern Musik. (-erken)|Beim||*beim* (bei dem) + büyük harfli mastar = -erken.
+Y|___ Gesundheit ist wichtiger als Geld. (artikel)|Die||*-heit* ile biten isimler dişildir: *die Gesundheit*.
+Y|Der Eintritt ist ___. Du musst nichts bezahlen. (ücretsiz)|kostenlos|gratis|*-los* = -sız: *kostenlos*.
+Y|Das ist leider ___. Das schaffen wir nie. (imkânsız)|unmöglich||*un-* olumsuz yapar: *unmöglich*.
+Y|Die ___ von Berlin nach München dauert vier Stunden. (fahren)|Fahrt||*fahren* → *die Fahrt* (yolculuk).
+Y|Ich habe viel ___ in diesem Beruf. (erfahren)|Erfahrung||*erfahren* → *die Erfahrung* (deneyim).
+Y|___ Freundschaft ist mir sehr wichtig. (artikel)|Die||*-schaft* → dişil: *die Freundschaft*.
+Y|Ist dieser Pilz ___? (yenilebilir)|essbar||*-bar* = -ebilir: *essbar*.
+Y|Mein Bruder ist seit Mai ___. Er sucht eine Stelle. (işsiz)|arbeitslos||*-los* = -sız: *arbeitslos*.
+Y|___ Lesen lernt man viele neue Wörter. (-erken)|Beim|Durch das|*beim Lesen* = okurken; mastardan isim *das Lesen* → *bei dem* = *beim*.
+Y|Gibt es eine ___, die Prüfung zu wiederholen? (möglich)|Möglichkeit||*-lich* ile biten sıfat + *-keit*: *die Möglichkeit*.
+Y|Unsere Haus___ ist kaputt. Wir kommen nicht rein. (kapı)|tür||Birleşik isim: *die Haustür*; son isim (*Tür*) artikeli belirler.
+S|Ich suche eine neue ___. (wohnen)|Wohnung|Wohnen|Wohnheit|*wohnen* → *die Wohnung*. *das Wohnen* oturma eylemidir; *-heit* sıfatlara gelir.
+S|___ Kochen höre ich gern Musik.|Beim|Bei|Zum|*bei dem* → *beim* + mastar = -erken. *zum* amaç bildirir (için).
+S|___ Krankheit hat zwei Wochen gedauert.|Die|Der|Das|*-heit* → dişil: *die Krankheit*.
+S|Der Eintritt ist ___. Du musst nichts bezahlen.|kostenlos|kostbar|kostig|*-los* = -sız: *kostenlos*. *kostbar* = değerli, kıymetli.
+S|Das ist leider ___. Das schaffen wir nie.|unmöglich|nichtmöglich|möglichlos|*un-* olumsuz yapar: *unmöglich*. *-los* isimlere gelir.
+S|Bitte schließ die ___ ab. (das Haus + die Tür)|Haustür|Türhaus|Hausestür|Son isim asıl anlamı ve artikeli belirler: *die Haustür*.
+S|___ Information steht auf der Webseite.|Die|Der|Das|*-ion* → dişil: *die Information*.
+S|Mein Bruder ist seit Mai ___. Er sucht eine Stelle.|arbeitslos|arbeitbar|unarbeit|*arbeitslos* = işsiz.
+H|Ich suche eine neue Wohnen.|Ich suche eine neue Wohnung.||Daire = *die Wohnung*; *das Wohnen* oturma eylemidir.
+H|Der Freiheit ist sehr wichtig.|Die Freiheit ist sehr wichtig.||*-heit* → dişil: *die Freiheit*.
+H|Bei Kochen höre ich Musik.|Beim Kochen höre ich Musik.||*bei dem Kochen* → *beim Kochen*.
+H|Die Fahrer von Berlin nach Köln dauert drei Stunden.|Die Fahrt von Berlin nach Köln dauert drei Stunden.||Yolculuk = *die Fahrt*; *der Fahrer* sürücü demektir.
+H|Die Möglichkeit ist gut.|=|Doğru: *-keit* → dişil.
+H|Das Wasser ist trinkbar.|=|Doğru: *-bar* = -ebilir (içilebilir).
+H|Das Essen ist kostlos.|Das Essen ist kostenlos.||Doğrusu *kostenlos* (*die Kosten* + *-los*).
+H|Die Bezahlung ist gut.|=|Doğru: *bezahlen* → *die Bezahlung*.
+D|Fiilden isim yap (-ung), artikeliyle.|lösen|die Lösung|Lösung|*lösen* → *die Lösung*; *-ung* hep dişil.
+D|*beim* + mastar ile söyle.|Wenn ich koche, höre ich Musik.|Beim Kochen höre ich Musik.||*wenn ich koche* → *beim Kochen*.
+D|Sıfattan isim yap (-heit), artikeliyle.|krank|die Krankheit|Krankheit|*krank* → *die Krankheit*; *-heit* hep dişil.
+D|*-los* ile sıfat yap.|Der Eintritt kostet nichts.|Der Eintritt ist kostenlos.||*kostet nichts* → *kostenlos*.
+D|*-bar* ile sıfat yap.|Man kann das Wasser trinken.|Das Wasser ist trinkbar.||*man kann … trinken* → *trinkbar*.
+D|*un-* ile olumsuz yap.|Das ist nicht möglich.|Das ist unmöglich.||*nicht möglich* → *unmöglich*.
+D|Birleşik isim yap.|die Tür von dem Haus|die Haustür|Haustür|Son isim artikeli belirler: *die* Tür → *die Haustür*.
+D|Fiilden kişi yap (-er).|Er fährt den Bus.|Er ist Busfahrer.|Er ist der Busfahrer./Er ist ein Busfahrer.|*fahren* → *der Fahrer*; *Bus* + *Fahrer* → *der Busfahrer*.
+C|Okurken çay içerim.|Beim Lesen trinke ich Tee.|Ich trinke beim Lesen Tee./Wenn ich lese, trinke ich Tee./Während ich lese, trinke ich Tee.|okurken → *beim Lesen*.
+C|Giriş ücretsiz.|Der Eintritt ist kostenlos.|Der Eintritt ist gratis./Der Eintritt ist frei.|ücretsiz → *kostenlos*.
+C|Bu imkânsız.|Das ist unmöglich.|Das ist nicht möglich.|imkânsız → *unmöglich*.
+C|Sağlık çok önemli.|Die Gesundheit ist sehr wichtig.|Gesundheit ist sehr wichtig.|*gesund* → *die Gesundheit*.
+C|Yeni bir daire arıyoruz.|Wir suchen eine neue Wohnung.||daire → *die Wohnung*.
+C|Bu su içilebilir mi?|Ist das Wasser trinkbar?|Ist dieses Wasser trinkbar?/Kann man das Wasser trinken?/Kann man dieses Wasser trinken?|içilebilir → *trinkbar*.
+K|Beim Kochen höre ich gern Musik.|Yemek yaparken müzik dinlemeyi severim.|Ich höre beim Kochen gern Musik.
+K|Der Eintritt ins Museum ist kostenlos.|Müzeye giriş ücretsiz.|
+K|Wir brauchen eine Lösung für das Problem.|Sorun için bir çözüme ihtiyacımız var.|Für das Problem brauchen wir eine Lösung.
+K|Die Gesundheit ist wichtiger als das Geld.|Sağlık paradan daha önemli.|
+O|Neu in unserer Stadt: Die Bücherei im Zentrum hat eine Kinderecke. Die Benutzung ist für alle kostenlos. Beim Lesen dürfen Kinder auch etwas trinken. Für Erwachsene gibt es jeden Dienstag eine Beratung zur Wohnungssuche. Eine Anmeldung ist nicht nötig.|Şehrimizde yeni: Merkezdeki kütüphanenin bir çocuk köşesi var. Kullanımı herkes için ücretsiz. Çocuklar okurken bir şeyler de içebilir. Yetişkinler için her salı ev arama konusunda danışmanlık var. Kayıt gerekmiyor.|Was kostet die Benutzung der Bücherei?~Nichts, sie ist kostenlos.~Fünf Euro im Monat.~Nur Kinder zahlen.|Wann gibt es die Beratung zur Wohnungssuche?~Jeden Dienstag.~Jeden Tag.~Nur am Wochenende.
+O|Meine Erfahrung mit dem neuen Job: Die Bezahlung ist gut und die Arbeitszeiten sind flexibel. Leider ist die Fahrt zur Arbeit lang, fast eine Stunde. Aber beim Fahren höre ich Podcasts auf Deutsch, so lerne ich viele neue Wörter. Die Freundlichkeit der Kollegen ist für mich das Wichtigste.|Yeni işimle ilgili deneyimim: Maaş iyi ve çalışma saatleri esnek. Maalesef işe yolculuk uzun, neredeyse bir saat. Ama yol giderken Almanca podcast dinliyorum, böylece birçok yeni kelime öğreniyorum. Benim için en önemli şey iş arkadaşlarının güler yüzlülüğü.|Was ist am neuen Job nicht so gut?~Die lange Fahrt zur Arbeit.~Die Bezahlung.~Die Kollegen.|Was ist für die Person am wichtigsten?~Die Freundlichkeit der Kollegen.~Die Bezahlung.~Die Arbeitszeiten.
+O|Hinweis im Park: Das Grillen ist nur auf dem Grillplatz erlaubt. Das Wasser aus dem Brunnen ist nicht trinkbar. Bitte nehmen Sie Ihren Müll mit. Die Benutzung der Toiletten ist kostenlos. Vielen Dank für Ihre Mithilfe!|Parkta duyuru: Mangal yapmak yalnız mangal alanında serbest. Çeşmenin suyu içilebilir değil. Lütfen çöplerinizi yanınızda götürün. Tuvaletlerin kullanımı ücretsiz. Yardımınız için çok teşekkürler!|Wo darf man grillen?~Nur auf dem Grillplatz.~Überall im Park.~Gar nicht.|Was gilt für das Wasser aus dem Brunnen?~Man kann es nicht trinken.~Es ist kostenlos und gut.~Man darf damit grillen.

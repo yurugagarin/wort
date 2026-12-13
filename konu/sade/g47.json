@@ -1,0 +1,136 @@
+{
+ "t": "*falls, sobald, solange, da*: dört yan cümle bağlacı",
+ "b": [
+  [
+   "p",
+   "Dördü de *weil* gibi yan cümle kurar: çekimli fiil en sona gider. Türkçede bu anlamları fiile eklenen eklerle söyleriz (-erse, -er -mez, -dığı sürece, -dığı için); Almanca bunları cümlenin başına bir kelime olarak koyar, fiil ise Türkçedeki gibi sonda kalır."
+  ],
+  [
+   "th",
+   [
+    "Bağlaç",
+    "Türkçe",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "falls",
+    "-erse (belki olur)",
+    "*Falls* es regnet, bleiben wir zu Hause."
+   ]
+  ],
+  [
+   "t",
+   [
+    "sobald",
+    "-er -mez",
+    "Ruf mich an, *sobald* du da bist."
+   ]
+  ],
+  [
+   "t",
+   [
+    "solange",
+    "-dığı sürece",
+    "*Solange* du Fieber hast, bleib im Bett."
+   ]
+  ],
+  [
+   "t",
+   [
+    "da",
+    "-dığı için (bilinen sebep)",
+    "*Da* heute Sonntag ist, ist alles zu."
+   ]
+  ],
+  [
+   "k",
+   "Yan cümle başa gelirse ana cümle fiille başlar: *Falls du Zeit hast, komm vorbei.* / *Sobald ich da bin, rufe ich an.*"
+  ],
+  [
+   "x",
+   [
+    "Sobald ich den Termin weiß, sage ich dir Bescheid.",
+    "Randevuyu öğrenir öğrenmez sana haber veririm."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Da der Zug Verspätung hatte, bin ich zu spät gekommen.",
+    "Tren rötar yaptığı için geç kaldım."
+   ]
+  ],
+  [
+   "s",
+   "*falls* mı *wenn* mi?"
+  ],
+  [
+   "p",
+   "*wenn* iki iş yapar: “-erse” ve “-dığında”. *falls* yalnızca “-erse” der ve “belki olmaz da” tonunu taşır. Kesin olacak bir şey için *wenn*: *Wenn ich nach Hause komme, koche ich.* (eve geldiğimde)"
+  ],
+  [
+   "s",
+   "*da* ile ilgili iki not"
+  ],
+  [
+   "p",
+   "Bir *Warum?* sorusuna *da* ile değil *weil* ile cevap verilir: *Warum kommst du nicht? – Weil ich krank bin.* Ayrıca *da* “orada, burada” da demektir (*Ist er da?*); bağlaç olan *da*'dan sonra fiil sona gider."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Falls du hast Zeit, komm vorbei.",
+    "Falls du Zeit hast, komm vorbei.",
+    "fiil sona"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Sobald ich bin zu Hause, rufe ich an.",
+    "Sobald ich zu Hause bin, rufe ich an.",
+    "fiil sona"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich warte, so lange du einkaufst.",
+    "Ich warte, solange du einkaufst.",
+    "bağlaç bitişik"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "___ es regnet, nehmen wir den Bus. (-erse)",
+    "Falls"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich rufe dich an, ___ ich ankomme. (-er -mez)",
+    "sobald"
+   ]
+  ],
+  [
+   "q",
+   [
+    "___ du hier wohnst, kannst du mein Rad benutzen. (-dığın sürece)",
+    "Solange"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,52 @@
+# g47 · falls, sobald, solange, da (B1.1)
+Y|___ es morgen regnet, bleiben wir zu Hause. (-erse)|Falls|Wenn|*falls* = -erse; yan cümle kurar, fiil sonda.
+Y|Ich rufe dich an, ___ ich angekommen bin. (-er -mez)|sobald||*sobald* = varır varmaz; fiil sonda.
+Y|___ du Fieber hast, musst du im Bett bleiben. (-dığı sürece)|Solange||*solange* = -dığı sürece.
+Y|___ heute Sonntag ist, sind die Geschäfte zu. (-dığı için)|Da|Weil|Bilinen sebep başta: *da* (ya da *weil*); fiil sonda.
+Y|Falls du Hilfe ___, sag mir Bescheid. (brauchen)|brauchst||Yan cümlede çekimli fiil en sonda: *falls du Hilfe brauchst*.
+Y|Sobald der Film zu Ende ___, gehen wir nach Hause. (sein)|ist||Yan cümle → fiil sona: *zu Ende ist*.
+Y|Solange es draußen hell ___, spielen die Kinder im Garten. (sein)|ist||*solange* yan cümle kurar → fiil sonda.
+Y|Da ich kein Auto ___, fahre ich mit dem Bus. (haben)|habe||*da* yan cümle kurar → fiil sonda.
+Y|Falls du Zeit hast, ___ mich bitte an. (anrufen, du-Imperativ)|ruf|rufe|Ana cümle bir emir: *ruf mich … an*.
+Y|Sobald ich mehr weiß, ___ ich dir Bescheid. (sagen)|sage||Yan cümle başta → ana cümle fiille başlar: *sage ich*.
+Y|Da der Bus nicht kam, ___ wir zu Fuß gegangen. (sein)|sind||*gehen* Perfekt'te *sein* alır; yan cümleden sonra çekimli fiil başta.
+Y|Ich helfe dir gern, ___ ich kann. (-ebildiğim sürece)|solange||*solange ich kann* = elimden geldiği sürece.
+Y|___ Sie Fragen haben, rufen Sie uns an. (-erse)|Falls|Wenn|Koşul → *Falls* (ya da *Wenn*).
+Y|Ruf mich an, sobald du den Brief bekommen ___. (haben)|hast||Perfekt yan cümlede: Partizip II, en sonda *hast*.
+S|___ es regnet, nehmen wir den Bus.|Falls|Ob|Als|Koşul (-erse) → *Falls*. *ob* = -ip -mediğini; *als* geçmişte bir kez olan zaman içindir.
+S|Ich komme, ___ ich fertig bin. (biter bitmez)|sobald|solange|seit|“Biter bitmez” → *sobald*. *solange* süre, *seit* “-den beri” bildirir.
+S|___ du krank bist, bleibst du zu Hause. (-dığın sürece)|Solange|Ob|Seit|“Hasta olduğun sürece” → *Solange*.
+S|___ das Wetter schlecht war, haben wir das Picknick abgesagt.|Da|Denn|Deshalb|Yan cümle başta, fiil sonda → *Da*. *denn* ve *deshalb* yan cümle kurmaz.
+S|Falls du heute Abend Zeit ___, komm vorbei.|hast|du hast|haben|Yan cümlede çekimli fiil sonda: *falls du … Zeit hast*.
+S|Sobald ich zu Hause bin, ___ ich.|koche|ich koche|kochen|Yan cümle başta → ana cümle fiille başlar: *koche ich*.
+S|Warum lernst du Deutsch? – ___ ich in Deutschland arbeite.|Weil|Da|Falls|Bir *warum*-sorusuna cevapta *weil* kullanılır; *da* bilinen sebep içindir, tek başına cevap olmaz.
+S|Du kannst bei uns wohnen, ___ du in Berlin studierst. (okuduğun sürece)|solange|sobald|ob|“Okuduğun sürece” → *solange*.
+H|Falls du hast Zeit, komm vorbei.|Falls du Zeit hast, komm vorbei.||*falls* yan cümle kurar: çekimli fiil en sona.
+H|Sobald ich bin fertig, rufe ich dich an.|Sobald ich fertig bin, rufe ich dich an.||Yan cümlede fiil sonda: *fertig bin*.
+H|Solange du bist krank, bleibst du im Bett.|Solange du krank bist, bleibst du im Bett.||Fiil sona: *krank bist*.
+H|Da es regnet, wir bleiben zu Hause.|Da es regnet, bleiben wir zu Hause.||Yan cümle başta → ana cümle fiille başlar.
+H|Falls es regnet, nehmen wir den Bus.|=|Doğru: koşul, yan cümlede fiil sonda, ana cümle fiille başlıyor.
+H|Sobald ich angekommen bin, rufe ich dich an.|=|Doğru: Perfekt yan cümlede *bin* en sonda.
+H|Ich warte hier, so lange du einkaufst.|Ich warte hier, solange du einkaufst.||Bağlaç bitişik yazılır: *solange*. *so lange* = “o kadar uzun”.
+H|Falls ich nach Hause gekommen bin, habe ich gekocht.|Als ich nach Hause gekommen bin, habe ich gekocht.|Nachdem ich nach Hause gekommen bin, habe ich gekocht./Als ich nach Hause kam, habe ich gekocht.|Olmuş bir şey koşul değildir: *als* (ya da *nachdem*). *falls* zaman bildirmez.
+D|*falls* ile birleştir.|Es regnet. Wir bleiben zu Hause.|Falls es regnet, bleiben wir zu Hause.|Wir bleiben zu Hause, falls es regnet.|Yan cümle başta → ana cümle fiille başlar.
+D|*sobald* ile birleştir.|Ich bin zu Hause. Ich rufe dich an.|Sobald ich zu Hause bin, rufe ich dich an.|Ich rufe dich an, sobald ich zu Hause bin.|Yan cümlede fiil sonda; yan cümle başta ise ana cümle fiille başlar.
+D|*solange* ile birleştir.|Du hast Fieber. Du bleibst im Bett.|Solange du Fieber hast, bleibst du im Bett.|Du bleibst im Bett, solange du Fieber hast.|*solange* = -dığı sürece.
+D|*da* ile birleştir, sebebi başa al.|Der Zug hatte Verspätung. Ich bin zu spät gekommen.|Da der Zug Verspätung hatte, bin ich zu spät gekommen.||Yan cümlede fiil sonda; ana cümle fiille başlar.
+D|*weil* yerine *da* kullan ve yan cümleyi başa al.|Die Geschäfte sind geschlossen, weil heute Sonntag ist.|Da heute Sonntag ist, sind die Geschäfte geschlossen.||Bilinen sebep başta: *Da …, sind die Geschäfte …*
+D|*wenn* yerine *falls* kullan.|Wenn du Fragen hast, schreib mir.|Falls du Fragen hast, schreib mir.|Falls du Fragen hast, schreibe mir.|*falls* = koşul; yer ve kural aynı.
+D|Yan cümleyi başa al.|Ich helfe dir, solange ich Zeit habe.|Solange ich Zeit habe, helfe ich dir.||Yan cümle başta → ana cümle fiille başlar: *helfe ich*.
+D|Yan cümleyi sona al.|Sobald der Film zu Ende ist, gehen wir nach Hause.|Wir gehen nach Hause, sobald der Film zu Ende ist.||Ana cümle başta: özne + fiil normal sırada.
+C|Yağmur yağarsa evde kalırız.|Falls es regnet, bleiben wir zu Hause.|Wenn es regnet, bleiben wir zu Hause./Wir bleiben zu Hause, falls es regnet./Wir bleiben zu Hause, wenn es regnet.|-erse → *falls* (ya da *wenn*).
+C|Varır varmaz seni ararım.|Sobald ich ankomme, rufe ich dich an.|Ich rufe dich an, sobald ich ankomme./Sobald ich angekommen bin, rufe ich dich an./Ich rufe dich an, sobald ich angekommen bin./Sobald ich da bin, rufe ich dich an./Ich rufe dich an, sobald ich da bin.|-er -mez → *sobald*.
+C|Hasta olduğun sürece evde kal.|Solange du krank bist, bleib zu Hause.|Bleib zu Hause, solange du krank bist./Solange du krank bist, bleibe zu Hause./Bleibe zu Hause, solange du krank bist.|-dığı sürece → *solange*.
+C|Arabam olmadığı için otobüsle gidiyorum.|Da ich kein Auto habe, fahre ich mit dem Bus.|Weil ich kein Auto habe, fahre ich mit dem Bus./Ich fahre mit dem Bus, weil ich kein Auto habe./Ich fahre mit dem Bus, da ich kein Auto habe.|-dığı için → *da* ya da *weil*.
+C|Bir sorun olursa beni ara.|Falls es ein Problem gibt, ruf mich an.|Wenn es ein Problem gibt, ruf mich an./Ruf mich an, falls es ein Problem gibt./Ruf mich an, wenn es ein Problem gibt./Falls du ein Problem hast, ruf mich an./Wenn du ein Problem hast, ruf mich an.|-erse → *falls*; “sorun var” = *es gibt ein Problem*.
+C|Film biter bitmez eve gidiyoruz.|Sobald der Film zu Ende ist, gehen wir nach Hause.|Wir gehen nach Hause, sobald der Film zu Ende ist./Sobald der Film vorbei ist, gehen wir nach Hause./Wir gehen nach Hause, sobald der Film vorbei ist.|-er -mez → *sobald*.
+K|Falls es regnet, bleiben wir zu Hause.|Yağmur yağarsa evde kalırız.|Wir bleiben zu Hause, falls es regnet.
+K|Ich rufe dich an, sobald ich zu Hause bin.|Eve varır varmaz seni ararım.|Sobald ich zu Hause bin, rufe ich dich an.
+K|Solange du Fieber hast, musst du im Bett bleiben.|Ateşin olduğu sürece yatakta kalmalısın.|Du musst im Bett bleiben, solange du Fieber hast.
+K|Da heute Sonntag ist, sind die Geschäfte geschlossen.|Bugün pazar olduğu için dükkânlar kapalı.|Die Geschäfte sind geschlossen, da heute Sonntag ist.
+O|Liebe Frau Weber, leider kann ich morgen nicht zum Kurs kommen, da mein Sohn krank ist. Solange er Fieber hat, muss ich zu Hause bleiben. Sobald es ihm besser geht, komme ich wieder. Falls Sie mir die Hausaufgaben schicken können, mache ich sie zu Hause. Viele Grüße, Aylin|Sevgili Weber Hanım, maalesef yarın kursa gelemiyorum, çünkü oğlum hasta. Ateşi olduğu sürece evde kalmam gerekiyor. Durumu düzelir düzelmez tekrar geleceğim. Ödevleri bana gönderebilirseniz evde yaparım. Selamlar, Aylin|Warum kommt Aylin nicht zum Kurs?~Ihr Sohn ist krank.~Sie ist selbst krank.~Sie muss arbeiten.|Wann kommt sie wieder?~Sobald es ihrem Sohn besser geht.~Nächste Woche.~Morgen.
+O|Aushang im Haus: Ab Montag wird das Treppenhaus renoviert. Solange die Arbeiten dauern, ist der Aufzug außer Betrieb. Da die Maler sehr früh anfangen, kann es ab 7 Uhr laut sein. Falls Sie Fragen haben, wenden Sie sich bitte an den Hausmeister. Sobald alles fertig ist, informieren wir Sie.|Binada duyuru: Pazartesiden itibaren merdiven boşluğu yenileniyor. Çalışmalar sürdüğü müddetçe asansör çalışmıyor. Boyacılar çok erken başladığı için saat 7'den itibaren gürültü olabilir. Sorunuz olursa lütfen kapıcıya başvurun. Her şey biter bitmez sizi bilgilendireceğiz.|Was ist während der Arbeiten außer Betrieb?~Der Aufzug.~Die Heizung.~Das Licht im Keller.|An wen soll man sich bei Fragen wenden?~An den Hausmeister.~An die Maler.~An die Nachbarn.
+O|Ich mache jeden Morgen draußen Sport, solange das Wetter gut ist. Im Winter gehe ich ins Fitnessstudio, da es draußen zu kalt und dunkel ist. Mein Plan für dieses Jahr: Sobald ich zehn Kilometer ohne Pause laufen kann, melde ich mich für einen Lauf in der Stadt an. Falls ich es schaffe, lade ich alle meine Freunde zum Essen ein.|Hava iyi olduğu sürece her sabah dışarıda spor yapıyorum. Kışın dışarısı çok soğuk ve karanlık olduğu için spor salonuna gidiyorum. Bu yılki planım: Ara vermeden on kilometre koşabildiğim anda şehirdeki bir koşuya kaydolacağım. Başarırsam bütün arkadaşlarımı yemeğe davet edeceğim.|Warum geht die Person im Winter ins Fitnessstudio?~Weil es draußen kalt und dunkel ist.~Weil es dort billiger ist.~Weil ihre Freunde dort sind.|Was macht die Person, falls sie es schafft?~Sie lädt ihre Freunde zum Essen ein.~Sie kauft neue Laufschuhe.~Sie macht eine lange Pause.

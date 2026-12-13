@@ -1,0 +1,152 @@
+{
+ "t": "Modalpartikeln: *denn, doch, mal, ja, eben, halt*",
+ "b": [
+  [
+   "p",
+   "Küçük kelimelerdir; cümlenin anlamını değil tonunu değiştirirler: rica mı, ısrar mı, şaşırma mı, kabullenme mi? Türkçede aynı işi *ya, hadi, bir, işte, ki, peki* ve ses tonu yapar. Yazıda az, konuşmada ve dinlemede çok sık."
+  ],
+  [
+   "th",
+   [
+    "Partikel",
+    "Ne katar?",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "denn",
+    "soruda merak (peki, ki)",
+    "Wie heißt du *denn*?"
+   ]
+  ],
+  [
+   "t",
+   [
+    "doch",
+    "hadi (öneri); itiraz",
+    "Komm *doch* mit!"
+   ]
+  ],
+  [
+   "t",
+   [
+    "mal",
+    "ricayı yumuşatır (bir)",
+    "Hör *mal*!"
+   ]
+  ],
+  [
+   "t",
+   [
+    "ja",
+    "ya; malum; şaşırma",
+    "Das ist *ja* toll!"
+   ]
+  ],
+  [
+   "t",
+   [
+    "eben / halt",
+    "işte, ne yapalım",
+    "Das ist *eben* so."
+   ]
+  ],
+  [
+   "t",
+   [
+    "wohl",
+    "herhalde",
+    "Er ist *wohl* krank."
+   ]
+  ],
+  [
+   "k",
+   "Partikel cümle başına gelmez: fiilden sonra, cümlenin ortasında durur ve vurgulanmaz."
+  ],
+  [
+   "x",
+   [
+    "Kannst du mal das Fenster aufmachen?",
+    "Pencereyi bir açabilir misin?"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Der Bus ist weg. Dann gehen wir eben zu Fuß.",
+    "Otobüs gitti. O zaman yürürüz, ne yapalım."
+   ]
+  ],
+  [
+   "s",
+   "Olumsuz soruya cevap: *doch*"
+  ],
+  [
+   "p",
+   "Olumsuz bir soruya “evet” derken *ja* değil *doch* kullanılır: *Kommst du nicht mit? – Doch, ich komme!* (Gelmiyor musun? – Geliyorum!)"
+  ],
+  [
+   "s",
+   "Aynı kelime, başka iş"
+  ],
+  [
+   "p",
+   "*denn* düz cümlede bağlaçtır (çünkü): *…, denn ich bin müde.* *ja* tek başına “evet”. *eben* “az önce” de demektir: *Er ist eben gegangen.*"
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Doch komm mit!",
+    "Komm doch mit!",
+    "partikel fiilden sonra"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Hast du keine Zeit? – Ja, ich habe Zeit.",
+    "… – Doch, ich habe Zeit.",
+    "olumsuz soruya doch"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Denn wo wohnst du?",
+    "Wo wohnst du denn?",
+    "denn soruda, fiilden sonra"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Komm ___ mit! (hadi)",
+    "doch"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Wo wohnst du ___? (peki)",
+    "denn"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Kannst du ___ kommen? (bir)",
+    "mal"
+   ]
+  ]
+ ]
+}

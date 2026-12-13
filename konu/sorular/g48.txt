@@ -1,0 +1,52 @@
+# g48 · Modalpartikeln: denn, doch, mal, ja, eben, halt (B1.1)
+Y|Was ist ___ los? (soruda merak)|denn||Soruda merak ve samimiyet → *denn*.
+Y|Komm ___ mit! Es wird lustig. (hadi)|doch||Samimi öneri, davet → *doch*.
+Y|Kannst du mir ___ helfen? (bir, rica)|mal||Ricayı yumuşatır → *mal* (bir).
+Y|Das ist ___ super! (şaşırma, ya)|ja||Şaşırma, sevinç → *ja*.
+Y|Der Bus ist weg. Dann laufen wir ___. (ne yapalım, işte)|eben|halt|Değiştiremediğin durumu kabullenme → *eben* ya da *halt*.
+Y|Hast du kein Geld? – ___, ich habe genug. (olumsuz soruya evet)|Doch||Olumsuz soruya olumlu cevap → *Doch*.
+Y|Hör ___! Da ist jemand an der Tür. (bir)|mal||*Hör mal!* = Bir dinle!
+Y|Wie spät ist es ___? (peki)|denn||Soruya merak katar → *denn*.
+Y|Du weißt ___, ich arbeite am Wochenende. (malum)|ja||Karşındakinin de bildiği bir şeyi hatırlatma → *ja*.
+Y|Setz dich ___! Möchtest du einen Tee? (hadi)|doch||Davet, samimi öneri → *doch*.
+Y|Das ist ___ so, das kann man nicht ändern. (işte)|eben|halt|Değiştirilemez durum → *eben* (ya da *halt*).
+Y|Er antwortet nicht. Er ist ___ krank. (herhalde)|wohl||Tahmin → *wohl*.
+Y|Das stimmt ___ nicht! Ich war gestern zu Hause. (itiraz)|doch||İtiraz → *doch*.
+Y|Woher kommst du ___? Dein Deutsch ist sehr gut! (merak)|denn||Soruda merak → *denn*.
+S|Was machst du ___ hier? (şaşkın soru)|denn|mal|eben|Soruda şaşkınlık ve merak → *denn*.
+S|Hast du keine Lust? – ___! Ich komme gern mit.|Doch|Ja|Nein|Olumsuz soruya olumlu cevap: *Doch*. *Ja* olumlu sorulara cevaptır.
+S|Kannst du ___ das Licht anmachen? (bir, rica)|mal|denn|eben|Ricayı yumuşatır → *mal*.
+S|Ruf ___ deine Mutter an! Sie wartet auf deinen Anruf. (hadi)|doch|denn|wohl|Öneri, ısrar → *doch*. *denn* yalnız sorularda kullanılır.
+S|Das Wetter ist schlecht. Dann bleiben wir ___ zu Hause. (ne yapalım, kabullenme)|halt|denn|ja|Kabullenme → *halt*. *denn* yalnız soruda; *ja* bilinen şeyi ya da şaşırmayı anlatır.
+S|Wo ist ___ mein Schlüssel? Ich finde ihn nicht. (soruda)|denn|doch|eben|Soruda merak → *denn*.
+S|Komm ___ morgen vorbei, wenn du Zeit hast. (hadi, öneri)|doch|denn|ja|Öneri → *doch*.
+S|Das ist ___ eine tolle Idee! (şaşırma)|ja|denn|mal|Şaşırma, sevinç → *ja*.
+H|Doch komm mit!|Komm doch mit!||Partikel cümle başına gelmez; fiilden sonra durur.
+H|Mal kannst du mir helfen?|Kannst du mir mal helfen?||*mal* ortada: fiil ve zamirden sonra.
+H|Hast du keinen Hunger? – Ja, ich habe Hunger.|Hast du keinen Hunger? – Doch, ich habe Hunger.||Olumsuz soruya olumlu cevap *doch* ile verilir.
+H|Denn wo wohnst du?|Wo wohnst du denn?||*denn* soru kelimesinden ve fiilden sonra gelir.
+H|Wie heißt du denn?|=|Doğru: *denn* soruda, fiil ve özneden sonra.
+H|Komm doch mit!|=|Doğru: *doch* emri samimi bir öneriye çeviriyor.
+H|Hast du keine Zeit? – Doch, ich habe Zeit.|=|Doğru: olumsuz soruya *doch*.
+H|Halt das ist so.|Das ist halt so.||*halt* fiilden sonra, cümlenin ortasında durur.
+D|*doch* ile samimi bir öneriye çevir.|Komm mit!|Komm doch mit!||*doch* fiilden hemen sonra.
+D|*mal* ile ricayı yumuşat.|Kannst du mir helfen?|Kannst du mir mal helfen?||*mal* zamirden sonra, ortada.
+D|*denn* ekle.|Wo wohnst du?|Wo wohnst du denn?||*denn* fiil ve özneden sonra.
+D|Olumsuz soruya olumlu cevap ver (*doch*).|Hast du keinen Hunger?|Doch, ich habe Hunger.|Doch!/Doch|Olumsuz soruya “evet, açım” → *Doch*.
+D|*ja* ile şaşırma ekle.|Das ist toll!|Das ist ja toll!||*ja* fiilden sonra.
+D|*eben* ile kabullenme ekle.|Das ist so.|Das ist eben so.|Das ist halt so.|*eben/halt* = işte, ne yapalım.
+D|*mal* ile yumuşat.|Hör zu!|Hör mal zu!||*mal* fiilden sonra, ayrılan ön ekten (*zu*) önce.
+D|*doch* ile itiraz et.|Das stimmt nicht!|Das stimmt doch nicht!||*doch* fiilden sonra, *nicht*'ten önce.
+C|Hadi sen de gel!|Komm doch mit!|Komm doch auch mit!/Komm doch auch!|hadi → *doch*.
+C|Bir bakar mısın?|Schau mal!|Guck mal!/Kannst du mal schauen?/Kannst du mal gucken?/Schaust du mal?|bir → *mal*.
+C|Adın ne peki?|Wie heißt du denn?|Wie ist denn dein Name?|peki (soruda) → *denn*.
+C|Pencereyi bir açabilir misin?|Kannst du mal das Fenster aufmachen?|Kannst du mal das Fenster öffnen?/Kannst du das Fenster mal aufmachen?/Kannst du das Fenster mal öffnen?|bir → *mal*.
+C|Bu harika ya!|Das ist ja toll!|Das ist ja super!/Das ist ja großartig!/Das ist ja wunderbar!/Das ist ja klasse!|şaşırma → *ja*.
+C|Öyle işte.|Das ist eben so.|Das ist halt so.|işte (kabullenme) → *eben/halt*.
+K|Kannst du mir mal helfen?|Bana bir yardım edebilir misin?|
+K|Komm doch heute Abend vorbei!|Hadi bu akşam uğra!|Komm heute Abend doch vorbei!
+K|Was machst du denn hier?|Burada ne yapıyorsun ki?|
+K|Das ist ja eine tolle Idee!|Bu harika bir fikir ya!|
+O|Sabine: Hallo Tom! Was machst du denn hier? Tom: Ich warte auf den Bus, aber er kommt einfach nicht. Sabine: Der Bus fährt doch heute nicht, es ist Streik! Tom: Ach so. Dann gehe ich eben zu Fuß. Sabine: Komm doch mit, ich fahre mit dem Auto in die Stadt.|Sabine: Merhaba Tom! Burada ne yapıyorsun ki? Tom: Otobüs bekliyorum ama bir türlü gelmiyor. Sabine: Otobüs bugün çalışmıyor ki, grev var! Tom: Haa. O zaman yürürüm, ne yapalım. Sabine: Hadi benimle gel, arabayla şehre gidiyorum.|Warum kommt der Bus nicht?~Es ist Streik.~Er hatte einen Unfall.~Es ist Sonntag.|Was schlägt Sabine vor?~Tom soll mit ihr im Auto fahren.~Tom soll auf den nächsten Bus warten.~Tom soll ein Taxi nehmen.
+O|Mama: Kannst du mal den Tisch decken? Lena: Jetzt? Ich mache doch gerade Hausaufgaben! Mama: Du sitzt ja schon seit einer Stunde am Handy. Lena: Na gut, dann decke ich halt den Tisch.|Anne: Masayı bir kurar mısın? Lena: Şimdi mi? Ödev yapıyorum ya! Anne: Bir saattir telefonun başında oturuyorsun ama. Lena: Peki, o zaman masayı kurarım, ne yapalım.|Was soll Lena machen?~Den Tisch decken.~Hausaufgaben machen.~Ihr Handy suchen.|Was macht Lena wirklich?~Sie sitzt am Handy.~Sie macht Hausaufgaben.~Sie kocht.
+O|Liebe Anna, wie geht es dir denn? Ich habe gehört, du hast eine neue Stelle. Das ist ja super! Erzähl doch mal, wie die Kollegen sind. Bei mir ist alles wie immer: viel Arbeit, wenig Zeit. Das ist halt so im Dezember. Komm doch im Januar zu mir, dann haben wir mehr Zeit. Viele Grüße, Mia|Sevgili Anna, nasılsın bakalım? Yeni bir işin olduğunu duydum. Bu harika ya! Hadi bir anlat, iş arkadaşların nasıl. Bende her şey her zamanki gibi: çok iş, az zaman. Aralık'ta öyle işte. Ocak'ta bana gel hadi, o zaman daha çok vaktimiz olur. Selamlar, Mia|Was ist bei Anna neu?~Sie hat eine neue Stelle.~Sie hat eine neue Wohnung.~Sie hat ein Baby.|Wann soll Anna Mia besuchen?~Im Januar.~Im Dezember.~Am Wochenende.
