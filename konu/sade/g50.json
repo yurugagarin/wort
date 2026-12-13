@@ -1,0 +1,120 @@
+{
+ "t": "Durum edilgeni: *sein* + Partizip II",
+ "b": [
+  [
+   "p",
+   "Bir işin yapılışını değil sonucunu anlatır: *Die Tür ist geöffnet* = kapı açık. Tabelalarda, duyurularda ve kurallarda çok sık görürsün: *geöffnet, geschlossen, reserviert, verboten*."
+  ],
+  [
+   "th",
+   [
+    "",
+    "Süreç (werden)",
+    "Durum (sein)"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Präsens",
+    "Die Tür *wird* geöffnet. (açılıyor)",
+    "Die Tür *ist* geöffnet. (açık)"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Präteritum",
+    "Die Tür *wurde* geöffnet. (açıldı)",
+    "Die Tür *war* geöffnet. (açıktı)"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Modal",
+    "muss geöffnet *werden*",
+    "muss geöffnet *sein*"
+   ]
+  ],
+  [
+   "k",
+   "İş şu an yapılıyorsa *werden*; iş bitmiş, sonucu görünüyorsa *sein*. Türkçede de iki ayrı söyleyiş var: açılıyor / açık, kapatılıyor / kapalı."
+  ],
+  [
+   "x",
+   [
+    "Das Geschäft ist sonntags geschlossen.",
+    "Dükkân pazar günleri kapalı."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Als wir kamen, war der Tisch schon gedeckt.",
+    "Geldiğimizde masa çoktan kuruluydu."
+   ]
+  ],
+  [
+   "s",
+   "Perfekt ile karıştırma"
+  ],
+  [
+   "p",
+   "*Ich habe die Tür geöffnet.* = Kapıyı açtım (Perfekt, *haben*). *Die Tür ist geöffnet.* = Kapı açık (durum). *Die Tür ist geöffnet worden.* = Kapı açıldı (olay, *worden* ile)."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Rauchen ist hier verbieten.",
+    "Rauchen ist hier verboten.",
+    "Partizip II"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Das Fenster hat geöffnet.",
+    "Das Fenster ist geöffnet.",
+    "durum → sein"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Als wir kamen, ist der Tisch schon gedeckt.",
+    "Als wir kamen, war der Tisch schon gedeckt.",
+    "geçmiş → war"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Die Tür ___ geöffnet. (açık, durum)",
+    "ist"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Am Sonntag sind die Geschäfte ___. (schließen)",
+    "geschlossen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Als wir kamen, ___ der Tisch schon gedeckt.",
+    "war"
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "t": "İlgi cümlesinde sahiplik: *dessen, deren*",
+ "b": [
+  [
+   "p",
+   "“Arabası bozuk olan adam”, “kirası düşük olan daire” gibi sahiplik anlatan ilgi cümleleri *dessen* ve *deren* ile kurulur. Türkçedeki “-ı olan” yapısının karşılığıdır."
+  ],
+  [
+   "th",
+   [
+    "Sahip",
+    "Zamir",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "eril (der)",
+    "dessen",
+    "der Mann, *dessen* Auto kaputt ist"
+   ]
+  ],
+  [
+   "t",
+   [
+    "nötr (das)",
+    "dessen",
+    "das Kind, *dessen* Mutter Ärztin ist"
+   ]
+  ],
+  [
+   "t",
+   [
+    "dişil (die)",
+    "deren",
+    "die Frau, *deren* Sohn Pilot ist"
+   ]
+  ],
+  [
+   "t",
+   [
+    "çoğul (die)",
+    "deren",
+    "die Leute, *deren* Hund bellt"
+   ]
+  ],
+  [
+   "k",
+   "*sein → dessen*, *ihr → deren*. Zamir sahibin cinsine bakar, sahip olunan şeye değil. Arkasındaki isim artikelsiz gelir."
+  ],
+  [
+   "x",
+   [
+    "Wir suchen eine Wohnung, deren Miete nicht zu hoch ist.",
+    "Kirası çok yüksek olmayan bir daire arıyoruz."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Der Kollege, mit dessen Hilfe ich das geschafft habe, heißt Ali.",
+    "Yardımıyla bunu başardığım meslektaşın adı Ali."
+   ]
+  ],
+  [
+   "s",
+   "Yan cümle kuralı"
+  ],
+  [
+   "p",
+   "İlgi cümlesi yan cümledir: çekimli fiil en sona gider, iki yanına virgül konur. Edat varsa zamirin önüne geçer: *mit dessen Hilfe*, *bei deren Firma*."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "der Mann, deren Frau Ärztin ist",
+    "der Mann, dessen Frau Ärztin ist",
+    "sahip eril → dessen"
+   ]
+  ],
+  [
+   "w",
+   [
+    "die Frau, deren die Tochter …",
+    "die Frau, deren Tochter …",
+    "artikel yok"
+   ]
+  ],
+  [
+   "w",
+   [
+    "der Freund, dessen Bruder wohnt in Berlin",
+    "der Freund, dessen Bruder in Berlin wohnt",
+    "fiil sona"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Das ist der Mann, ___ Auto gestohlen wurde.",
+    "dessen"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich kenne eine Frau, ___ Sohn Pilot ist.",
+    "deren"
+   ]
+  ],
+  [
+   "q",
+   [
+    "Die Kinder, ___ Eltern arbeiten, essen in der Schule.",
+    "deren"
+   ]
+  ]
+ ]
+}

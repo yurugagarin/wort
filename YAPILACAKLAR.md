@@ -358,3 +358,16 @@ Sorun: konu görevi günde tek aşamayla bitiyordu, günün konusu gün boyu sab
 - [x] ✕ ile çıkar: Ajanda ve gün paneli satırlarında, Takvimdekiler listesinde, takvim hücresinde (fare üstündeyken). Çıkarınca "Geri al" düğmeli bildirim (5 sn). Çalışıldı işaretli konu çıkarılırken sorar.
 - [x] "Bunları tekrar programına al" → "Takvime “çalışıldı” olarak ekle" (eski bölümde çalışılan konular).
 - [x] Konu sayfası tekrar listesinden açılınca "Tekrar ettim ✓" kartı; değilse "Çalışıldı … · son tekrar …". Geçmiş: tekrar edilen konular o günde.
+
+## Tur 38 · Sınav karşılaştırması: 5 eksik konu eklendi (13 Aralık)
+- [x] Goethe B1 ve telc B1 (Sprachbausteine) dil bilgisi kapsamıyla karşılaştırma: eksik çıkan beş konu eklendi; konu sayısı 46 → 51 (B1.1: 12, B1.2: 13).
+  - g47 B1.1 Konnektoren: falls, sobald, solange, da
+  - g48 B1.1 Modalpartikeln: denn, doch, mal, ja, eben, halt (wohl)
+  - g49 B1.2 Relativsätze im Genitiv: dessen, deren
+  - g50 B1.2 Zustandspassiv: sein + Partizip II
+  - g51 B1.2 Wortbildung: -ung/-heit/-keit/-schaft → die, mastar → das, -bar/-los/un-, beim + mastar, birleşik isimler
+- [x] Her konuda eksiksiz: sade anlatım (konu/sade), tam anlatım bölümleri (GS), 9 bölümlük ders ve Öğren adımları (GL), kelimeler (GW), 12 şıklı soru (GX/GX2), Üret görevi (PR), okuma parçası (lesed), tek cümlelik kural, ön koşul tabloları (KZ), 51 soruluk banka (konu/sorular: Y14 S8 H8 D8 C6 K4 O3).
+- [x] Yeni ezber tabloları: "Ek artikeli söyler" (suffix, 14 satır) ve "Modalpartikeln" (partikel, 10 satır); yeni kavram sayfası "Kelime aileleri" (Wortbildung). Bağlaç ve cümle mengenesi sayfalarına yeni konuların satırları.
+- [x] g7 Komparativ: isimden önce karşılaştırma (der schnellere Zug, eine größere Wohnung) sade/tam anlatıma ve 4 yeni soruya eklendi.
+- [x] Zaman çizelgesindeki "46 konu" yazısı artık konu sayısından geliyor.
+- [x] Denetim: 328 soru ders ekranında doğru cevabıyla çözüldü (0 sorun, bütün alternatif cevaplar kabul); 5 konunun her ekranı (sade, tam, Öğren 8 adım, okuma, Üret, Kütüphane konu sayfası), iki tablo ve testleri, kavram sayfası, Tablolar/Kelime/Ajanda/Takvim; eski testler hatasız.

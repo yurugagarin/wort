@@ -1,0 +1,295 @@
+{
+ "t": "Komparativ ve Superlativ: daha, en",
+ "b": [
+  [
+   "p",
+   "Türkçede “daha” ve “en” ayrı kelimelerdir. Almancada bunlar sıfatın sonuna ek olarak gelir: *-er* (daha), *-sten* (en)."
+  ],
+  [
+   "s",
+   "Kural"
+  ],
+  [
+   "th",
+   [
+    "Temel",
+    "daha",
+    "en"
+   ]
+  ],
+  [
+   "t",
+   [
+    "schnell",
+    "*schneller*",
+    "am *schnellsten*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "billig",
+    "*billiger*",
+    "am *billigsten*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "klein",
+    "*kleiner*",
+    "am *kleinsten*"
+   ]
+  ],
+  [
+   "k",
+   "daha → -er + als · en → am …-sten"
+  ],
+  [
+   "x",
+   [
+    "Der Bus ist *schneller als* das Fahrrad.",
+    "Otobüs bisikletten daha hızlı."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Der Zug ist *am schnellsten*.",
+    "En hızlısı tren."
+   ]
+  ],
+  [
+   "p",
+   "*als* = -den, -dan. Eşitlikte *so … wie*: “Er ist *so groß wie* ich.” (O benim kadar uzun.)"
+  ],
+  [
+   "s",
+   "Tek heceliler nokta alır"
+  ],
+  [
+   "th",
+   [
+    "Temel",
+    "daha",
+    "en"
+   ]
+  ],
+  [
+   "t",
+   [
+    "alt",
+    "*älter*",
+    "am *ältesten*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "jung",
+    "*jünger*",
+    "am *jüngsten*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "groß",
+    "*größer*",
+    "am *größten*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "warm",
+    "*wärmer*",
+    "am *wärmsten*"
+   ]
+  ],
+  [
+   "p",
+   "-t, -d, -s, -z ile bitenlerde “en” için araya e girer: am ält*est*en, am heiß*est*en."
+  ],
+  [
+   "s",
+   "Düzensizler (ezber)"
+  ],
+  [
+   "th",
+   [
+    "Temel",
+    "daha",
+    "en"
+   ]
+  ],
+  [
+   "t",
+   [
+    "gut",
+    "*besser*",
+    "am *besten*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "viel",
+    "*mehr*",
+    "am *meisten*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "gern",
+    "*lieber*",
+    "am *liebsten*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "hoch",
+    "*höher*",
+    "am *höchsten*"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Ich trinke *lieber* Tee *als* Kaffee.",
+    "Çayı kahveye tercih ederim."
+   ]
+  ],
+  [
+   "x",
+   [
+    "*Am liebsten* esse ich Pizza.",
+    "En çok pizza yemeyi severim."
+   ]
+  ],
+  [
+   "s",
+   "İsmin önünde: karşılaştırma + sıfat eki"
+  ],
+  [
+   "p",
+   "İsmin önüne gelince önce karşılaştırma eki (*-er / -st*), sonra normal sıfat eki gelir: schnell → schnell*er* → der schnell*er*e Zug. Sınavda özellikle yazarken çok işe yarar: *eine größere Wohnung, das beste Angebot*."
+  ],
+  [
+   "th",
+   [
+    "Hâl",
+    "daha",
+    "en"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Nominativ",
+    "der *schnellere* Zug",
+    "der *schnellste* Zug"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Akkusativ",
+    "den *größeren* Koffer",
+    "den *größten* Koffer"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Dativ",
+    "mit dem *besseren* Handy",
+    "mit dem *besten* Handy"
+   ]
+  ],
+  [
+   "t",
+   [
+    "ein / kein",
+    "ein *größeres* Auto",
+    "—"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Ich suche eine größere Wohnung.",
+    "Daha büyük bir daire arıyorum."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Das ist das beste Restaurant in der Stadt.",
+    "Bu, şehrin en iyi restoranı."
+   ]
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Er ist mehr groß als ich.",
+    "Er ist größer als ich.",
+    "“daha” = -er, mehr değil"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Sie ist älter wie ich.",
+    "Sie ist älter als ich.",
+    "karşılaştırmada als"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Das ist der gutste Film.",
+    "Das ist der beste Film."
+   ]
+  ],
+  [
+   "w",
+   [
+    "Ich suche eine größer Wohnung.",
+    "Ich suche eine größere Wohnung.",
+    "isim önünde sıfat eki"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Berlin ist ___ als Köln. (groß)",
+    "Berlin ist größer als Köln."
+   ]
+  ],
+  [
+   "q",
+   [
+    "Im Januar ist es ___. (kalt, en)",
+    "Im Januar ist es am kältesten."
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich spiele ___ Fußball als Tennis. (gern)",
+    "Ich spiele lieber Fußball als Tennis."
+   ]
+  ]
+ ]
+}

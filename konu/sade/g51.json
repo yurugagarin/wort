@@ -1,0 +1,188 @@
+{
+ "t": "Kelime türetme: ek anlamı ve artikeli söyler",
+ "b": [
+  [
+   "p",
+   "Bilmediğin bir kelimeyi bildiğin parçalarından çözebilirsin: *wohnen → die Wohnung*, *frei → die Freiheit*, *trinken → trinkbar*. Okuma bölümünde bu sana çok zaman kazandırır. Üstelik isimlerde ek, artikeli de söyler."
+  ],
+  [
+   "th",
+   [
+    "Ek",
+    "Artikel",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "-ung",
+    "die",
+    "wohnen → *die Wohnung*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "-heit / -keit",
+    "die",
+    "frei → *die Freiheit*, möglich → *die Möglichkeit*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "-schaft, -ion, -tät",
+    "die",
+    "*die Freundschaft, die Information, die Universität*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "mastar (fiil)",
+    "das",
+    "lesen → *das Lesen*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "-chen",
+    "das",
+    "*das Mädchen, das Brötchen*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "-er (yapan kişi)",
+    "der",
+    "lehren → *der Lehrer*"
+   ]
+  ],
+  [
+   "k",
+   "*-ung, -heit, -keit, -schaft, -ion*: hep *die*. Mastardan isim: hep *das*. *beim* + mastar = -erken: *Beim Kochen höre ich Musik.*"
+  ],
+  [
+   "s",
+   "Sıfat yapan ekler"
+  ],
+  [
+   "th",
+   [
+    "Ek",
+    "Anlam",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "-bar",
+    "-ebilir",
+    "*essbar, trinkbar, machbar*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "-los",
+    "-sız",
+    "*arbeitslos, kostenlos*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "-ig, -lich",
+    "-lı",
+    "*sonnig, freundlich*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "un-",
+    "olumsuz",
+    "*unmöglich, unbekannt*"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Der Eintritt ist kostenlos.",
+    "Giriş ücretsiz."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Beim Lesen lerne ich viele neue Wörter.",
+    "Okurken birçok yeni kelime öğreniyorum."
+   ]
+  ],
+  [
+   "s",
+   "Birleşik isimler"
+  ],
+  [
+   "p",
+   "İki isim birleşir; *son isim* asıl anlamı ve artikeli belirler: *das Haus + die Tür → die Haustür* (ev kapısı). Türkçede de öyle: ev kapısı bir kapıdır."
+  ],
+  [
+   "s",
+   "Sık yapılan hata"
+  ],
+  [
+   "w",
+   [
+    "Der Freiheit ist wichtig.",
+    "Die Freiheit ist wichtig.",
+    "-heit → die"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Bei Kochen höre ich Musik.",
+    "Beim Kochen höre ich Musik.",
+    "bei dem → beim"
+   ]
+  ],
+  [
+   "w",
+   [
+    "Das Essen ist kostlos.",
+    "Das Essen ist kostenlos.",
+    "die Kosten + -los"
+   ]
+  ],
+  [
+   "s",
+   "Hızlı test"
+  ],
+  [
+   "q",
+   [
+    "Ich suche eine neue ___. (wohnen)",
+    "Wohnung"
+   ]
+  ],
+  [
+   "q",
+   [
+    "___ Kochen höre ich Musik. (-erken)",
+    "Beim"
+   ]
+  ],
+  [
+   "q",
+   [
+    "___ Möglichkeit ist gut. (artikel)",
+    "Die"
+   ]
+  ]
+ ]
+}
