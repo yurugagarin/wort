@@ -386,3 +386,9 @@ Sorun: konu görevi günde tek aşamayla bitiyordu, günün konusu gün boyu sab
 - Düzeltme: ajanda artık satır satır birleşir (her satırda değişiklik zamanı, silinenlerde silme işareti). Boş ya da eski bir cihaz ilerleme silemez; çalışılmış konu ve tekrar işareti hiçbir eşitlemede düşmez. Yeni ajanda 0 damgasıyla doğar; v1 göçü damgayı artırmaz.
 - Geri getirme: Konular'da buluttaki eski kayıtlar (gist sürümleri) taranır; şu ankinden dolu bir kayıt varsa "Kaybolan ilerleme bulundu · Geri getir" kartı çıkar. Geri getirme yalnız eksikleri ekler, hiçbir şeyi silmez. "İlerleme kayıtları" sayfasında bütün bulut kayıtları ve bu cihazdaki günlük yedekler (en çok 14) listelenir.
 - "Başka tarih…": tarih kutusu (değeri bugünle dolu, her kaydırmada o tarihe koyuyordu) yerine açılır takvim: ay ileri/geri, bugün, gelecek pazarlar kapalı, gün başına konu sayısı. Geçmiş gün = o gün çalışıldı.
+
+## Tur 41 · Her yerde aynı takvim: konu, tekrar, tablo, kelime günü; Geçmiş sekmesi kalktı (14 Aralık)
+- Konular: "Çalışma günü" ve "Tekrar" hücreleri açılır liste değil, doğrudan takvim açar. Tekrar artık her güne konabilir (yalnız pazar değil). Geçmiş gün = o gün yapıldı. Takvimde konunun günleri işaretli (✓ yapıldı, ● planlı, ↻ tekrar); "✓ Bugün çalıştım / tekrar ettim" düğmesi.
+- Tablolar: her tablonun yanında Konular’daki gibi "Çalışma günü" ve "Tekrar" (S.ag: {k:'tablo',id} ve {k:'tbrv',id}); Takvim sekmesinde de görünür, "+ ekle"den tablo konabilir.
+- Kelime: "Kelime seç ve güne ata" (kutular, "+20 seç", grubu seç, 📅 Güne ata) → kelime günü ({k:'kset',ws}). "Kelime günlerin" kartı; gün sayfasında liste, ✓, yazarak çalış; hepsi ✓ olunca gün tamam. Zaten bildiğin kelimelerden kurulan gün "kelime tekrarı" olur. Ezberlediklerim’de "Yazarak tekrar et · 20 kelime".
+- Geçmiş sekmesi menüden kalktı (kayıtlı sekme Konular’a döner).

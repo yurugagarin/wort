@@ -1133,6 +1133,39 @@ body.oldopen .oldt{display:flex;flex-direction:column;position:absolute;right:8p
 .kn-sc .inp{width:auto;padding:5px 7px;font-size:13px}
 .kn-sel{font:inherit;font-size:13px;padding:6px 8px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-width:0;flex:1 1 140px;max-width:100%;cursor:pointer}
 .kn-sel.on{border-color:var(--c);font-weight:650}.kn-sel.late{border-color:var(--bad);color:var(--bad)}
+.kn-db{font:inherit;font-size:13px;padding:6px 10px;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:32px;white-space:nowrap;max-width:100%}
+.kn-db:hover{border-color:var(--ink3)}.kn-sc.no .kn-db{border-style:dashed;color:var(--ink2)}
+.kn-sc.pl .kn-db{border-color:var(--c,var(--ink3));font-weight:650}.kn-sc.pl.late .kn-db{border-color:var(--bad);color:var(--bad)}
+.kn-db.dn{border:0;background:none;padding:0 4px;min-height:0;flex-direction:column;align-items:flex-start;gap:0;line-height:1.2}.kn-db.dn b{font-size:13.5px}.kn-db.dn small{font-size:11px;color:var(--ok);font-weight:700}
+.kn-db.rv{border-style:dashed;color:var(--ink2);padding:5px 9px}
+.dpk-d em{position:absolute;left:3px;top:2px;font-size:9px;font-style:normal;line-height:1;font-weight:800}
+.dpk-d.mk-dn{box-shadow:inset 0 0 0 2px var(--ok)}.dpk-d.mk-dn em,.dpk-e.dn{color:var(--ok)}
+.dpk-d.mk-pl{box-shadow:inset 0 0 0 2px var(--ink)}.dpk-e.pl{color:var(--ink)}
+.dpk-d.mk-rv{box-shadow:inset 0 0 0 2px var(--wrn)}.dpk-d.mk-rv em,.dpk-e.rv{color:var(--wrn)}
+.dpk-e{font-style:normal;font-weight:800}
+.dpk-d.sunr{background:color-mix(in srgb,var(--wrn) 14%,var(--inset))}
+.tb-r{display:grid;grid-template-columns:minmax(0,1fr) 232px 268px 84px;grid-template-areas:"n s r b";gap:12px;align-items:center}
+.tb-r>.tb-n{grid-area:n}.tb-r>.kn-sc{grid-area:s}.tb-r>.kn-rc{grid-area:r}.tb-r>.tb-go{grid-area:b;justify-self:end}
+.tb-hd{display:grid;grid-template-columns:minmax(0,1fr) 232px 268px 84px;gap:12px;font-size:10.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3);padding:8px 2px 6px;border-bottom:1px solid var(--line);margin-top:6px}
+.tb-hd+.tb-r,.tb-ch .tb-hd+.tb-r{border-top:0}
+.tb-x small.tb-k2{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:3px}
+@media (max-width:860px){.tb-hd{display:none}.tb-r{grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"n b" "s s" "r r";row-gap:7px}.tb-r>.kn-sc,.tb-r>.kn-rc{padding-left:20px}}
+.tk-c.tb{background:color-mix(in srgb,var(--les) 70%,var(--card));color:#fff}
+.kwp-c .kwp-l{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.kwp-i{display:inline-flex;align-items:center;gap:4px;padding:4px 4px 4px 10px;border-radius:12px;border:1px solid var(--line);background:var(--card)}
+.kwp-i.td{border-color:var(--ink)}.kwp-i.late{border-color:var(--bad)}.kwp-i.ok{background:color-mix(in srgb,var(--ok) 12%,var(--card))}
+.kwp-o{display:flex;flex-direction:column;align-items:flex-start;text-align:left;line-height:1.25;font:inherit;background:none;border:0;cursor:pointer;color:var(--ink);padding:0}
+.kwp-o b{font-size:13.5px}.kwp-o small{font-size:11.5px;color:var(--ink3)}
+.kw-sb{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:7px;border:2px solid var(--der);background:var(--card);color:#fff;font-size:13px;font-weight:800;cursor:pointer;vertical-align:middle;margin-right:6px}
+.kw-sb.on{background:var(--der)}.kw-t tr.sel td{background:color-mix(in srgb,var(--der) 10%,transparent)}
+.kw-tg{display:inline-block;font-size:11px;font-weight:700;padding:1px 6px;border-radius:7px;background:color-mix(in srgb,var(--der) 16%,var(--card));color:var(--ink);white-space:nowrap;vertical-align:middle}
+.kw-tg.ok{background:color-mix(in srgb,var(--ok) 16%,var(--card))}
+.kc-s{color:var(--der);font-weight:800}
+.kw-sbar{position:fixed;z-index:45;left:10px;right:10px;bottom:calc(92px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:10px 12px;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 12px 36px rgba(40,32,20,.28)}
+.kw-sbar>b{font-size:20px}
+@media (min-width:1000px){.kw-sbar{left:auto;right:28px;bottom:24px;max-width:640px}}
+@media (max-width:600px){.kw-sbar{gap:6px;padding:8px 10px}.kw-sbar>span{display:none}.kw-sbar .btn.sm{padding:6px 9px;font-size:12.5px}}
+body:has(.kw-sbar) .toast{bottom:calc(168px + env(safe-area-inset-bottom))}@media (min-width:1000px){body:has(.kw-sbar) .toast{bottom:96px}}
 .agr-c{border:2px solid var(--wrn,#e0a030);background:var(--card2)}
 .agr-c p{margin:6px 0 10px}
 .agr-r{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line2)}
@@ -1354,7 +1387,7 @@ textarea.qa{font-family:var(--f-disp);font-size:19px;line-height:1.45;text-align
   <button role="tab" data-act="tab" data-v="takvim"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M7 13.6h2.2M10.9 13.6h2.2M14.8 13.6h2.2M7 17h2.2M10.9 17h2.2"/></svg>Takvim</button>
   <button role="tab" data-act="tab" data-v="tablo"><svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4.5v15"/></svg>Tablolar</button>
   <button role="tab" data-act="tab" data-v="kelime"><svg viewBox="0 0 24 24"><path d="M4 19 8.5 6h1L14 19M5.6 14.5h6.8"/><path d="M15.5 12.2c.6-.9 1.6-1.4 2.7-1.4 1.6 0 2.8 1 2.8 2.7V19m0-3.3c-.7-.5-1.6-.8-2.6-.8-1.6 0-2.9.9-2.9 2.1 0 1.2 1 2.1 2.5 2.1 1.4 0 2.5-.8 3-1.7"/></svg>Kelime</button>
-  <button role="tab" data-act="tab" data-v="gecmis"><svg viewBox="0 0 24 24"><path d="M3.8 12a8.2 8.2 0 1 0 2.4-5.8"/><path d="M3.5 3.8v4.4h4.4"/><path d="M12 7.5V12l3 2"/></svg>Geçmiş</button>
+
 </nav>
 
 <div class="page" id="page" hidden></div>
@@ -6634,7 +6667,7 @@ function render(){
   RDAY=today();
   [].forEach.call($('tabs').children,function(b){var on=b.dataset.v===TAB;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);});
   [].forEach.call($('oldt').querySelectorAll('button'),function(b){b.classList.toggle('on',b.dataset.v===TAB);});document.body.classList.toggle('oldtab',/^(bugun|yol|kutup|ben)$/.test(TAB));
-  var h=TAB==='bugun'?liveCard()+vBugun():TAB==='yol'?vYol():TAB==='kutup'?vKutup():TAB==='konu'?vKonu():TAB==='takvim'||TAB==='ajanda'?vTakvim():TAB==='tablo'?vTablo():TAB==='gecmis'?vGecmis():TAB==='kelime'?vKelime():vBen();
+  var h=TAB==='bugun'?liveCard()+vBugun():TAB==='yol'?vYol():TAB==='kutup'?vKutup():TAB==='konu'?vKonu():TAB==='takvim'||TAB==='ajanda'?vTakvim():TAB==='tablo'?vTablo():TAB==='gecmis'?vKonu():TAB==='kelime'?vKelime():vBen();
   var same=RTAB===TAB;RTAB=TAB;$('main').innerHTML='<div class="scr scr-'+TAB+(same?' noanim':'')+'">'+h+'</div>';setStreak();
   if(X&&(X.kind==='lib'||X.kind==='yaz'))drawPage();
   if(TAB==='bugun')animRing();
@@ -7797,13 +7830,13 @@ function liveCard(){var L=[];for(var k in LIVE){var o=LIVE[k];if(liveStarted(o)&
     return '<div class="row livr"><div style="flex:1;min-width:0"><b lang="de">'+esc(g?g[2]:o.id)+'</b><div class="small muted">'+esc(liveWhere(o))+'</div></div><button class="link" data-act="livedrop" data-k="'+x[0]+'" title="Bu yarım dersi listeden çıkar; bir dahaki sefere baştan başlar">bırak</button><button class="btn sm lime" data-act="liveres" data-k="'+x[0]+'">Kaldığın yerden devam</button></div>';}).join('')+'</div>';}
 var NAVACT={liveres:function(b){var p=String(b.dataset.k).split('|');startStage(p[0],p[1]);},livedrop:function(b){delete LIVE[b.dataset.k];navSaveSoon();render();}};
 /* sayfa yenilense de kaldığın yer: aynı gün içinde sekme, açık sayfalar, yarım dersler, oturum */
-var NAVKEEP={agk:1,agr:1,rvd:1,agrest:1,kwp:1,topic:1,lesson:1,uret:1,ez:1,ezq:1,ezfill:1,hub:1,hubs:1,lib:1,kmap:1,tline:1,err:1,kalip:1,wlist:1,exams:1,ek:1,note:1,mine:1,day:1,sbreak:1,sdone:1};
+var NAVKEEP={agk:1,agr:1,rvd:1,agrest:1,kset:1,kwp:1,topic:1,lesson:1,uret:1,ez:1,ezq:1,ezfill:1,hub:1,hubs:1,lib:1,kmap:1,tline:1,err:1,kalip:1,wlist:1,exams:1,ek:1,note:1,mine:1,day:1,sbreak:1,sdone:1};
 function navSaveSoon(){clearTimeout(navSaveSoon.t);navSaveSoon.t=setTimeout(navSave,300);if(X&&X.kind==='lesson'&&X.stg==='anla'&&LIVE[liveKey(X.id,X.stg)]===X)halfPut(X);}
 function navSave(){if(!HON)return;try{navStash();var objs=[],ix=function(o){if(!o||!NAVKEEP[o.kind])return -1;var i=objs.indexOf(o);if(i<0){objs.push(o);i=objs.length-1;}return i;},tabs={},live={},t,k;
   for(t in NAV){var n=NAV[t];if(n)tabs[t]={X:ix(n.X),S:(n.S||[]).map(ix).filter(function(i){return i>=0;}),wy:n.wy||0};}
   for(k in LIVE)if(liveOpen(LIVE[k]))live[k]=ix(LIVE[k]);
   localStorage.setItem('wort:nav',JSON.stringify({d:today(),tab:TAB,tabs:tabs,live:live,sess:SESS,o:objs},function(key,v){return key==='timer'?undefined:v;}));}catch(e){}}
-function navRestore(){try{var t0=localStorage.getItem('wort:tab0');if(t0==='ajanda')t0='takvim';if(t0&&/^(bugun|yol|kutup|ben|konu|takvim|tablo|kelime|gecmis)$/.test(t0))TAB=t0;}catch(e){}
+function navRestore(){try{var t0=localStorage.getItem('wort:tab0');if(t0==='ajanda')t0='takvim';if(t0==='gecmis')t0='konu';if(t0&&/^(bugun|yol|kutup|ben|konu|takvim|tablo|kelime|gecmis)$/.test(t0))TAB=t0;}catch(e){}
   try{var j=JSON.parse(localStorage.getItem('wort:nav')||'null');if(!j||j.d!==today()||!j.tabs)return;var o=j.o||[],g=function(i){return i>=0?o[i]||null:null;},t,k;
   for(t in j.tabs){var n=j.tabs[t],S2=(n.S||[]).map(g).filter(Boolean),X2=g(n.X);if(!X2&&S2.length)X2=S2.pop();NAV[t]={X:X2,S:S2,wy:n.wy||0};ROOTY[t]=n.wy||0;}
   for(k in j.live||{}){var L=g(j.live[k]);if(L)LIVE[k]=L;}
@@ -7854,7 +7887,7 @@ document.addEventListener('visibilitychange',function(){if(document.hidden){navS
 
 function drawPage(){
   if(!X)return;
-  var k=X.kind,r=k==='topic'?pTopic():k==='lesson'?pLesson():k==='uret'?pUret():k==='ez'?pEz():k==='ezq'?pEzq():k==='hub'?pHub():k==='hubs'?pHubs():k==='ezfill'?pEzFill():k==='dikt'?pDikt():k==='err'?pErr():k==='review'?pReview():k==='satz'?pSatz():k==='luck'?pLuck():k==='blitz'?pBlitz():k==='add'?pAdd():k==='set'?pSet():k==='ptest'?pTest():k==='mine'?pMine():k==='note'?pNote():k==='kalip'?pKalip():k==='rapor'?pRapor():k==='wlist'?pWlist():k==='match'?pMatch():k==='wcard'?pWcard():k==='day'?pDay():k==='sbreak'?pSbreak():k==='sdone'?pSdone():k==='yaz'?pYaz():k==='lib'?pLib():k==='lese'?pLese():k==='salat'?pSalat():k==='plq'?pPlq():k==='hsb'||k==='rfb'?pTg():k==='mem'?pMem():k==='exam'?pExam():k==='ek'?pEk():k==='exams'?pExams():k==='tline'?pTline():k==='kmap'?pKmap():k==='agk'?pAgk():k==='agr'?pAgr():k==='rvd'?pRvd():k==='agrest'?pAgRest():k==='kwp'?pKwp():{t:'',b:''};
+  var k=X.kind,r=k==='topic'?pTopic():k==='lesson'?pLesson():k==='uret'?pUret():k==='ez'?pEz():k==='ezq'?pEzq():k==='hub'?pHub():k==='hubs'?pHubs():k==='ezfill'?pEzFill():k==='dikt'?pDikt():k==='err'?pErr():k==='review'?pReview():k==='satz'?pSatz():k==='luck'?pLuck():k==='blitz'?pBlitz():k==='add'?pAdd():k==='set'?pSet():k==='ptest'?pTest():k==='mine'?pMine():k==='note'?pNote():k==='kalip'?pKalip():k==='rapor'?pRapor():k==='wlist'?pWlist():k==='match'?pMatch():k==='wcard'?pWcard():k==='day'?pDay():k==='sbreak'?pSbreak():k==='sdone'?pSdone():k==='yaz'?pYaz():k==='lib'?pLib():k==='lese'?pLese():k==='salat'?pSalat():k==='plq'?pPlq():k==='hsb'||k==='rfb'?pTg():k==='mem'?pMem():k==='exam'?pExam():k==='ek'?pEk():k==='exams'?pExams():k==='tline'?pTline():k==='kmap'?pKmap():k==='agk'?pAgk():k==='agr'?pAgr():k==='rvd'?pRvd():k==='agrest'?pAgRest():k==='kset'?pKset():k==='kwp'?pKwp():{t:'',b:''};
   X.qnT=String(r.t||'').replace(/<[^>]+>/g,'').replace(/&[a-z#0-9]+;/g,' ').trim();
   if(dlOn()){try{DLC=dayline();}catch(e){DLC={side:'',strip:''};}}
   if(k!=='rapor'){var qc=qCtx();if(X.qnOpen)r.b=qnPanel()+r.b;else if(qc.r)r.b+='<button class="link center qnlink" data-act="qn">? Kafam karıştı · not yaz (Defter\'e gider)</button>';}
@@ -12319,7 +12352,7 @@ var KBDK={lesson:1,ezq:1,review:1,luck:1,ptest:1,satz:1,dikt:1};
    Kelime sekmesinde bütün kelimeler seviye seviye (A1, A2.1, A2.2, B1.1, B1.2, konu kelimeleri) Türkçesiyle; bildiğini işaretle,
    kalanları Türkçesinden Almancasını yazarak ezberle. Eski bölümler (Bugün, Yol, Kütüphane, Ben) olduğu gibi duruyor.
    Veri: S.ag (ajanda; son değişiklik kazanır), S.kw (kelime işaretleri; kelime başına son değişiklik kazanır). */
-var AGB=['A2.1','A2.2','B1.1','B1.2'],AGK={konu:'Konu',tekrar:'Tekrar',genel:'Genel tekrar',sinav:'Sınav hazırlığı',kelime:'Kelime'},AGI={konu:'●',tekrar:'↻',genel:'★',sinav:'◎',kelime:'✎'};
+var AGB=['A2.1','A2.2','B1.1','B1.2'],AGK={konu:'Konu',tekrar:'Tekrar',genel:'Genel tekrar',sinav:'Sınav hazırlığı',kelime:'Kelime',tablo:'Tablo',tbrv:'Tablo tekrarı',kset:'Kelime günü'},AGI={konu:'●',tekrar:'↻',genel:'★',sinav:'◎',kelime:'✎',tablo:'▦',tbrv:'↻',kset:'✎'};
 var GUNK=['Paz','Pzt','Sal','Çar','Per','Cum','Cmt'],AGUI={};
 function agUid(){return 'e'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);}
 function ag(){if(!S.ag||!S.ag.d){S.ag={v:3,d:{},f:{},rv:{},u:0};save();}else{if((S.ag.v||1)<2)agMig();if(S.ag.v<3)agMig3();}if(!AGSN||AGSN.a!==S.ag)agSnap();return S.ag;}
@@ -12357,7 +12390,7 @@ function agFind(eid){var A=ag();for(var t in A.d){var L=A.d[t]||[];for(var i=0;i
 function agMove(eid,to){var f=agFind(eid);if(!f||!to||!/^\d{4}-\d\d-\d\d$/.test(to))return;f.L.splice(f.ix,1);if(!f.L.length)delete ag().d[f.t];(ag().d[to]=ag().d[to]||[]).push(f.e);agTouch();}
 /* "çalışamadım": o günden sonraki (yapılmamış) her şey n gün ileri */
 function agShift(from,n){agRebase({from:from,delta:n});agTouch();}
-function agTitle(e){if(e.k==='konu')return GBY[e.g]?GBY[e.g][2]:e.g;if(e.k==='tekrar'){var n=(e.gs||[]).length;return n===1&&GBY[e.gs[0]]?'Tekrar · '+GBY[e.gs[0]][2]:'Tekrar · '+(n?n+' konu':'konu seçilmedi');}if(e.k==='genel')return e.lv+' · bütün konular';if(e.k==='kelime')return (e.lv||'')+' kelimeleri';return 'Sınav hazırlığı başlıyor';}
+function agTitle(e){if(e.k==='konu')return GBY[e.g]?GBY[e.g][2]:e.g;if(e.k==='tekrar'){var n=(e.gs||[]).length;return n===1&&GBY[e.gs[0]]?'Tekrar · '+GBY[e.gs[0]][2]:'Tekrar · '+(n?n+' konu':'konu seçilmedi');}if(e.k==='genel')return e.lv+' · bütün konular';if(e.k==='kelime')return (e.lv||'')+' kelimeleri';if(e.k==='tablo')return tbNm(e.id);if(e.k==='tbrv')return tbNm(e.id)+' · tekrar';if(e.k==='kset')return (e.ws||[]).length+' kelime'+(e.rv?' · tekrar':'');return 'Sınav hazırlığı başlıyor';}
 function agBand(e){return e.k==='konu'?(GBY[e.g]||[])[1]||'':e.k==='tekrar'?(GBY[(e.gs||[])[0]]||[])[1]||'':e.k==='genel'?e.lv||'':'';}
 /* konu sayfası: 1 sade anlatım → 2 tam anlatım (kural, bölümler, tablolar, kelimeler, örnekler) */
 function ekBar(){var n=Object.keys(X.hm||{}).length;return '<div class="ekbar">'+EKC.map(function(c){return '<button class="ekc h'+c[0]+(X.hc===c[0]?' on':'')+'" data-act="ekcol" data-v="'+c[0]+'" title="'+c[1]+'">'+c[1]+'</button>';}).join('')+
@@ -12382,7 +12415,7 @@ function pAgk(){var id=X.id,g=GBY[id],E=ekData()[id],st=X.step||'sade',f0=X.eid?
   if(rx){b+='<div class="card ag-rvb"><div class="eyebrow">↻ Tekrar · '+GUNL[pd(rx.d).getDay()]+' '+trShort(rx.d)+'</div><p class="small muted" style="margin:4px 0 8px">Sade anlatıma bak, kuralı kendi cümlenle sesli söyle, sonundaki hızlı testi çöz.</p>'+
     '<button class="btn '+(rx.dn?'':'lime ')+'big wide" data-act="rvck" data-e="'+rx.e.i+'" data-g="'+id+'">'+(rx.dn?'✓ Tekrar ettim · geri al':'Tekrar ettim ✓')+'</button></div>';}
   else{var st0=agTopicSt(id),dl=RR.filter(function(r){return r.dn;}).pop();
-    if(st0.c!=='no')b+='<div class="card ag-rvb2"><div class="row" style="gap:8px;flex-wrap:wrap"><span class="small">'+(st0.c==='rv'?'Çalışıldı '+trShort(st0.s):'Planlı: '+GUNK[pd(st0.d).getDay()]+' '+trShort(st0.d))+(dl?' · son tekrar '+trShort(dl.d):' · henüz tekrar edilmedi')+'</span><div class="sp"></div>'+knRvSel(id,st0.c==='pl'?st0.d:st0.s,RR.map(function(r){return r.d;}))+'</div></div>';}
+    if(st0.c!=='no')b+='<div class="card ag-rvb2"><div class="row" style="gap:8px;flex-wrap:wrap"><span class="small">'+(st0.c==='rv'?'Çalışıldı '+trShort(st0.s):'Planlı: '+GUNK[pd(st0.d).getDay()]+' '+trShort(st0.d))+(dl?' · son tekrar '+trShort(dl.d):' · henüz tekrar edilmedi')+'</span><div class="sp"></div>'+'<button class="btn sm" data-act="knrvpick" data-g="'+id+'">↻ Tekrar günü seç</button></div></div>';}
   return {t:esc(g[2]),b:b,f:f};}
 function pAgr(){var f0=X.eid?agFind(X.eid):null;if(f0&&f0.e.k==='tekrar'){X.kind='rvd';X.d=f0.t;return pRvd();}var e=f0?f0.e:{k:X.k,gs:X.gs,lv:X.lv},gs=e.k==='genel'?G.filter(function(g){return g[1]===e.lv;}).map(function(g){return g[0];}):(e.gs||[]);
   var b='<div><div class="eyebrow">'+(e.k==='genel'?e.lv+' · genel tekrar':'Tekrar')+'</div><h1>'+(e.k==='genel'?e.lv+' konularının hepsi':gs.length===1?'1 konu':gs.length+' konu')+'</h1><p class="muted">Her konu için: sade anlatıma bak, kuralı kendi cümlenle sesli söyle, sade anlatımın sonundaki "Hızlı test"i çöz. İstersen 8 soruluk alıştırma yap.</p></div>';
@@ -12396,12 +12429,13 @@ function agRedraw(){if(X){var py=$('page').scrollTop;drawPage();$('page').scroll
 var AGACT={
   agopen:function(b){var f=agFind(b.dataset.e);if(!f)return;var e=f.e;
     if(e.k==='kelime'){KWUI.lv=e.lv;KWUI.f='todo';kwSaveUI();KWREV={};ACT.tab({dataset:{v:'kelime'},blur:function(){}});return;}
+    if(e.k==='tablo'||e.k==='tbrv'){ACT.ezopen({dataset:{id:e.id}});return;}if(e.k==='kset'){openPage({kind:'kset',eid:e.i});return;}
     if(e.k==='konu')openPage({kind:'agk',id:e.g,eid:e.i,step:'sade'});else if(e.k==='sinav')openPage({kind:'exams'});else if(e.k==='tekrar')openPage({kind:'rvd',d:f.t});else openPage({kind:'agr',eid:e.i});},
   agtopic:function(b){openPage({kind:'agk',id:b.dataset.id,step:b.dataset.v||'sade',tk:b.dataset.tk||null});},
   agstep:function(b){X.step=b.dataset.v;drawPage();$('page').scrollTop=0;},
   agdone:function(b){var f=agFind(b.dataset.e);if(!f)return;var e=f.e,t=today();
     if(e.k==='tekrar'&&e.gs){var on=!e.ok;e.dn=e.dn||{};e.gs.forEach(function(g){if(on){if(!e.dn[g])e.dn[g]=t;}else delete e.dn[g];});rvSync(e);agTouch();toast(on?'Tekrar tamam ✓':'Geri alındı');agRedraw();return;}
-    agSetOk(e,!e.ok);if(e.ok&&e.k==='konu'&&f.t>t)agMove(e.i,t);
+    agSetOk(e,!e.ok);if(e.ok&&(e.k==='konu'||e.k==='tablo'||e.k==='tbrv'||e.k==='kset')&&f.t>t)agMove(e.i,t);if(X&&X.kind==='kset'){drawPage();return;}
     if(e.ok)toast(e.k==='konu'?'Çalışıldı ✓ · Konular’da hangi pazar tekrar edeceğini seçebilirsin':'İşaretlendi ✓');agRedraw();},
   knok:function(b){knStudyNow(b.dataset.g);toast('Çalışıldı ✓ · bugün');agRedraw();},
   kndtx:function(){KNUI.dt=null;agRedraw();},
@@ -12423,12 +12457,12 @@ var AGACT={
   /* kelime */
   kwlv:function(b){KWUI.lv=b.dataset.v;kwSaveUI();KWREV={};render();},
   kwf:function(b){KWUI.f=b.dataset.v;kwSaveUI();render();},
-  kwhide:function(b){var k=b.dataset.v==='de'?'hd':'ht';KWUI[k]=!KWUI[k];KWREV={};kwSaveUI();render();},
-  kwrev:function(b){KWREV[b.dataset.k]=1;var y=window.scrollY;render();window.scrollTo(0,y);},
+  kwhide:function(b){var k=b.dataset.v==='de'?'hd':'ht';KWUI[k]=!KWUI[k];KWREV={};kwSaveUI();if(X)drawPage();else render();},
+  kwrev:function(b){KWREV[b.dataset.k]=1;if(X){agRedraw();return;}var y=window.scrollY;render();window.scrollTo(0,y);},
   kwban:function(b){var k=b.dataset.k,it=kwItem(k);S.ban=S.ban||{};S.ban[k]={on:1,u:Date.now(),d:today(),w:it?it.de:k,tr:it?it.tr:''};
     if(S.srs&&S.srs[k])delete S.srs[k];if(S.gwq){var qi=S.gwq.indexOf(k);if(qi>=0)S.gwq.splice(qi,1);}save();toast('Kaldırıldı: '+(it?it.de:k)+' · Kaldırdıklarım’dan geri alabilirsin');agRedraw();},
   kwunban:function(b){var k=b.dataset.k;if(S.ban&&S.ban[k]){S.ban[k].on=0;S.ban[k].u=Date.now();save();}toast('Geri alındı');agRedraw();},
-  kwmk:function(b){var k=b.dataset.k;S.kw=S.kw||{};var s=S.kw[k]||(S.kw[k]={});if(s.k)delete s.k;else s.k=today();s.u=Date.now();save();if(X)drawPage();else{var y=window.scrollY;render();window.scrollTo(0,y);}},
+  kwmk:function(b){var k=b.dataset.k;S.kw=S.kw||{};var s=S.kw[k]||(S.kw[k]={});if(s.k)delete s.k;else s.k=today();s.u=Date.now();save();kwSetSync();if(X)drawPage();else{var y=window.scrollY;render();window.scrollTo(0,y);}},
   kwgo:function(b){var lv=b.dataset.v||KWUI.lv,D=kwData()[lv],gi=b.dataset.g,src=gi!=null?[D.groups[+gi]]:D.groups,t=today(),K=S.kw||{};
     var it=[].concat.apply([],src.map(function(g){return g.items;})).filter(function(x){var s=K[x.k];return !isBan(x.k)&&!(s&&s.k)&&!(s&&s.cd===t);});
     if(!it.length){it=[].concat.apply([],src.map(function(g){return g.items;})).filter(function(x){var s=K[x.k];return !isBan(x.k)&&!(s&&s.k);});}
@@ -12436,7 +12470,7 @@ var AGACT={
     openPage({kind:'kwp',lvl:lv+(gi!=null?' · '+D.groups[+gi].name:''),items:shuffle(it.slice(0,10)),i:0,ok:0,res:[],val:''});kwFocus();},
   kwcheck:function(){var it=X.items[X.i],v=String(X.val||'').trim();if(!v){toast('Önce yaz');return;}var r=kwJudge(it,v);X.res9=r.ok?'ok':'no';X.note=r.m||'';X.res[X.i]=X.res9;if(r.ok)X.ok++;kwMark(it.k,r.ok);kwLog(r.ok);save();drawPage();},
   kwidk:function(){var it=X.items[X.i];X.val='';X.res9='no';X.note='';X.res[X.i]='no';kwMark(it.k,false);kwLog(false);save();drawPage();},
-  kwnext:function(){X.i++;if(X.i>=X.items.length)agKwDone(String(X.lvl||'').split(' · ')[0]);X.val='';X.res9=null;X.note='';drawPage();$('page').scrollTop=0;kwFocus();},
+  kwnext:function(){X.i++;if(X.i>=X.items.length){agKwDone(String(X.lvl||'').split(' · ')[0]);if(X.set){var fs=agFind(X.set);if(fs&&fs.e.rv&&!fs.e.ok){fs.e.ok=today();agTouch();}else kwSetSync();}}X.val='';X.res9=null;X.note='';drawPage();$('page').scrollTop=0;kwFocus();},
   kwagain:function(){var w=X.items.filter(function(it,i){return X.res[i]!=='ok';});if(!w.length)return;X.items=shuffle(w);X.i=0;X.ok=0;X.res=[];X.val='';X.res9=null;drawPage();kwFocus();}
 };
 /* --- kelime --- */
@@ -12464,28 +12498,29 @@ function kwJudge(it,v){var N=function(x){return norm(String(x).replace(/\s+/g,' 
   var a=N(v),b=N(it.de);if(b.length>5&&lev(a,b)<=(b.length>12?2:1))return {ok:true,m:'Küçük yazım farkı · doğrusu: '+it.de};
   return {ok:false};}
 function kwFocus(){setTimeout(function(){var el=document.querySelector('#page [data-in="kwa"]');if(el&&hasMouse())try{el.focus();}catch(e){}},60);}
-function vKelime(){var D=kwData(),lv=KWUI.lv&&D[KWUI.lv]?KWUI.lv:'A2.1',L=D[lv],f=KWUI.f||'todo';
-  var h='<div><div class="eyebrow">Kelime</div><h1>Kelimeler</h1><p class="muted">Seviye seviye bütün kelimeler, Türkçesiyle. Bildiklerini ✓ ile işaretle; kalanları <b>Yazarak çalış</b> ile Türkçesinden Almancasını (isimlerde artikeliyle) yazarak ezberle. Bir kelimeyi iki ayrı günde doğru yazınca kendiliğinden ✓ olur; ✓ olan kelimeyi yanlış yazarsan işareti kalkar. İşine yaramayacak kelimeyi sağdaki <b>✕</b> ile listeden kaldır; <b>Kaldırdıklarım</b>’dan geri alırsın.</p></div>';
-  h+=kwCal();
+function vKelime(){var D=kwData(),lv=KWUI.lv&&D[KWUI.lv]?KWUI.lv:'A2.1',L=D[lv],f=KWUI.f||'todo',sd=kwSetDays();
+  var h='<div><div class="eyebrow">Kelime</div><h1>Kelimeler</h1><p class="muted">Seviye seviye bütün kelimeler, Türkçesiyle. <b>Kelime seç ve güne ata</b>: istediğin kelimeleri seç, bir güne koy; o gün buradan ya da Takvim’den açıp çalışırsın. Bildiklerini ✓ ile işaretle: <b>Ezberlediklerim</b>’de durur, istediğin zaman <b>yazarak tekrar et</b>. İşine yaramayacak kelimeyi sağdaki <b>✕</b> ile kaldır.</p></div>';
+  h+=kwPlanCard();
   h+='<div class="seg kw-lv">'+KWL.map(function(l){var n=0,kn=0;D[l].groups.forEach(function(g){g.items.forEach(function(it){if(isBan(it.k))return;n++;if(kwKnown(it.k))kn++;});});
     return '<button class="'+(l===lv?'on':'')+'" data-act="kwlv" data-v="'+l+'"><b>'+(l==='Konu'?'Konu kelimeleri':l)+'</b><small>'+kn+' / '+n+'</small></button>';}).join('')+'</div>';
   var all0=[].concat.apply([],L.groups.map(function(g){return g.items;})),all=all0.filter(function(it){return !isBan(it.k);}),nb=all0.length-all.length,kn=all.filter(function(it){return kwKnown(it.k);}).length,todo=all.length-kn;
-  if(f==='x'&&!nb)f='todo';
+  if(f==='x'&&!nb)f='todo';var sm=!!KWUI.sm&&f!=='x';
   h+='<div class="card kw-sum"><div class="row" style="gap:12px;flex-wrap:wrap"><div><b class="num kw-big">'+kn+'<small> / '+all.length+'</small></b><div class="small muted">ezberlendi · <b>'+todo+'</b> kelime ezberlenecek</div></div><div class="sp"></div>'+
-    (todo?'<button class="btn lime big" data-act="kwgo" data-v="'+lv+'">Yazarak çalış · 10 kelime</button>':'<span class="tag ok">Hepsi ✓</span>')+'</div><div style="margin-top:10px">'+bar(kn/Math.max(1,all.length),'var(--ok)','thick')+'</div>'+
-    '<div class="row kw-f" style="margin-top:10px;gap:8px;flex-wrap:wrap">'+[['todo','Ezberlenecekler'],['kn','Ezberlediklerim'],['all','Hepsi']].concat(nb?[['x','Kaldırdıklarım ('+nb+')']]:[]).map(function(o){return '<button class="btn sm'+(f===o[0]?' dark':'')+'" data-act="kwf" data-v="'+o[0]+'">'+o[1]+'</button>';}).join('')+
+    (f==='kn'?(kn?'<button class="btn lime big" data-act="kwrvgo">Yazarak tekrar et · '+Math.min(20,kn)+' kelime</button>':''):(todo?'<button class="btn lime big" data-act="kwgo" data-v="'+lv+'">Yazarak çalış · 10 kelime</button>':'<span class="tag ok">Hepsi ✓</span>'))+'</div><div style="margin-top:10px">'+bar(kn/Math.max(1,all.length),'var(--ok)','thick')+'</div>'+
+    '<div class="row kw-f" style="margin-top:10px;gap:8px;flex-wrap:wrap">'+[['todo','Ezberlenecekler'],['kn','Ezberlediklerim ('+kn+')'],['all','Hepsi']].concat(nb?[['x','Kaldırdıklarım ('+nb+')']]:[]).map(function(o){return '<button class="btn sm'+(f===o[0]?' dark':'')+'" data-act="kwf" data-v="'+o[0]+'">'+o[1]+'</button>';}).join('')+
     '<div class="sp"></div><button class="btn sm'+(KWUI.hd?' dark':'')+'" data-act="kwhide" data-v="de">'+(KWUI.hd?'✓ ':'')+'Almancayı kapat</button><button class="btn sm'+(KWUI.ht?' dark':'')+'" data-act="kwhide" data-v="tr">'+(KWUI.ht?'✓ ':'')+'Türkçeyi kapat</button></div>'+
-    (KWUI.hd||KWUI.ht?'<p class="small muted" style="margin-top:6px">Kapalı hücreye dokununca açılır: önce aklından söyle, sonra aç.</p>':'')+'</div>';
+    (KWUI.hd||KWUI.ht?'<p class="small muted" style="margin-top:6px">Kapalı hücreye dokununca açılır: önce aklından söyle, sonra aç.</p>':'')+
+    (sm?'<p class="small" style="margin-top:8px"><b>Seçiliyor:</b> kelimelerin solundaki kutulara dokun ya da <b>İlk 20’yi seç</b>; sonra alttaki <b>📅 Güne ata</b>. Günü olan kelimelerde 📅 tarih yazar.</p>':'')+'</div>';
   var shown=0;
-  L.groups.forEach(function(g,gi){var its=g.items.filter(function(it){var x=isBan(it.k);return f==='x'?x:!x&&(f==='all'||(f==='kn')===kwKnown(it.k));});if(!its.length)return;shown+=its.length;
+  kwVis(lv,f).forEach(function(V){var g=V.g,gi=V.gi,its=V.its;if(!its.length)return;shown+=its.length;
     var gl=g.items.filter(function(it){return !isBan(it.k);}),gk=gl.filter(function(it){return kwKnown(it.k);}).length;
-    h+='<div class="card kw-g"><div class="row"><b>'+esc(g.name)+'</b><div class="sp"></div><span class="small muted">'+gk+' / '+gl.length+' ✓</span>'+(f!=='x'&&gk<gl.length?'<button class="link" style="margin-left:10px" data-act="kwgo" data-v="'+lv+'" data-g="'+gi+'">Bu grubu yaz</button>':'')+'</div><table class="kw-t">'+
-      its.map(function(it){var k=kwKnown(it.k),hd=KWUI.hd&&!KWREV[it.k+'|d'],ht=KWUI.ht&&!KWREV[it.k+'|t'];
-        return '<tr class="'+(k?'kn':'')+'"><td class="mk"><button class="ezmk'+(k?' ok':'')+'" data-act="kwmk" data-k="'+esc(it.k)+'" title="'+(k?'Ezberlendi · kaldırmak için dokun':'Biliyorum · işaretle')+'">'+(k?'✓':'')+'</button></td>'+
-          '<td class="de" lang="de">'+(hd?'<button class="kw-cv" data-act="kwrev" data-k="'+esc(it.k)+'|d">?</button>':'<b'+(it.a?' style="color:var(--'+it.a+')"':'')+'>'+esc(it.de)+'</b>'+(it.f&&it.p==='n'?' <small>'+esc(it.f)+'</small>':it.f&&it.k.indexOf('gw:')===0?' <small>'+esc(it.f)+'</small>':''))+'</td>'+
-          '<td class="tr">'+(ht?'<button class="kw-cv" data-act="kwrev" data-k="'+esc(it.k)+'|t">?</button>':esc(it.tr))+'</td>'+
-          '<td class="rm">'+(f==='x'?'<button class="btn sm" data-act="kwunban" data-k="'+esc(it.k)+'">Geri al</button>':'<button class="kw-rm" data-act="kwban" data-k="'+esc(it.k)+'" title="Bu kelimeyi listeden kaldır" aria-label="Kaldır">✕</button>')+'</td></tr>';}).join('')+'</table></div>';});
-  if(!shown)h+='<p class="note center">'+(f==='x'?'Kaldırdığın kelime yok.':f==='todo'?'Bu seviyede ezberlenecek kelime kalmadı ✓':'Bu listede kelime yok.')+'</p>';
+    h+='<div class="card kw-g"><div class="row"><b>'+esc(g.name)+'</b><div class="sp"></div><span class="small muted">'+gk+' / '+gl.length+' ✓</span>'+
+      (sm?'<button class="link" style="margin-left:10px" data-act="kwselg" data-g="'+gi+'">'+(its.every(function(it){return KWSEL[it.k];})?'Grubun seçimini kaldır':'Grubu seç')+'</button>':
+        f!=='x'&&gk<gl.length?'<button class="link" style="margin-left:10px" data-act="kwgo" data-v="'+lv+'" data-g="'+gi+'">Bu grubu yaz</button>':'')+'</div><table class="kw-t">'+
+      its.map(function(it){return kwRowHtml(it,{sm:sm,sd:sd,rm:f==='x'?'<button class="btn sm" data-act="kwunban" data-k="'+esc(it.k)+'">Geri al</button>':'<button class="kw-rm" data-act="kwban" data-k="'+esc(it.k)+'" title="Bu kelimeyi listeden kaldır" aria-label="Kaldır">✕</button>'});}).join('')+'</table></div>';});
+  if(!shown)h+='<p class="note center">'+(f==='x'?'Kaldırdığın kelime yok.':f==='todo'?'Bu seviyede ezberlenecek kelime kalmadı ✓':f==='kn'?'Bu seviyede henüz ezberlediğin kelime yok.':'Bu listede kelime yok.')+'</p>';
+  h+=kwCal();
+  if(sm)h+=kwSelBar();
   return h;}
 function pKwp(){var n=X.items.length;if(X.i>=n)return {t:'Yazarak çalış',b:kwEnd()};var it=X.items[X.i],b=progBar(X.i,n);
   b+='<div class="card rv"><div class="src">'+esc(X.lvl)+'</div><div class="ask">Almancasını yaz'+(it.a?' · artikeliyle':'')+'</div><div class="tr">'+esc(it.tr)+'</div></div>';
@@ -12502,7 +12537,8 @@ function kwEnd(){var n=X.items.length,w=X.items.filter(function(it,i){return X.r
   var b='<div class="center" style="padding:16px 0 4px"><div class="eyebrow">Yazarak çalış · bitti</div><div class="big num" style="margin-top:8px">'+X.ok+' / '+n+'</div>'+(X.newKn?'<p class="muted" style="margin-top:6px">'+X.newKn+' kelime ezberlendi ✓</p>':'')+'</div>';
   if(w.length)b+='<div class="card"><div class="eyebrow">Yanlış ya da bilinmeyen</div>'+w.map(function(it){return '<div class="gsent"><b lang="de">'+esc(it.de)+'</b><span>'+esc(it.tr)+'</span></div>';}).join('')+'</div>'+
     '<button class="btn lime big wide" data-act="kwagain">Bunları yeniden yaz ('+w.length+')</button>';
-  b+='<button class="btn big wide'+(w.length?'':' lime')+'" data-act="kwgo" data-v="'+(String(X.lvl).split(' · ')[0])+'">10 kelime daha</button><button class="btn big wide" data-act="close">Kelime listesine dön</button>';
+  if(X.set)b+='<button class="btn big wide'+(w.length?'':' lime')+'" data-act="close">Kelime gününe dön</button>';
+  else b+='<button class="btn big wide'+(w.length?'':' lime')+'" data-act="kwgo" data-v="'+(String(X.lvl).split(' · ')[0])+'">10 kelime daha</button><button class="btn big wide" data-act="close">Kelime listesine dön</button>';
   return b;}
 
 /* ================= PLAN: konular ve tekrarlar senin (11 Aralık) =================
@@ -12564,12 +12600,14 @@ function agAddUI(d){var sun=isSun(d),nx=(G.filter(function(g){return agTopicSt(g
   if(!sun)h+=AGB.map(function(b){return '<optgroup label="'+b+' konuları">'+G.filter(function(g){return g[1]===b;}).map(function(g){var st=agTopicSt(g[0]);
     return '<option value="'+g[0]+'">'+(g[0]===nx?'→ ':'')+esc(g[2])+(g[0]===nx?' · sıradaki':st.c==='no'?'':st.c==='pl'?' · planlı '+trShort(st.d):' · çalışıldı')+'</option>';}).join('')+'</optgroup>';}).join('');
   if(!sun){var C=rvCands(d,(rvEntOn(d)||{}).gs||[]);if(C.length)h+='<optgroup label="↻ Bu gün tekrar et">'+C.map(function(x){return '<option value="rv:'+x.g+'">↻ '+esc(GBY[x.g][2])+(x.lr?' · son tekrar '+trShort(x.lr):' · hiç tekrar edilmedi')+'</option>';}).join('')+'</optgroup>';}
+  h+='<optgroup label="▦ Tablo çalış">'+EZ.map(function(x){var st=tbSt(x.id);return '<option value="tb:'+x.id+'">'+LV[x.lv]+' · '+esc(x.t)+(st.c==='rv'?' · çalışıldı':st.c==='pl'?' · planlı '+trShort(st.d):'')+'</option>';}).join('')+'</optgroup>';
   h+='<optgroup label="Kelime çalışması">'+KWL.map(function(l){return '<option value="kw:'+l+'">'+(l==='Konu'?'Konu kelimeleri':l+' kelimeleri')+'</option>';}).join('')+'</optgroup>';
   h+='<optgroup label="Genel tekrar · seviyenin bütün konuları">'+AGB.map(function(b){return '<option value="gn:'+b+'">'+b+' genel tekrar</option>';}).join('')+'</optgroup>';
   return '<select class="ag-pk" data-in="agpk" data-d="'+d+'" aria-label="'+trShort(d)+' gününe ekle">'+h+'</select>';}
-function agQuick(d,v){var A=ag(),m=v.match(/^(kw|gn|rv):(.*)$/);
+function agQuick(d,v){var A=ag(),m=v.match(/^(kw|gn|rv|tb):(.*)$/);
   if(!m){if(GBY[v])tkPlaceUI(v,d);return;}
   var dw=GUNK[pd(d).getDay()]+' '+trShort(d);
+  if(m[1]==='tb'){if(EZBY[m[2]])tbSetDay(m[2],d);return;}
   if(m[1]==='rv'){if(GBY[m[2]]){rvAdd(m[2],d);toast('↻ '+GBY[m[2]][2]+' · '+dw+' tekrarına eklendi');}return;}
   var L=A.d[d]=A.d[d]||[],k=m[1]==='kw'?'kelime':'genel';if(L.some(function(e){return e.k===k&&e.lv===m[2]&&!e.ok;})){toast('Bu günde zaten var');return;}
   L.push({i:agUid(),k:k,lv:m[2]});agTouch();toast((k==='kelime'?(m[2]==='Konu'?'Konu':m[2])+' kelimeleri':m[2]+' genel tekrar')+' eklendi: '+dw);}
@@ -12584,8 +12622,8 @@ function tkSetFlags(ds,v){var A=ag(),fo=agFr(A),td=today(),from=null,had=0;A.f=A
   if(!from)return 0;var n=(v==='-'||had)?agRebase({from:from,frOld:fo,frNew:agFr(A)}):0;agTouch();return n;}
 function tkVacs(){var f=ag().f||{},ds=Object.keys(f).filter(function(d){return f[d]==='t';}).sort(),o=[],c=null;
   ds.forEach(function(d){if(c&&dd(c[1],d)===1)c[1]=d;else{c=[d,d];o.push(c);}});return o;}
-function tkCat(e){if(e.k==='kelime')return 'kw';if(e.k==='tekrar')return 'rvd';if(e.k==='sinav')return 'sn';return 'b'+(TKBC[agBand(e)]||0);}
-function tkLbl(e){if(e.k==='konu')return agTitle(e);if(e.k==='tekrar')return '↻ '+(e.gs||[]).length+' konu';if(e.k==='genel')return '★ '+e.lv+' genel tekrar';if(e.k==='kelime')return 'Kelime · '+e.lv;return '◎ Sınav hazırlığı';}
+function tkCat(e){if(e.k==='kelime'||e.k==='kset')return 'kw';if(e.k==='tekrar'||e.k==='tbrv')return 'rvd';if(e.k==='tablo')return 'tb';if(e.k==='sinav')return 'sn';return 'b'+(TKBC[agBand(e)]||0);}
+function tkLbl(e){if(e.k==='konu')return agTitle(e);if(e.k==='tekrar')return '↻ '+(e.gs||[]).length+' konu';if(e.k==='genel')return '★ '+e.lv+' genel tekrar';if(e.k==='kelime')return 'Kelime · '+e.lv;if(e.k==='tablo')return '▦ '+tbNm(e.id);if(e.k==='tbrv')return '↻ '+tbNm(e.id);if(e.k==='kset')return '✎ '+(e.ws||[]).length+' kelime';return '◎ Sınav hazırlığı';}
 function tkCell(d,A,ex){var L=A.d[d]||[],fl=(A.f||{})[d],t=today(),sun=isSun(d);
   var cls='tk-d'+(d===t?' td':'')+(d<t?' past':'')+(sun?' free':'')+(fl==='t'?' f-t':'')+(TKUI.sel===d?' sel':'')+(ex&&d===ex?' ex':'')+(TKUI.pick&&!sun?' pickable':'');
   var ch=L.map(function(e){if(e.k==='tekrar'){var gs=e.gs||[],n=gs.filter(function(g){return e.dn&&e.dn[g];}).length;
@@ -12785,17 +12823,18 @@ var DPK=null;
 function dpkOpen(o){DPK=o;DPK.m=(o.cur||today()).slice(0,7);dpkDraw();}
 function dpkClose(){DPK=null;var el=$('dpk');if(el)el.parentNode.removeChild(el);}
 function dpkDraw(){if(!DPK)return;var el=$('dpk');if(!el){el=document.createElement('div');el.id='dpk';el.className='dpk-bg';document.body.appendChild(el);}
-  var t=today(),y=+DPK.m.slice(0,4),mo=+DPK.m.slice(5,7)-1,n=new Date(y,mo+1,0).getDate(),off=(new Date(y,mo,1).getDay()+6)%7,A=ag(),
+  var t=today(),y=+DPK.m.slice(0,4),mo=+DPK.m.slice(5,7)-1,n=new Date(y,mo+1,0).getDate(),off=(new Date(y,mo,1).getDay()+6)%7,A=ag(),M=DPK.marks||{},hasM=Object.keys(M).length,
     h='<div class="dpk" role="dialog" aria-modal="true" aria-label="Gün seç"><div class="dpk-h"><b>'+esc(DPK.title)+'</b><button class="ag-x" data-act="dpkx" aria-label="Kapat">✕</button></div>';
   if(DPK.sub)h+='<p class="small muted" style="margin:4px 0 0">'+DPK.sub+'</p>';
   h+='<div class="dpk-m"><button class="btn sm" data-act="dpkm" data-v="-1" aria-label="Önceki ay">‹</button><b>'+AY[mo]+' '+y+'</b><button class="btn sm" data-act="dpkm" data-v="1" aria-label="Sonraki ay">›</button></div>';
   h+='<div class="dpk-g">'+['Pzt','Sal','Çar','Per','Cum','Cmt','Paz'].map(function(w){return '<span class="dpk-w">'+w+'</span>';}).join('');
   for(var i=0;i<off;i++)h+='<span></span>';
-  for(var dd=1;dd<=n;dd++){var d=y+'-'+pad(mo+1)+'-'+pad(dd),sun=isSun(d),dis=DPK.konu&&sun&&d>=t,c=knLoad(d),tt=(A.f||{})[d]==='t';
-    h+='<button class="dpk-d'+(d===t?' td':'')+(d<t?' past':'')+(d===DPK.cur?' cur':'')+(sun?' sun':'')+(tt?' tt':'')+'" data-act="dpkd" data-d="'+d+'"'+
-      (dis?' disabled title="Pazar yalnız tekrar günü"':' title="'+GUNL[pd(d).getDay()]+' '+trShort(d)+(c?' · '+c+' konu var':'')+(tt?' · tatil':'')+'"')+'>'+dd+(c?'<i>'+c+'</i>':'')+'</button>';}
-  h+='</div><div class="dpk-f small muted"><span><i class="dpk-k"></i> o gün konan konu sayısı</span>'+(DPK.konu?'<span>Pazarlar tekrar günü</span>':'')+'</div>'+
-    '<div class="row" style="justify-content:space-between;gap:8px;margin-top:8px">'+(DPK.k==='kn'?'<button class="btn sm" data-act="dpkd" data-d="'+t+'">Bugün</button>':'<span></span>')+'<button class="btn sm" data-act="dpkx">Vazgeç</button></div></div>';
+  for(var dd=1;dd<=n;dd++){var d=y+'-'+pad(mo+1)+'-'+pad(dd),sun=isSun(d),dis=DPK.konu&&sun&&d>=t,c=(A.d[d]||[]).length,tt=(A.f||{})[d]==='t',mk=M[d],
+      ml=mk?{dn:'yapıldı',pl:'planlı',rv:'tekrar günü'}[mk[0]]:'';
+    h+='<button class="dpk-d'+(d===t?' td':'')+(d<t?' past':'')+(d===DPK.cur?' cur':'')+(sun?' sun':'')+(sun&&DPK.sunHi&&d>=t?' sunr':'')+(tt?' tt':'')+(mk?' mk-'+mk[0]:'')+'" data-act="dpkd" data-d="'+d+'"'+
+      (dis?' disabled title="Pazar yalnız tekrar günü"':' title="'+GUNL[pd(d).getDay()]+' '+trShort(d)+(ml?' · '+ml:'')+(c?' · takvimde '+c+' iş':'')+(tt?' · tatil':'')+'"')+'>'+dd+(mk?'<em>'+mk[1]+'</em>':'')+(c?'<i>'+c+'</i>':'')+'</button>';}
+  h+='</div><div class="dpk-f small muted"><span><i class="dpk-k"></i> o gün takvimdeki iş sayısı</span>'+(hasM?'<span><em class="dpk-e dn">✓</em> yapıldı · <em class="dpk-e pl">●</em> planlı · <em class="dpk-e rv">↻</em> tekrar</span>':'')+(DPK.konu?'<span>Pazarlar tekrar günü</span>':DPK.sunHi?'<span>Pazarlar açık renkli</span>':'')+'</div>'+
+    '<div class="row" style="justify-content:space-between;gap:8px;margin-top:8px">'+(DPK.ok?'<button class="btn sm lime" data-act="dpkok">'+DPK.ok+'</button>':'<span></span>')+'<button class="btn sm" data-act="dpkx">Vazgeç</button></div></div>';
   el.innerHTML=h;}
 document.addEventListener('click',function(e){if(DPK&&e.target&&e.target.id==='dpk')dpkClose();});
 document.addEventListener('keydown',function(e){if(DPK&&e.key==='Escape')dpkClose();});
@@ -12803,10 +12842,11 @@ var DPKACT={
   dpkx:function(){dpkClose();},
   dpkm:function(b){var y=+DPK.m.slice(0,4),m=+DPK.m.slice(5,7)-1+(+b.dataset.v);y+=Math.floor(m/12);m=((m%12)+12)%12;DPK.m=y+'-'+pad(m+1);dpkDraw();},
   dpkd:function(b){var d=b.dataset.d,o=DPK;if(!o)return;dpkClose();
-    if(o.k==='kn'){tkPlaceUI(o.g,d);}
+    if(o.k==='kn')knSetDay(o.g,d);else if(o.k==='knrv')knRvSet(o.g,d);else if(o.k==='tb')tbSetDay(o.id,d);else if(o.k==='tbrv')tbRvSet(o.id,d);
+    else if(o.k==='kw'){kwAssign(o.ws,d);KWSEL={};KWUI.sm=false;kwSaveUI();}
     else if(o.k==='mv'){var fm=agFind(o.e);if(!fm)return;if(fm.e.k==='konu'&&isSun(d)&&d>=today()){toast('Pazar yalnız tekrar günü · konuyu başka güne koy');return;}
       agMove(o.e,d);AGUI.ed=null;toast('Taşındı: '+GUNK[pd(d).getDay()]+' '+trShort(d));}
-    agRedraw();},
+    if(X&&X.kind==='kset'){drawPage();return;}agRedraw();},
   agmvp:function(b){var f=agFind(b.dataset.e);if(!f)return;dpkOpen({k:'mv',e:f.e.i,konu:f.e.k==='konu',cur:f.t,title:agTitle(f.e)+' · hangi güne?'});},
   agrscan:function(){agrScan();agRedraw();},
   agrall:function(){openPage({kind:'agrest'});if(syOn()&&AGR.st!=='ok'&&AGR.st!=='load')agrScan();},
@@ -12819,6 +12859,132 @@ var DPKACT={
     toast('Geri geldi: '+(s.st-before.st)+' konu, '+Math.max(0,s.rv-before.rv)+' tekrar ✓ eklendi');agRedraw();}
 };
 for(var _dk in DPKACT)ACT[_dk]=DPKACT[_dk];
+/* ---- 14 Aralık (2): her yerde aynı takvim — konu, konu tekrarı, tablo, tablo tekrarı, kelime günü ----
+   Hücreye dokun → takvim açılır → güne dokun. Gelecek gün: o güne konur. Geçmiş gün: o gün yapılmış sayılır. Tekrar her güne konabilir. */
+function dwOf(d){return GUNK[pd(d).getDay()]+' '+trShort(d);}
+function dpkMarksTopic(g){var m={},st=agTopicSt(g);if(st.c==='rv')m[st.s]=['dn','✓'];else if(st.c==='pl')m[st.d]=['pl','●'];
+  rvEnts(g).forEach(function(r){m[r.d]=[r.dn?'dn':'rv','↻'];});return m;}
+function knPick(g){var st=agTopicSt(g);dpkOpen({k:'kn',g:g,konu:1,cur:st.c==='pl'?st.d:st.c==='rv'?st.s:'',marks:dpkMarksTopic(g),
+  title:(GBY[g]?GBY[g][2]:g)+' · çalışma günü',sub:'Gelecek bir gün: konu o güne konur. <b>Geçmiş bir gün</b>: o gün çalışılmış sayılır.',ok:st.c==='rv'?'':'✓ Bugün çalıştım'});}
+function knRvPick(g){dpkOpen({k:'knrv',g:g,marks:dpkMarksTopic(g),sunHi:1,title:(GBY[g]?GBY[g][2]:g)+' · tekrar günü',
+  sub:'İstediğin günü seç. <b>Geçmiş bir gün</b>: o gün tekrar edildi sayılır.',ok:'✓ Bugün tekrar ettim'});}
+function knSetDay(g,d){var t=today(),st=agTopicSt(g);
+  if(st.c==='rv'){if(d>t){toast('Çalışılmış konu ileri bir güne konamaz · önce ✓ işaretini kaldır');return;}
+    var de=knEnt(g,true),A=ag();if(de){if(de.d!==d)agMove(de.e.i,d);de.e.ok=d;}A.rv=A.rv||{};A.rv[g]=A.rv[g]||{h:[]};A.rv[g].s=d;agTouch();
+    toast('Çalışma günü: '+dwOf(d));return;}
+  tkPlaceUI(g,d);}
+function knRvSet(g,d,done){var t=today(),nm=GBY[g]?GBY[g][2]:g,e0=rvEntOn(d),has=!!(e0&&(e0.gs||[]).indexOf(g)>=0);
+  if(has&&e0.dn&&e0.dn[g]){toast(nm+' · '+dwOf(d)+' zaten tekrar edildi ✓');return;}
+  var e=rvAdd(g,d);
+  if(done||d<t){e.dn=e.dn||{};e.dn[g]=d<t?d:t;rvSync(e);agTouch();toast('↻ '+nm+' · '+dwOf(d)+' tekrar edildi ✓');return;}
+  toast(has?nm+' · '+dwOf(d)+' zaten tekrar günü':'↻ '+nm+' · '+dwOf(d)+' tekrarına kondu');}
+/* ---- tablolar: çalışma günü ({k:'tablo',id}) ve tekrar ({k:'tbrv',id}) ---- */
+function tbEnts(id,k){var o=[];agAll().forEach(function(x){var e=x[1];if(e.k===k&&e.id===id)o.push({d:x[0],e:e});});return o;}
+function tbSt(id){var L=tbEnts(id,'tablo'),dn=L.filter(function(x){return x.e.ok;}),pl=L.filter(function(x){return !x.e.ok;});
+  if(dn.length)return {c:'rv',d:dn[0].d,e:dn[0].e};if(pl.length)return {c:'pl',d:pl[0].d,e:pl[0].e};return {c:'no'};}
+function tbMarks(id){var m={},st=tbSt(id);if(st.c==='rv')m[st.d]=['dn','✓'];else if(st.c==='pl')m[st.d]=['pl','●'];
+  tbEnts(id,'tbrv').forEach(function(r){m[r.d]=[r.e.ok?'dn':'rv','↻'];});return m;}
+function tbNm(id){return (EZBY[id]||{}).t||id;}
+function tbPick(id){var st=tbSt(id);dpkOpen({k:'tb',id:id,cur:st.d||'',marks:tbMarks(id),title:tbNm(id)+' · çalışma günü',
+  sub:'Gelecek bir gün: tablo o güne konur. <b>Geçmiş bir gün</b>: o gün çalışılmış sayılır.',ok:st.c==='rv'?'':'✓ Bugün çalıştım'});}
+function tbRvPick(id){dpkOpen({k:'tbrv',id:id,marks:tbMarks(id),sunHi:1,title:tbNm(id)+' · tekrar günü',
+  sub:'İstediğin günü seç. <b>Geçmiş bir gün</b>: o gün tekrar edildi sayılır.',ok:'✓ Bugün tekrar ettim'});}
+function tbSetDay(id,d,done){var t=today(),st=tbSt(id),A=ag(),nm=tbNm(id);
+  if(st.c==='rv'){if(done){toast(nm+' zaten çalışıldı ✓');return;}if(d>t){toast('Çalışılmış tablo ileri bir güne konamaz · önce ✓ işaretini kaldır');return;}
+    if(st.d!==d)agMove(st.e.i,d);st.e.ok=d;agTouch();toast(nm+' · çalışma günü: '+dwOf(d));return;}
+  var e;if(st.c==='pl'){e=st.e;if(st.d!==d)agMove(e.i,d);}else{e={k:'tablo',id:id,i:agUid()};(A.d[d]=A.d[d]||[]).push(e);}
+  if(done||d<t)e.ok=d<t?d:t;agTouch();
+  toast(e.ok?nm+' · '+dwOf(d)+' çalışıldı ✓':(st.c==='pl'?'Taşındı: ':'Kondu: ')+nm+' · '+dwOf(d));}
+function tbRvSet(id,d,done){var t=today(),A=ag(),nm=tbNm(id),ex=tbEnts(id,'tbrv').filter(function(x){return x.d===d;})[0];
+  if(ex){if(ex.e.ok){toast(nm+' · '+dwOf(d)+' zaten tekrar edildi ✓');return;}
+    if(done||d<t){ex.e.ok=d<t?d:t;agTouch();toast('↻ '+nm+' · tekrar edildi ✓');}else toast(nm+' · '+dwOf(d)+' zaten tekrar günü');return;}
+  var e={k:'tbrv',id:id,i:agUid()};if(done||d<t)e.ok=d<t?d:t;(A.d[d]=A.d[d]||[]).push(e);agTouch();
+  toast(e.ok?'↻ '+nm+' · '+dwOf(d)+' tekrar edildi ✓':'↻ '+nm+' · '+dwOf(d)+' tekrarı kondu');}
+function tbStudyCell(id){var st=tbSt(id),t=today();
+  if(st.c==='rv')return '<div class="kn-sc dn"><button class="ag-ck on" data-act="agdone" data-e="'+st.e.i+'" title="Çalıştım · geri al">✓</button><button class="kn-db dn" data-act="tbpick" data-id="'+id+'" title="Çalışma gününü değiştir"><b>'+dwOf(st.d)+'</b><small>çalışıldı</small></button></div>';
+  if(st.c==='pl')return '<div class="kn-sc pl'+(st.d<t?' late':'')+'"><button class="ag-ck" data-act="agdone" data-e="'+st.e.i+'" title="Çalıştım · işaretle"></button><button class="kn-db" data-act="tbpick" data-id="'+id+'" title="Günü değiştir">📅 '+dwOf(st.d)+(st.d<t?' · geçti':'')+'</button>'+
+    '<button class="ag-x" data-act="agx" data-e="'+st.e.i+'" title="Takvimden çıkar" aria-label="Takvimden çıkar">✕</button></div>';
+  return '<div class="kn-sc no"><button class="kn-db" data-act="tbpick" data-id="'+id+'">📅 Gün seç</button></div>';}
+function tbRvCell(id){var R=tbEnts(id,'tbrv'),t=today(),open=R.filter(function(r){return !r.e.ok;}),done=R.filter(function(r){return r.e.ok;}),h='<div class="kn-rc">';
+  h+=open.map(function(r){var late=r.d<t;return '<span class="kn-rv'+(late?' late':'')+'"><button class="ag-ck" data-act="agdone" data-e="'+r.e.i+'" title="Tekrar ettim · işaretle"></button><b>↻ '+dwOf(r.d)+'</b>'+(late?'<small>geçti</small>':'')+
+    '<button class="ag-x" data-act="agx" data-e="'+r.e.i+'" title="Bu tekrarı çıkar" aria-label="Tekrarı çıkar">✕</button></span>';}).join('');
+  if(done.length){var l=done[done.length-1];h+='<span class="kn-rv dn"><button class="ag-ck on" data-act="agdone" data-e="'+l.e.i+'" title="Tekrar ettim · geri al">✓</button><b>↻ '+dwOf(l.d)+'</b><small>'+(done.length>1?done.length+' kez tekrar edildi':'tekrar edildi')+'</small></span>';}
+  return h+'<button class="kn-db rv" data-act="tbrvpick" data-id="'+id+'">↻ '+(R.length?'Başka gün':'Tekrar günü')+'</button></div>';}
+/* ---- kelime günü: seçilen kelimeler bir güne ({k:'kset', ws:[anahtar], rv: hepsi zaten biliniyorsa tekrar}) ---- */
+var KWSEL={};
+function kwSets(){var o=[];agAll().forEach(function(x){if(x[1].k==='kset')o.push({d:x[0],e:x[1]});});return o;}
+function kwSetDays(){var m={},t=today();kwSets().forEach(function(s){(s.e.ws||[]).forEach(function(k){var c=m[k],up=!s.e.ok&&s.d>=t,cu=!!(c&&!c.ok&&c.d>=t);
+  if(!c||(up&&(!cu||s.d<c.d))||(!up&&!cu&&s.d>c.d))m[k]={d:s.d,ok:!!s.e.ok};});});return m;}
+function kwAssign(ws,d){var KB=kwByKey();ws=ws.filter(function(k){return KB[k];});if(!ws.length)return;var A=ag(),t=today(),L=A.d[d]=A.d[d]||[],allKn=ws.every(kwKnown),
+    ex=L.filter(function(e){return e.k==='kset'&&!e.ok&&!!e.rv===allKn;})[0];
+  if(ex)ws.forEach(function(k){if(ex.ws.indexOf(k)<0)ex.ws.push(k);});
+  else{ex={k:'kset',ws:ws.slice(),i:agUid()};if(allKn)ex.rv=1;L.push(ex);}
+  if(d<t)ex.ok=d;agTouch();toast(ws.length+' kelime · '+dwOf(d)+(allKn?' tekrarına':' gününe')+' kondu'+(d<t?' (yapıldı)':''));}
+function kwSetSync(){if(!S.ag||!S.ag.d)return;var ch=0;kwSets().forEach(function(s){var e=s.e;if(e.ok||e.rv||!(e.ws||[]).length)return;if(e.ws.every(kwKnown)){e.ok=today();ch=1;}});if(ch)agTouch();}
+function kwVis(lv,f){var D=kwData(),L=D[lv];if(!L)return [];return L.groups.map(function(g,gi){return {g:g,gi:gi,its:g.items.filter(function(it){var x=isBan(it.k);return f==='x'?x:!x&&(f==='all'||(f==='kn')===kwKnown(it.k));})};});}
+function kwRowHtml(it,o){o=o||{};var k=kwKnown(it.k),hd=KWUI.hd&&!KWREV[it.k+'|d'],ht=KWUI.ht&&!KWREV[it.k+'|t'],sel=!!KWSEL[it.k],sd=o.sd&&o.sd[it.k];
+  var mk=o.sm?'<button class="kw-sb'+(sel?' on':'')+'" data-act="kwsel" data-k="'+esc(it.k)+'" title="'+(sel?'Seçimi kaldır':'Seç')+'" aria-pressed="'+sel+'">'+(sel?'✓':'')+'</button>':
+    '<button class="ezmk'+(k?' ok':'')+'" data-act="kwmk" data-k="'+esc(it.k)+'" title="'+(k?'Ezberlendi · kaldırmak için dokun':'Biliyorum · işaretle')+'">'+(k?'✓':'')+'</button>';
+  return '<tr class="'+(k?'kn':'')+(sel?' sel':'')+'"><td class="mk">'+mk+'</td>'+
+    '<td class="de" lang="de">'+(hd?'<button class="kw-cv" data-act="kwrev" data-k="'+esc(it.k)+'|d">?</button>':'<b'+(it.a?' style="color:var(--'+it.a+')"':'')+'>'+esc(it.de)+'</b>'+(it.f&&it.p==='n'?' <small>'+esc(it.f)+'</small>':it.f&&it.k.indexOf('gw:')===0?' <small>'+esc(it.f)+'</small>':''))+
+      (o.sm&&k?' <span class="kw-tg ok">✓ biliyorum</span>':'')+(sd?' <span class="kw-tg'+(sd.ok?' ok':'')+'" title="Kelime günü">📅 '+trShort(sd.d)+'</span>':'')+'</td>'+
+    '<td class="tr">'+(ht?'<button class="kw-cv" data-act="kwrev" data-k="'+esc(it.k)+'|t">?</button>':esc(it.tr))+'</td>'+
+    '<td class="rm">'+(o.rm||'')+'</td></tr>';}
+function kwPlanCard(){var t=today(),L=kwSets().filter(function(s){return s.d>=addD(t,-14)||!s.e.ok;});
+  var h='<div class="card kwp-c"><div class="row" style="gap:8px;flex-wrap:wrap"><div class="eyebrow">Kelime günlerin</div><div class="sp"></div><button class="btn sm'+(KWUI.sm?' dark':' lime')+'" data-act="kwsm">'+(KWUI.sm?'✓ Seçiliyor · bitir':'☐ Kelime seç ve güne ata')+'</button></div>';
+  if(!L.length)h+='<p class="small muted" style="margin:8px 0 0"><b>Kelime seç ve güne ata</b>’ya bas: listeden kelimeleri işaretle (ya da “ilk 20’yi seç”), sonra <b>📅 Güne ata</b> ile günü seç. O gün buradan açıp çalışırsın.</p>';
+  else h+='<div class="kwp-l">'+L.map(function(s){var ws=s.e.ws||[],kn=ws.filter(kwKnown).length,late=s.d<t&&!s.e.ok;
+    return '<span class="kwp-i'+(s.e.ok?' ok':late?' late':s.d===t?' td':'')+'"><button class="kwp-o" data-act="agopen" data-e="'+s.e.i+'"><b>'+(s.e.ok?'✓ ':'')+(s.d===t?'Bugün':dwOf(s.d))+'</b><small>'+ws.length+' kelime'+(s.e.rv?' · tekrar':'')+' · '+kn+'/'+ws.length+' ✓'+(late?' · geçti':'')+'</small></button>'+
+      '<button class="ag-x" data-act="agx" data-e="'+s.e.i+'" title="Bu kelime gününü çıkar" aria-label="Kelime gününü çıkar">✕</button></span>';}).join('')+'</div>';
+  return h+'</div>';}
+function kwSelBar(){var n=Object.keys(KWSEL).length;
+  return '<div class="kw-sbar"><b>'+n+'</b><span>kelime seçildi</span><div class="sp"></div><button class="btn sm" data-act="kwsel20" title="Listede sıradaki 20 ezberlenmemiş kelimeyi seç">+20 seç</button>'+(n?'<button class="btn sm" data-act="kwselx">Temizle</button>':'')+
+    '<button class="btn sm lime" data-act="kwasg"'+(n?'':' disabled')+'>📅 Güne ata</button><button class="btn sm" data-act="kwsm">Bitti</button></div>';}
+function pKset(){var f=agFind(X.eid);if(!f)return {t:'Kelime günü',b:'<p class="note center">Bu kelime günü takvimden çıkarılmış.</p>'};
+  var e=f.e,d=f.t,KB=kwByKey(),its=(e.ws||[]).map(function(k){return KB[k];}).filter(Boolean),kn=its.filter(function(it){return kwKnown(it.k);}).length;
+  var b='<div><div class="eyebrow">'+(e.rv?'Kelime tekrarı':'Kelime günü')+' · '+GUNL[pd(d).getDay()]+' '+trDate(d)+'</div><h1>'+its.length+' kelime</h1><p class="muted">'+
+    (e.rv?'Öğrendiğin kelimeleri <b>yazarak tekrar et</b>. Yanlış yazdığının ✓ işareti kalkar.':'Önce listeye bak ve sesli söyle; sonra <b>Yazarak çalış</b>. Bildiğini ✓ ile işaretle. Hepsi ✓ olunca bu gün kendiliğinden tamam olur.')+'</p></div>';
+  b+='<div class="card"><div class="row" style="gap:10px;flex-wrap:wrap"><b class="num" style="font-size:20px">'+kn+' / '+its.length+'</b><span class="small muted">ezberlendi'+(e.ok?' · bu gün tamam ✓':'')+'</span><div class="sp"></div>'+
+    (its.length?'<button class="btn lime" data-act="kwsetgo" data-e="'+e.i+'">Yazarak '+(e.rv?'tekrar et':'çalış')+' · '+its.length+' kelime</button>':'')+
+    '<button class="btn" data-act="agdone" data-e="'+e.i+'">'+(e.ok?'✓ Tamam · geri al':'Bu günü tamamla ✓')+'</button></div>'+
+    '<div style="margin-top:8px">'+bar(kn/Math.max(1,its.length),'var(--ok)','thick')+'</div>'+
+    '<div class="row kw-f" style="margin-top:10px;gap:8px;flex-wrap:wrap"><button class="btn sm'+(KWUI.hd?' dark':'')+'" data-act="kwhide" data-v="de">'+(KWUI.hd?'✓ ':'')+'Almancayı kapat</button><button class="btn sm'+(KWUI.ht?' dark':'')+'" data-act="kwhide" data-v="tr">'+(KWUI.ht?'✓ ':'')+'Türkçeyi kapat</button>'+
+    '<div class="sp"></div><button class="btn sm" data-act="kwsetmv" data-e="'+e.i+'">📅 Başka güne taşı</button></div></div>';
+  b+='<div class="card kw-g"><table class="kw-t">'+its.map(function(it){return kwRowHtml(it,{rm:'<button class="kw-rm" data-act="kwsetrm" data-e="'+e.i+'" data-k="'+esc(it.k)+'" title="Bu günden çıkar" aria-label="Bu günden çıkar">✕</button>'});}).join('')+'</table></div>';
+  return {t:e.rv?'Kelime tekrarı':'Kelime günü',b:b};}
+var K41ACT={
+  knpick:function(b){knPick(b.dataset.g);},
+  knrvpick:function(b){knRvPick(b.dataset.g);},
+  tbpick:function(b){tbPick(b.dataset.id);},
+  tbrvpick:function(b){tbRvPick(b.dataset.id);},
+  dpkok:function(){var o=DPK;if(!o)return;dpkClose();var t=today();
+    if(o.k==='kn'){if(agTopicSt(o.g).c==='rv')toast('Bu konu zaten çalışıldı ✓');else{knStudyNow(o.g);toast('Çalışıldı ✓ · bugün');}}
+    else if(o.k==='knrv')knRvSet(o.g,t,true);else if(o.k==='tb')tbSetDay(o.id,t,true);else if(o.k==='tbrv')tbRvSet(o.id,t,true);
+    agRedraw();},
+  kwsm:function(){KWUI.sm=!KWUI.sm;if(!KWUI.sm)KWSEL={};kwSaveUI();agRedraw();},
+  kwsel:function(b){var k=b.dataset.k;if(KWSEL[k])delete KWSEL[k];else KWSEL[k]=1;agRedraw();},
+  kwselg:function(b){var lv=KWUI.lv&&kwData()[KWUI.lv]?KWUI.lv:'A2.1',V=kwVis(lv,KWUI.f||'todo')[+b.dataset.g];if(!V)return;
+    var all=V.its.every(function(it){return KWSEL[it.k];});V.its.forEach(function(it){if(all)delete KWSEL[it.k];else KWSEL[it.k]=1;});agRedraw();},
+  kwsel20:function(){var lv=KWUI.lv&&kwData()[KWUI.lv]?KWUI.lv:'A2.1',f=KWUI.f||'todo',sd=kwSetDays(),n=0;
+    kwVis(lv,f).forEach(function(V){V.its.forEach(function(it){if(n>=20||KWSEL[it.k]||sd[it.k]||(f!=='kn'&&kwKnown(it.k)))return;KWSEL[it.k]=1;n++;});});
+    toast(n?n+' kelime seçildi':'Seçilecek kelime kalmadı (günü olanlar atlanır)');agRedraw();},
+  kwselx:function(){KWSEL={};agRedraw();},
+  kwasg:function(){var ws=Object.keys(KWSEL);if(!ws.length){toast('Önce kelime seç');return;}
+    dpkOpen({k:'kw',ws:ws,title:ws.length+' kelime · hangi gün?',sub:'Gelecek bir gün: kelimeler o güne konur, o gün Kelime’den ya da Takvim’den açarsın. <b>Geçmiş bir gün</b>: o gün çalışılmış sayılır.'});},
+  kwsetgo:function(b){var f=agFind(b.dataset.e);if(!f)return;var e=f.e,KB=kwByKey(),its=(e.ws||[]).map(function(k){return KB[k];}).filter(Boolean);
+    if(!e.rv){var un=its.filter(function(it){return !kwKnown(it.k);});if(un.length)its=un;}
+    if(!its.length){toast('Bu günde kelime yok');return;}
+    openPage({kind:'kwp',lvl:e.rv?'Kelime tekrarı':'Kelime günü',set:e.i,items:shuffle(its.slice()),i:0,ok:0,res:[],val:''});kwFocus();},
+  kwsetrm:function(b){var f=agFind(b.dataset.e);if(!f)return;var i=(f.e.ws||[]).indexOf(b.dataset.k);if(i>=0)f.e.ws.splice(i,1);
+    if(!f.e.ws.length){f.L.splice(f.ix,1);if(!f.L.length)delete ag().d[f.t];agTouch();toast('Kelime günü boşaldı, takvimden çıktı');closePage();return;}agTouch();drawPage();},
+  kwsetmv:function(b){var f=agFind(b.dataset.e);if(!f)return;dpkOpen({k:'mv',e:f.e.i,cur:f.t,title:'Kelime günü · hangi güne?'});},
+  kwrvgo:function(){var lv=KWUI.lv&&kwData()[KWUI.lv]?KWUI.lv:'A2.1',K=S.kw||{},its=[];kwVis(lv,'kn').forEach(function(V){its=its.concat(V.its);});
+    if(!its.length){toast('Bu seviyede ezberlediğin kelime yok');return;}
+    its.sort(function(a,b){return String((K[a.k]||{}).k||'').localeCompare(String((K[b.k]||{}).k||''));});
+    openPage({kind:'kwp',lvl:lv+' · tekrar',items:shuffle(its.slice(0,20)),i:0,ok:0,res:[],val:''});kwFocus();}
+};
+for(var _k41 in K41ACT)ACT[_k41]=K41ACT[_k41];
+
 
 var KNUI={},GUNL=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'];
 function knSub(id){var E=ekData()[id],t=E&&E.t?String(E.t).replace(/\*/g,''):'',i=t.indexOf(': ');return i>0?t.slice(i+2):t;}
@@ -12834,11 +13000,11 @@ function knStudySel(g,cur){var t=today(),ds=knDays(21,t),h='';if(cur&&ds.indexOf
   return '<select class="kn-sel'+(cur?' on':'')+(cur&&cur<t?' late':'')+'" data-in="knday" data-g="'+g+'" aria-label="Çalışma günü">'+h+'</select>';}
 function knStudy(g,st){var t=today();
   if(st.c==='rv'){var de=knEnt(g,true);return '<div class="kn-sc dn">'+(de?'<button class="ag-ck on" data-act="agdone" data-e="'+de.e.i+'" title="Çalıştım · geri al">✓</button>':'<span class="ag-ck on">✓</span>')+
-    '<span class="kn-dt"><b>'+GUNK[pd(st.s).getDay()]+' '+trShort(st.s)+'</b><small>çalışıldı</small></span></div>';}
-  if(st.c==='pl'){var pe=knEnt(g,false);return '<div class="kn-sc pl'+(st.d<t?' late':'')+'"><button class="ag-ck" data-act="agdone" data-e="'+pe.e.i+'" title="Çalıştım · işaretle"></button>'+knStudySel(g,st.d)+
+    '<button class="kn-db dn" data-act="knpick" data-g="'+g+'" title="Çalışma gününü değiştir"><b>'+dwOf(st.s)+'</b><small>çalışıldı</small></button></div>';}
+  if(st.c==='pl'){var pe=knEnt(g,false);return '<div class="kn-sc pl'+(st.d<t?' late':'')+'"><button class="ag-ck" data-act="agdone" data-e="'+pe.e.i+'" title="Çalıştım · işaretle"></button>'+
+    '<button class="kn-db" data-act="knpick" data-g="'+g+'" title="Günü değiştir">📅 '+dwOf(st.d)+(st.d<t?' · geçti':'')+'</button>'+
     '<button class="ag-x" data-act="agx" data-e="'+pe.e.i+'" title="Takvimden çıkar" aria-label="Takvimden çıkar">✕</button></div>';}
-  return '<div class="kn-sc no">'+knStudySel(g,'')+'</div>';}
-/* ---- tekrar: seçilen konular (gs), konu konu ✓ (dn: konu → gün) ---- */
+  return '<div class="kn-sc no"><button class="kn-db" data-act="knpick" data-g="'+g+'">📅 Gün seç</button></div>';}
 function rvEnts(g){var o=[];agAll().forEach(function(x){var e=x[1];if(e.k==='tekrar'&&(e.gs||[]).indexOf(g)>=0)o.push({d:x[0],e:e,dn:!!(e.dn&&e.dn[g])});});return o;}
 function rvEntOn(d,mk){var A=ag(),L=A.d[d]||[];for(var i=0;i<L.length;i++)if(L[i].k==='tekrar'&&L[i].gs)return L[i];if(!mk)return null;
   var e={i:agUid(),k:'tekrar',gs:[],dn:{}};L.push(e);A.d[d]=L;return e;}
@@ -12855,26 +13021,24 @@ function rvCands(d,ex){var o=[];G.forEach(function(g){var id=g[0];if((ex||[]).in
 function knRvSel(g,base,has){var t=today(),fr=base&&base>=t?addD(base,1):t,ss=knSuns(fr,10).filter(function(d){return has.indexOf(d)<0;}).slice(0,8);
   return '<select class="kn-sel rv" data-in="knrv" data-g="'+g+'" aria-label="Pazar tekrarı seç"><option value="">'+(has.length?'+ başka pazar':'↻ Pazar seç')+'</option>'+
     ss.map(function(d){var n=((rvEntOn(d)||{}).gs||[]).length;return '<option value="'+d+'">'+knDayLbl(d)+(n?' · '+n+' konu var':'')+'</option>';}).join('')+'</select>';}
-function knRv(g,st){if(st.c==='no')return '<div class="kn-rc no"><span class="small muted">önce bir gün seç</span></div>';
-  var R=rvEnts(g),t=today(),done=R.filter(function(r){return r.dn;}),open=R.filter(function(r){return !r.dn;}),base=st.c==='pl'?st.d:st.s,h='<div class="kn-rc">';
-  h+=open.map(function(r){var late=r.d<t;return '<span class="kn-rv'+(late?' late':'')+'"><button class="ag-ck" data-act="rvck" data-e="'+r.e.i+'" data-g="'+g+'" title="Tekrar ettim · işaretle"></button><b>↻ '+GUNK[pd(r.d).getDay()]+' '+trShort(r.d)+'</b>'+(late?'<small>geçti</small>':'')+
+function knRv(g,st){var R=rvEnts(g),t=today(),done=R.filter(function(r){return r.dn;}),open=R.filter(function(r){return !r.dn;}),h='<div class="kn-rc">';
+  h+=open.map(function(r){var late=r.d<t;return '<span class="kn-rv'+(late?' late':'')+'"><button class="ag-ck" data-act="rvck" data-e="'+r.e.i+'" data-g="'+g+'" title="Tekrar ettim · işaretle"></button><b>↻ '+dwOf(r.d)+'</b>'+(late?'<small>geçti</small>':'')+
     '<button class="ag-x" data-act="rvx" data-e="'+r.e.i+'" data-g="'+g+'" title="Bu tekrardan çıkar" aria-label="Tekrardan çıkar">✕</button></span>';}).join('');
-  if(done.length){var l=done[done.length-1];h+='<span class="kn-rv dn"><button class="ag-ck on" data-act="rvck" data-e="'+l.e.i+'" data-g="'+g+'" title="Tekrar ettim · geri al">✓</button><b>↻ '+GUNK[pd(l.d).getDay()]+' '+trShort(l.d)+'</b><small>'+(done.length>1?done.length+' kez tekrar edildi':'tekrar edildi')+'</small></span>';}
-  h+=knRvSel(g,base,R.map(function(r){return r.d;}));
-  return h+'</div>';}
+  if(done.length){var l=done[done.length-1];h+='<span class="kn-rv dn"><button class="ag-ck on" data-act="rvck" data-e="'+l.e.i+'" data-g="'+g+'" title="Tekrar ettim · geri al">✓</button><b>↻ '+dwOf(l.d)+'</b><small>'+(done.length>1?done.length+' kez tekrar edildi':'tekrar edildi')+'</small></span>';}
+  return h+'<button class="kn-db rv" data-act="knrvpick" data-g="'+g+'">↻ '+(R.length?'Başka gün':'Tekrar günü')+'</button></div>';}
 function knRow(g,i){var st=agTopicSt(g[0]);
   return '<div class="kn-r st-'+st.c+'" id="kn-'+g[0]+'"><span class="kn-i" title="'+(st.c==='rv'?'çalışıldı':st.c==='pl'?'planlı':'henüz bir güne konmadı')+'">'+(i+1)+'</span>'+
     '<button class="kn-n" data-act="agtopic" data-id="'+g[0]+'" data-v="sade"><b lang="de">'+esc(g[2])+'</b><small>'+esc(knSub(g[0]))+'</small></button>'+
     knStudy(g[0],st)+knRv(g[0],st)+'</div>';}
 function vKonu(){var h='<div class="ag-hd"><div class="eyebrow">Konular</div><h1>Bütün konular, sırayla</h1><p class="muted">Konuya dokun: önce <b>sade anlatım</b>, sonra tam anlatım ve ezber tabloları. '+
-    '<b>Çalışma günü</b>: listeden gün seç, konu takvimde o güne konur; çalışınca kutuya ✓ koy. <b>Pazar tekrarı</b>: konuyu hangi pazar tekrar edeceğini seç; tekrar edince ✓.</p></div>';
+    '<b>Çalışma günü</b> ve <b>Tekrar</b>: dokun, takvim açılır, güne dokun. Gelecek gün: o güne konur; geçmiş gün: o gün yapılmış sayılır. Yapınca kutuya ✓ koy.</p></div>';
   if(syOn()&&!AGR.st)setTimeout(agrScan,1500);
   h+=agrCard()+agProg();
   AGB.forEach(function(b){var gs=G.filter(function(g){return g[1]===b;}),c={rv:0,pl:0,no:0};gs.forEach(function(g){c[agTopicSt(g[0]).c]++;});
     var fx=gs.filter(function(g){return agTopicSt(g[0]).c==='no';})[0];
     h+='<section class="card kn-b" id="knb-'+b+'" style="--c:var(--b'+TKBC[b]+')"><div class="kn-bh"><h2>'+b+'</h2><span class="small muted">'+gs.length+' konu · <b>'+c.rv+'</b> çalışıldı · '+c.pl+' planlı'+(c.no?' · '+c.no+' boş':'')+'</span><div class="sp"></div>'+
       (fx?'<button class="btn sm" data-act="knseq" data-g="'+fx[0]+'" title="Takvime geçer; her dokunduğun güne sıradaki konu konur">📅 Takvimde sırayla yerleştir</button>':'')+'</div>'+
-      '<div class="kn-hd"><span></span><span>Konu</span><span>Çalışma günü</span><span>Pazar tekrarı</span></div>'+gs.map(knRow).join('')+'</section>';});
+      '<div class="kn-hd"><span></span><span>Konu</span><span>Çalışma günü</span><span>Tekrar</span></div>'+gs.map(knRow).join('')+'</section>';});
   var old=agOldStudied();
   if(old.length)h+='<div class="card agt-old"><b>Eski bölümde (Yol, Bugün) çalıştığın '+old.length+' konu</b><p class="small muted">'+old.map(function(x){return esc(GBY[x[0]][2])+' ('+trShort(x[1])+')';}).join(' · ')+'</p><p class="small muted">Eklersen çalıştığın günlere ✓ olarak konur; pazar tekrarı seçebilirsin.</p><button class="btn sm" data-act="agimp">Bunları “çalışıldı” olarak ekle</button></div>';
   h+='<p class="small muted" style="text-align:center;margin:18px 0 6px"><button class="link" data-act="agrall">İlerleme kayıtları · eksik bir şey varsa geri getir ›</button></p>';
@@ -12992,15 +13156,17 @@ function kwMonth(m){var K=S.kw||{},kn={},wr={},mn={},k,d;
 function kwCal(){var t=today(),m=KWUI.cm||t.slice(0,7),sel=KWUI.cd||t,M=kwMonth(m),sk=0,sw=0,sm=0,d;
   for(d in M.kn)sk+=M.kn[d].length;for(d in M.wr)sw+=M.wr[d].n;for(d in M.mn)sm+=M.mn[d];
   var h='<div class="card kc"><div class="row" style="flex-wrap:wrap;gap:6px 12px"><div class="eyebrow">Kelime takvimi</div><div class="sp"></div><span class="small muted">Bu ay: <b>'+sk+'</b> kelime ezberlendi'+(sw?' · <b>'+sw+'</b> yazıldı':'')+(sm?' · <b>'+sm+'</b> elle':'')+'</span></div>';
-  h+=miniCal({m:m,nav:'kwcm',dact:'kwcd',sel:sel,cell:function(d){var a=(M.kn[d]||[]).length,w=M.wr[d]?M.wr[d].n:0,x=M.mn[d]||0;if(!a&&!w&&!x)return null;
-    return {cls:'has',html:(a?'<span class="kc-k">✓'+a+'</span>':'')+(w?'<span class="kc-w">✎'+w+'</span>':'')+(x?'<span class="kc-m">+'+x+'</span>':'')};}});
-  h+='<p class="small muted kc-lg"><span class="kc-k">✓</span> o gün ezberlenen (işaretlenen) · <span class="kc-w">✎</span> yazarak çalışılan · <span class="kc-m">+</span> elle eklediğin</p>';
+  var KS={};kwSets().forEach(function(s){(KS[s.d]=KS[s.d]||[]).push(s.e);});
+  h+=miniCal({m:m,nav:'kwcm',dact:'kwcd',sel:sel,cell:function(d){var a=(M.kn[d]||[]).length,w=M.wr[d]?M.wr[d].n:0,x=M.mn[d]||0,p=0;(KS[d]||[]).forEach(function(e){p+=(e.ws||[]).length;});if(!a&&!w&&!x&&!p)return null;
+    return {cls:'has',html:(p?'<span class="kc-s">📅'+p+'</span>':'')+(a?'<span class="kc-k">✓'+a+'</span>':'')+(w?'<span class="kc-w">✎'+w+'</span>':'')+(x?'<span class="kc-m">+'+x+'</span>':'')};}});
+  h+='<p class="small muted kc-lg"><span class="kc-s">📅</span> o güne atanan · <span class="kc-k">✓</span> o gün ezberlenen (işaretlenen) · <span class="kc-w">✎</span> yazarak çalışılan · <span class="kc-m">+</span> elle eklediğin</p>';
   if(sel.slice(0,7)===m||sel===t){var MM=sel.slice(0,7)===m?M:kwMonth(sel.slice(0,7)),kn=MM.kn[sel]||[],w=MM.wr[sel],ml=((S.kwm||{})[sel]||{}).l||[],KB=kwByKey();
     h+='<div class="kc-p"><div class="row"><b>'+GUNK[pd(sel).getDay()]+' · '+trDate(sel)+'</b>'+(sel===t?'<span class="ag-fl">Bugün</span>':'')+'</div>';
+    (KS[sel]||[]).forEach(function(e){var ws=e.ws||[];h+='<p class="small"><button class="link" data-act="agopen" data-e="'+e.i+'">📅 '+(e.rv?'Kelime tekrarı':'Kelime günü')+' · '+ws.length+' kelime · '+ws.filter(kwKnown).length+' ✓'+(e.ok?' · tamam':'')+' ›</button></p>';});
     if(kn.length)h+='<details class="kc-wl"'+(kn.length<=12?' open':'')+'><summary>'+kn.length+' kelime ezberlendi</summary><table class="kw-t">'+kn.map(function(k){var it=KB[k];return it?'<tr><td class="de" lang="de"><b'+(it.a?' style="color:var(--'+it.a+')"':'')+'>'+esc(it.de)+'</b></td><td class="tr">'+esc(it.tr)+'</td></tr>':'';}).join('')+'</table></details>';
     if(w)h+='<p class="small">✎ Yazarak: '+w.n+' kelime, '+w.c+' doğru</p>';
     h+=ml.map(function(x){return '<p class="small kc-ml">+ '+x.n+' kelime'+(x.t?' · '+esc(x.t):'')+' <button class="link" data-act="kwmdel" data-d="'+sel+'" data-i="'+x.i+'">sil</button></p>';}).join('');
-    if(!kn.length&&!w&&!ml.length)h+='<p class="small muted">Bu gün kayıt yok.</p>';
+    if(!kn.length&&!w&&!ml.length&&!(KS[sel]||[]).length)h+='<p class="small muted">Bu gün kayıt yok.</p>';
     if(sel<=t)h+='<div class="tk-f kc-f"><span class="small">Takvime ekle:</span><input class="inp" type="number" min="1" max="500" data-in="kwmn" value="10" style="width:76px"><span class="small">kelime</span><input class="inp" data-in="kwmt" placeholder="not (ör. kağıtta yazarak, A2.1 ev)"><button class="btn sm lime" data-act="kwmadd" data-d="'+sel+'">Ekle</button></div>';
     h+='</div>';}
   return h+'</div>';}
@@ -13023,11 +13189,12 @@ var TBFAM=[
 function tbFam(id){for(var i=0;i<TBFAM.length;i++)if(TBFAM[i].ids.indexOf(id)>=0)return TBFAM[i];return null;}
 function tbRow(x,lvTag){var s=stTable(x.id),rm=tbRowsMk(x),tc=tableCells(x.id),U=kzUsers(x.id),e=ezpeek(x.id);
   return '<div class="tb-r st-'+s+'"><button class="tb-n" data-act="ezopen" data-id="'+x.id+'"><span class="dot" style="background:'+STS[s][1]+'"></span><span class="tb-x"><b>'+esc(x.t)+(lvTag?' <em class="tb-lv l'+x.lv+'">'+LV[x.lv]+'</em>':'')+'</b><small lang="de">'+esc(x.s)+'</small>'+
-    (U.length?'<small class="tb-k">Konu: '+U.slice(0,3).map(function(u){return esc(u[0][2]);}).join(' · ')+(U.length>3?' · +'+(U.length-3):'')+'</small>':'<small class="tb-k">Genel temel</small>')+'</span></button>'+
-    '<span class="tb-p">'+stBadge(s)+'<small>'+(x.rows?rm[0]+' / '+rm[1]+' satır ✓ · ':'')+tc[0]+' / '+tc[1]+' hücre'+(e.due?' · tekrar '+trShort(e.due):'')+'</small></span>'+
-    '<button class="btn sm'+(s==='oturdu'?'':' lime')+'" data-act="ezopen" data-id="'+x.id+'">'+(s==='yeni'?'Ezberle':s==='tekrar'?'Tekrar et':'Aç')+' ›</button></div>';}
+    (U.length?'<small class="tb-k">Konu: '+U.slice(0,3).map(function(u){return esc(u[0][2]);}).join(' · ')+(U.length>3?' · +'+(U.length-3):'')+'</small>':'<small class="tb-k">Genel temel</small>')+
+    '<small class="tb-k2">'+stBadge(s)+' '+(x.rows?rm[0]+' / '+rm[1]+' satır ✓ · ':'')+tc[0]+' / '+tc[1]+' hücre'+(e.due?' · ezber tekrarı '+trShort(e.due):'')+'</small></span></button>'+
+    tbStudyCell(x.id)+tbRvCell(x.id)+
+    '<button class="btn sm tb-go'+(s==='oturdu'?'':' lime')+'" data-act="ezopen" data-id="'+x.id+'">'+(s==='yeni'?'Ezberle':s==='tekrar'?'Tekrar et':'Aç')+' ›</button></div>';}
 function vTablo(){var v=TBUI.v==='fam'?'fam':'sira',f=TBUI.f||'all',due=ezDueList(),h='',cnt={yeni:0,ogren:0,tekrar:0,oturdu:0};EZ.forEach(function(x){cnt[stTable(x.id)]++;});
-  h+='<div class="ag-hd"><div class="eyebrow">Tablolar</div><h1>Ezber tabloları</h1><p class="muted">Her tablo bir konuya bağlı; konunun anlatımının altında da var. Tabloya dokun: üç adımda ezberle. Bildiğin satırları tablonun içinde ✓ ile işaretle, testler işaretsiz satırlara yoğunlaşır.</p></div>';
+  h+='<div class="ag-hd"><div class="eyebrow">Tablolar</div><h1>Ezber tabloları</h1><p class="muted">Her tablo bir konuya bağlı; konunun anlatımının altında da var. Tabloya dokun: üç adımda ezberle. <b>Çalışma günü</b> ve <b>Tekrar</b>: dokun, takvim açılır, güne dokun (geçmiş gün = o gün yapıldı). Bildiğin satırları tablonun içinde ✓ ile işaretle.</p></div>';
   h+='<div class="card tb-how"><div class="eyebrow">Kolay ezberleme yöntemi</div><ol class="tb-st">'+
     '<li><b>1 · Ezberle</b><span>Tablo küçük parçalara bölünür. Önce 🔊 dinle ve sesli tekrar et. Sonra <b>Kapat ve hatırla</b>: hücreler kapanır, aklından söyle, dokunup kontrol et. Bildiğin satırı ✓ işaretle; parça bitince sıradakine geç.</span></li>'+
     '<li><b>2 · Test et</b><span>12 soru, çoğu yazarak. %80 ile geçersin; yanlışlar hemen yeniden sorulur.</span></li>'+
@@ -13040,13 +13207,13 @@ function vTablo(){var v=TBUI.v==='fam'?'fam':'sira',f=TBUI.f||'all',due=ezDueLis
     h+='<p class="small muted" style="margin:0 4px">Aynı mantıkla kurulan tablolar bir arada, öğrenme sırasıyla. Bir aileyi baştan sona çalışınca kural tek parça olarak oturur.</p>';
     TBFAM.forEach(function(F,fi){var L=F.ids.map(function(id){return EZBY[id];}).filter(Boolean),ok=L.filter(function(x){return stTable(x.id)==='oturdu';}).length;
       h+='<div class="card tb-g tb-fam"><div class="row" style="gap:8px;flex-wrap:wrap"><b class="tb-ft">'+(fi+1)+' · '+esc(F.t)+'</b><div class="sp"></div><span class="small muted">'+ok+' / '+L.length+' oturdu</span></div><p class="small tb-fn">'+esc(F.n)+'</p>'+
-        '<div class="tb-ch">'+L.map(function(x){return tbRow(x,1);}).join('')+'</div></div>';});
+        '<div class="tb-ch">'+'<div class="tb-hd"><span>Tablo</span><span>Çalışma günü</span><span>Tekrar</span><span></span></div>'+L.map(function(x){return tbRow(x,1);}).join('')+'</div></div>';});
     return h;}
   h+='<div class="row kw-f" style="gap:8px;flex-wrap:wrap;margin:0 2px">'+[['all','Hepsi'],['todo','Ezberlenecekler'],['tekrar','Tekrar zamanı'],['oturdu','Oturanlar']].map(function(o){return '<button class="btn sm'+(f===o[0]?' dark':'')+'" data-act="tbf" data-v="'+o[0]+'">'+o[1]+'</button>';}).join('')+'</div>';
   var shown=0;
   [1,2,3].forEach(function(l){var A0=EZ.filter(function(x){return x.lv===l;}),L=A0.filter(function(x){var s=stTable(x.id);return f==='all'||(f==='todo'?s!=='oturdu':s===f);});if(!L.length)return;shown+=L.length;
     var ok=A0.filter(function(x){return stTable(x.id)==='oturdu';}).length;
-    h+='<div class="card tb-g"><div class="row"><div class="eyebrow">'+LV[l]+' tabloları · '+A0.length+'</div><div class="sp"></div><span class="small muted">'+ok+' / '+A0.length+' oturdu</span></div>'+L.map(function(x){return tbRow(x,0);}).join('')+'</div>';});
+    h+='<div class="card tb-g"><div class="row"><div class="eyebrow">'+LV[l]+' tabloları · '+A0.length+'</div><div class="sp"></div><span class="small muted">'+ok+' / '+A0.length+' oturdu</span></div>'+'<div class="tb-hd"><span>Tablo</span><span>Çalışma günü</span><span>Tekrar</span><span></span></div>'+L.map(function(x){return tbRow(x,0);}).join('')+'</div>';});
   if(!shown)h+='<p class="note center">Bu süzgeçte tablo yok.</p>';
   return h;}
 function tbFamCard(tid){var F=tbFam(tid);if(!F)return '';
