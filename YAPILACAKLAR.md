@@ -379,3 +379,10 @@ Sorun: konu görevi günde tek aşamayla bitiyordu, günün konusu gün boyu sab
 - [x] Eski veri göçü (v3): "o güne kadarki bütün konular" tekrarları → ✓ konan konular seçilmiş sayılır; boş olanlar kalkar; aynı gündeki tekrarlar birleşir. Eşitleme zamanı (u) değişmez.
 - [x] **Tablolar**: tablo takvimi kalktı. "Sırayla" (A1, A2, B1 bölümleri, süzgeç) ve "Bağlantılı tablolar" (8 aile: isim/artikel, sıfat ekleri, zamirler, yer ve edatlar, şimdiki zaman, geçmiş zaman, werden, cümle düzeni; her ailede nasıl bağlı olduğu ve öğrenme sırası). Tablo sayfasında "Bağlantılı tablolar" kartı.
 - [x] Denetim: eski biçimli veriyle göç; Konular'da gün seçme, taşıma, ✓, başka tarih, ✕ ve geri al, pazar tekrarı ekle/✓/çıkar; Takvim'de pazar paneli, tekrar sayfası, konu sayfasından "Tekrar ettim", ekleme, taşıma (pazara engel), tatil, sırayla yerleştir; 51 konu sayfası (sade + tam) ve 37 tablo sayfası açıldı; eski bölümler, Geçmiş, telefon görünümü; hata yok.
+
+
+## Tur 40 · Kaybolan ilerleme: eşitleme düzeltmesi ve geri getirme; "Başka tarih" için takvim (14 Aralık)
+- Hata: ajanda eşitlemede bütün olarak "en son değişen kazanır" diye birleşiyordu. Ajandası olmayan (ya da eski) bir cihaz açılınca boş ajandayı "şimdi" damgasıyla yaratıp buluta yazıyor, öteki cihazdaki ilerlemeyi de siliyordu. İki cihazlı denemede eski kod 8 konu + 8 tekrarı 0'a indirdi.
+- Düzeltme: ajanda artık satır satır birleşir (her satırda değişiklik zamanı, silinenlerde silme işareti). Boş ya da eski bir cihaz ilerleme silemez; çalışılmış konu ve tekrar işareti hiçbir eşitlemede düşmez. Yeni ajanda 0 damgasıyla doğar; v1 göçü damgayı artırmaz.
+- Geri getirme: Konular'da buluttaki eski kayıtlar (gist sürümleri) taranır; şu ankinden dolu bir kayıt varsa "Kaybolan ilerleme bulundu · Geri getir" kartı çıkar. Geri getirme yalnız eksikleri ekler, hiçbir şeyi silmez. "İlerleme kayıtları" sayfasında bütün bulut kayıtları ve bu cihazdaki günlük yedekler (en çok 14) listelenir.
+- "Başka tarih…": tarih kutusu (değeri bugünle dolu, her kaydırmada o tarihe koyuyordu) yerine açılır takvim: ay ileri/geri, bugün, gelecek pazarlar kapalı, gün başına konu sayısı. Geçmiş gün = o gün çalışıldı.
