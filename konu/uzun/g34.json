@@ -35,7 +35,7 @@
 ["u",["Schreiben","E-posta, form",["Anbei sende ich Ihnen das ausgefüllte Formular."],"Resmî e-postada kısa ve şık: *das ausgefüllte Formular* = doldurulmuş form. Eki unutma."]],
 ["u",["Sprechen","Bir şeyi anlatma",["Das war ein sehr spannender Film."],"*spannend* aslında Partizip I. Film, kitap ve gezi anlatırken sıfat olarak çok kullanılır."]],
 ["h",["4","Nasıl kullanırım?","Biçim, sonra ek"]],
-["p","Önce anlamı seç. İsim işi kendisi şu an yapıyorsa Partizip I: mastar + *d* (*lachen → lachend*). İsme bir şey yapılmışsa ya da iş bitmişse Partizip II: Perfekt’teki biçim (*kochen → gekocht*). Sonra ismin önüne koy ve normal sıfat eki ekle: *der*’den sonra *-e / -en*, *ein*’dan sonra *-er / -es / -e*. Fiilden sonra ya da zarf olarak kullanırsan ek yok."],
+["p","Önce anlamı seç. İsim işi kendisi şu an yapıyorsa Partizip I: mastar + *d* (*lachen → lachend*). İsme bir şey yapılmışsa ya da iş bitmişse Partizip II: Perfekt’teki biçim (*kochen → gekocht*). Sonra ismin önüne koy ve normal sıfat eki ekle: *der*’den sonra *-e / -en*, *ein*’dan sonra *-er / -es / -e* (Nominativ; Dativ’de *-en*: *einem schlafenden Hund*). Fiilden sonra ya da zarf olarak kullanırsan ek yok."],
 ["th",["Durum","Soru","Kalıp","Örnek"]],
 ["t",["Şu an yapıyor","Ne yapıyor?","mastar + *d* + ek","das lachende Baby"]],
 ["t",["Yapılmış","Ne yapılmış?","Partizip II + ek","das reparierte Auto"]],
@@ -67,7 +67,7 @@
 ["t",["fließen","!fließ*end* Deutsch","!akıcı Almanca","–","–"]],
 ["t",["spannen","!ein spann*end*er Film","!heyecanlı bir film","–","–"]],
 ["t",["möblieren","–","–","!eine möblier*t*e Wohnung","!eşyalı daire"]],
-["t",["streichen","–","–","!frisch *ge*strich*en*","!yeni boyanmış"]],
+["t",["streichen","–","–","frisch *ge*strich*en*","yeni boyanmış"]],
 ["h",["7","Nasıl kolay ezberlerim?","Anlam ve kuruluş için kancalar"]],
 ["p","İlk beş kanca kuralı tutuyor; son üçü alışkanlık."],
 ["m",["-end = -an","*-end* sesi Türkçe *-an / -en*’e benzer: *schlaf-end* = uyu-yan, *steig-end* = art-an. İkisinde de n sesi var."]],
@@ -84,7 +84,7 @@
 ["w",["Der gekommene Zug hat Verspätung.","Der ankommende Zug hat Verspätung.","Tren şu an geliyor → Partizip I"]],
 ["w",["Vorsicht vor dem bellende Hund!","Vorsicht vor dem bellenden Hund!","dem → -en"]],
 ["w",["Sie spricht fließende Deutsch.","Sie spricht fließend Deutsch.","Zarf: ek yok"]],
-["w",["Wir suchen eine möblierende Wohnung.","Wir suchen eine möblierte Wohnung.","Daire eşyalandırılmış → Partizip II"]],
+["w",["Wir suchen eine möblierende Wohnung.","Wir suchen eine möblierte Wohnung.","Daire döşenmiş → Partizip II"]],
 ["w",["das gekochende Ei","das gekochte Ei","İki biçimi birleştirme"]],
 ["w",["in der kommende Woche","in der kommenden Woche","in der (Dativ) → -en"]]
 ]}
