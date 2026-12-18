@@ -392,3 +392,8 @@ Sorun: konu görevi günde tek aşamayla bitiyordu, günün konusu gün boyu sab
 - Tablolar: her tablonun yanında Konular’daki gibi "Çalışma günü" ve "Tekrar" (S.ag: {k:'tablo',id} ve {k:'tbrv',id}); Takvim sekmesinde de görünür, "+ ekle"den tablo konabilir.
 - Kelime: "Kelime seç ve güne ata" (kutular, "+20 seç", grubu seç, 📅 Güne ata) → kelime günü ({k:'kset',ws}). "Kelime günlerin" kartı; gün sayfasında liste, ✓, yazarak çalış; hepsi ✓ olunca gün tamam. Zaten bildiğin kelimelerden kurulan gün "kelime tekrarı" olur. Ezberlediklerim’de "Yazarak tekrar et · 20 kelime".
 - Geçmiş sekmesi menüden kalktı (kayıtlı sekme Konular’a döner).
+
+## Tur 42 · Ordinalzahlen und Datum: 3 anlatım örneği (18 Aralık)
+- Kullanıcının çalışma düzenine göre (ne öğreniyorum / Türkçesi · nerede, nasıl kullanırım · bunun için neyi bilmeliyim · ne ezberleyeceğim · nasıl kolay ezberlerim) aynı konunun üç anlatımı: A · 6 soruda (defter düzeni), B · Türkçeden köprü, C · Sınav ve durumlar. Konunun sade anlatım adımında seçilir; seçim cihazda hatırlanır, renkli işaretler anlatım başına ayrı.
+- Yeni anlatım blokları (build_sade.py ve ekBody): h numaralı başlık · b Türkçe→Almanca köprü · d “Deftere yaz” · m hafıza ipucu · n sınav tuzağı · c ön bilgi listesi · u durum kartı · pl plan. Almanca örneklerde 🔊 dinleme.
+- Kullanıcı birini seçince öteki konular o düzende yazılacak.
