@@ -1,0 +1,1471 @@
+{
+ "t": "Sıra sayıları ve tarih: 6 soruda",
+ "b": [
+  [
+   "h",
+   [
+    "1",
+    "Ne öğreniyorum?",
+    "Konunun adı ve Türkçesi"
+   ]
+  ],
+  [
+   "p",
+   "*Ordinalzahlen* = sıra sayıları: Türkçedeki *birinci, ikinci, üçüncü*. *Datum* = tarih. Bu konuda iki şey öğreniyorsun: sıra sayısı yapmayı ve onunla tarih söylemeyi."
+  ],
+  [
+   "b",
+   [
+    "birinci · ikinci · üçüncü",
+    "erste · zweite · dritte",
+    "Türkçe -(i)nci ↔ Almanca -te"
+   ]
+  ],
+  [
+   "b",
+   [
+    "Bugün ayın kaçı?",
+    "Der Wievielte ist heute?",
+    "kaçıncı ↔ wievielte"
+   ]
+  ],
+  [
+   "b",
+   [
+    "Bugün 18 Aralık.",
+    "Heute ist der achtzehnte Dezember.",
+    "Almancada tarih sıra sayısıyla söylenir"
+   ]
+  ],
+  [
+   "k",
+   "Türkçede tarih düz sayıyla söylenir: *18 Aralık*. Almancada sıra sayısıyla söylenir: *der achtzehnte Dezember*, yani “Aralık’ın on sekizincisi”."
+  ],
+  [
+   "h",
+   [
+    "2",
+    "Nerede kullanırım?",
+    "Günlük hayatta ve sınavda"
+   ]
+  ],
+  [
+   "th",
+   [
+    "Durum",
+    "Örnek",
+    "Sınavda"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Randevu",
+    "Der Termin ist *am zwölften* Januar.",
+    "Hören, Sprechen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Doğum günü",
+    "Ich habe *am dritten* Mai Geburtstag.",
+    "Sprechen (tanışma)"
+   ]
+  ],
+  [
+   "t",
+   [
+    "E-posta, mektup",
+    "Ich bin *vom 22. bis zum 30.* Dezember weg.",
+    "Schreiben"
+   ]
+  ],
+  [
+   "t",
+   [
+    "İlan, form, son tarih",
+    "Anmeldung *bis zum 15.* Januar",
+    "Lesen"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Binada kat",
+    "Die Praxis ist *im dritten* Stock.",
+    "Hören"
+   ]
+  ],
+  [
+   "t",
+   [
+    "Sıralama, ilk kez",
+    "*Erstens* … *zweitens* … · *zum ersten* Mal",
+    "Schreiben, Sprechen"
+   ]
+  ],
+  [
+   "h",
+   [
+    "3",
+    "Nasıl kullanırım?",
+    "Kuruluş, ek ve 5 kalıp"
+   ]
+  ],
+  [
+   "s",
+   "Kuruluş: sayı + te ya da ste"
+  ],
+  [
+   "th",
+   [
+    "Sayı",
+    "Kural",
+    "Sıra sayısı"
+   ]
+  ],
+  [
+   "t",
+   [
+    "2, 4, 5, 6, 9 … 19",
+    "sayı + *te*",
+    "zwei*te*, vier*te*, fünf*te*, sechs*te*, neun*te*, zwölf*te*, neunzehn*te*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "20 ve üstü",
+    "sayı + *ste*",
+    "zwanzig*ste*, einundzwanzig*ste*, dreißig*ste*, einunddreißig*ste*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "1, 3, 7, 8",
+    "özel",
+    "*erste*, *dritte*, *siebte*, *achte* (tek t)"
+   ]
+  ],
+  [
+   "s",
+   "Ek: tarihte yalnız iki ek var"
+  ],
+  [
+   "th",
+   [
+    "Ne zaman?",
+    "Ek",
+    "Örnek"
+   ]
+  ],
+  [
+   "t",
+   [
+    "“Heute ist / Morgen ist …” (Nominativ)",
+    "*-e*",
+    "Heute ist *der dritte* Mai."
+   ]
+  ],
+  [
+   "t",
+   [
+    "Edattan sonra: am, vom, zum, bis zum, seit dem, ab dem",
+    "*-en*",
+    "*am dritten* Mai · *vom ersten bis zum fünften*"
+   ]
+  ],
+  [
+   "t",
+   [
+    "“haben” ya da “verschieben auf” ile (Akkusativ)",
+    "*-en*",
+    "Heute haben wir *den dritten* Mai."
+   ]
+  ],
+  [
+   "k",
+   "Tarihte *der …-e* yalnız “Heute ist der …” cümlesinde. Geri kalan her yerde *-en*."
+  ],
+  [
+   "s",
+   "5 kalıp"
+  ],
+  [
+   "x",
+   [
+    "Der Wievielte ist heute? – Heute ist der achtzehnte Dezember.",
+    "Bugün ayın kaçı? – Bugün 18 Aralık."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Wann hast du Geburtstag? – Am dritten Mai.",
+    "Doğum günün ne zaman? – 3 Mayıs’ta."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Von wann bis wann? – Vom ersten bis zum fünften Juni.",
+    "Ne zamandan ne zamana? – 1–5 Haziran arası."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Bis wann? – Bis zum zehnten Januar.",
+    "Ne zamana kadar? – 10 Ocak’a kadar."
+   ]
+  ],
+  [
+   "x",
+   [
+    "Seit wann? – Seit dem fünfzehnten August.",
+    "Ne zamandan beri? – 15 Ağustos’tan beri."
+   ]
+  ],
+  [
+   "s",
+   "Yazarken ve okurken"
+  ],
+  [
+   "p",
+   "Rakamdan sonra nokta = sıra sayısı: *3. Mai* “am *dritten* Mai” diye okunur. Türkçede de öyle: *3. kat* “üçüncü kat” diye okunur."
+  ],
+  [
+   "x",
+   [
+    "Berlin, den 18. Dezember 2026",
+    "Mektubun başı: “Berlin, 18 Aralık 2026”"
+   ]
+  ],
+  [
+   "x",
+   [
+    "Ich bin 1990 geboren.",
+    "1990’da doğdum. “neunzehnhundertneunzig” diye okunur; Almancada “in 1990” denmez."
+   ]
+  ],
+  [
+   "h",
+   [
+    "4",
+    "Bunun için neyi bilmem gerek?",
+    "Eksikse önce bunlar otursun"
+   ]
+  ],
+  [
+   "c",
+   [
+    "*1–31 arası sayılar*: 21 = *einundzwanzig* (“bir-ve-yirmi”: birler önce gelir), 31 = *einunddreißig*.",
+    "*12 ay* (hepsi *der*): Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember.",
+    "*Zaman edatları*: *am* + gün ya da tarih (am Montag, am 3. Mai) · *im* + ay (im Mai) · *um* + saat (um 9 Uhr).",
+    "*am = an + dem*: içinde *dem* var, yani Dativ. Tarihin sonundaki *-en* buradan gelir."
+   ]
+  ],
+  [
+   "h",
+   [
+    "5",
+    "Ne ezberleyeceğim?",
+    "Hepsi bu: 6 satır"
+   ]
+  ],
+  [
+   "d",
+   [
+    "1–19 → sayı + *te* · 20 ve üstü → sayı + *ste*",
+    "Özel dört: *erste* · *dritte* · *siebte* · *achte* (tek t)",
+    "“Heute ist *der dritte* Mai.” → *-e* (yalnız bu cümlede)",
+    "*am · vom · zum · bis zum · seit dem · ab dem · den* → *dritten* (-en)",
+    "*Der Wievielte ist heute?* = Bugün ayın kaçı?",
+    "Yıl: 1990 = *neunzehnhundertneunzig* · 2026 = *zweitausendsechsundzwanzig*"
+   ]
+  ],
+  [
+   "h",
+   [
+    "6",
+    "Nasıl kolay ezberlerim?",
+    "Hafıza ipuçları ve günde 5 dakika"
+   ]
+  ],
+  [
+   "m",
+   [
+    "Bir, üç, yedi: kuralı deldi",
+    "*erste, dritte, siebte* kuralı bozar: “einste, dreite, siebente” değil. Sekizde t zaten var: *acht* + e = *achte*."
+   ]
+  ],
+  [
+   "m",
+   [
+    "20 ve üSTü → -ST",
+    "“üstü” kelimesinde *st* var: 20 ve üstü sayılara *-ste* gelir: zwanzig*ste*, dreißig*ste*."
+   ]
+  ],
+  [
+   "m",
+   [
+    "wie viel + te = wievielte",
+    "*wie viel* = kaç, *-te* = -ıncı → *wievielte* = kaçıncı. Soruyu hatırlarsan kural da gelir: sayı + te."
+   ]
+  ],
+  [
+   "m",
+   [
+    "“ist” kısa, edat uzun",
+    "*Heute ist der dritte* Mai: edat yok, kısa ek *-e*. *Am / vom / zum dritten*: edat var, uzun ek *-en*."
+   ]
+  ],
+  [
+   "s",
+   "Her gün 5 dakika"
+  ],
+  [
+   "pl",
+   [
+    [
+     "Her sabah",
+     "Tarihi sesli söyle: “Heute ist Freitag, der achtzehnte Dezember.” Sonra “Morgen ist …”, “Gestern war …”. Bir haftada 21 tarih söylemiş olursun."
+    ],
+    [
+     "Bir kez",
+     "Deftere 3 sütun yaz: *3.* · *dritte* · *am dritten*. 1’den 31’e kadar. Sonra 2. ve 3. sütunu kapat, sesli söyle."
+    ],
+    [
+     "Bir kez",
+     "Ailenin 5 doğum gününü yaz: “Meine Mutter hat am … Geburtstag.” Kendi tarihlerin daha kolay kalır."
+    ],
+    [
+     "Dinlerken",
+     "13 ile 30’a dikkat: *dreizehnten* (13.) ≠ *dreißigsten* (30.)."
+    ]
+   ]
+  ],
+  [
+   "s",
+   "Kendini dene"
+  ],
+  [
+   "q",
+   [
+    "Heute ist der ___ Juni. (1.)",
+    "Heute ist der erste Juni."
+   ]
+  ],
+  [
+   "q",
+   [
+    "Wir fahren am ___ August. (7.)",
+    "Wir fahren am siebten August."
+   ]
+  ],
+  [
+   "q",
+   [
+    "Der Kurs geht vom ___ bis zum ___ März. (3. / 20.)",
+    "Der Kurs geht vom dritten bis zum zwanzigsten März."
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich wohne im ___ Stock. (8.)",
+    "Ich wohne im achten Stock."
+   ]
+  ],
+  [
+   "q",
+   [
+    "Der ___ ist heute? – Heute ist der 31. Mai.",
+    "Der Wievielte ist heute? – Heute ist der einunddreißigste Mai."
+   ]
+  ],
+  [
+   "q",
+   [
+    "Bitte antworten Sie bis zum ___ Januar. (12.)",
+    "Bitte antworten Sie bis zum zwölften Januar."
+   ]
+  ],
+  [
+   "q",
+   [
+    "Heute haben wir den ___ Mai. (21.)",
+    "Heute haben wir den einundzwanzigsten Mai."
+   ]
+  ],
+  [
+   "q",
+   [
+    "Ich bin ___ geboren. (1995)",
+    "Ich bin neunzehnhundertfünfundneunzig geboren."
+   ]
+  ]
+ ],
+ "vs": [
+  {
+   "k": "a",
+   "n": "A · 6 soruda",
+   "d": "Defter düzeni: senin soruların sırasıyla",
+   "t": "Sıra sayıları ve tarih: 6 soruda",
+   "b": [
+    [
+     "h",
+     [
+      "1",
+      "Ne öğreniyorum?",
+      "Konunun adı ve Türkçesi"
+     ]
+    ],
+    [
+     "p",
+     "*Ordinalzahlen* = sıra sayıları: Türkçedeki *birinci, ikinci, üçüncü*. *Datum* = tarih. Bu konuda iki şey öğreniyorsun: sıra sayısı yapmayı ve onunla tarih söylemeyi."
+    ],
+    [
+     "b",
+     [
+      "birinci · ikinci · üçüncü",
+      "erste · zweite · dritte",
+      "Türkçe -(i)nci ↔ Almanca -te"
+     ]
+    ],
+    [
+     "b",
+     [
+      "Bugün ayın kaçı?",
+      "Der Wievielte ist heute?",
+      "kaçıncı ↔ wievielte"
+     ]
+    ],
+    [
+     "b",
+     [
+      "Bugün 18 Aralık.",
+      "Heute ist der achtzehnte Dezember.",
+      "Almancada tarih sıra sayısıyla söylenir"
+     ]
+    ],
+    [
+     "k",
+     "Türkçede tarih düz sayıyla söylenir: *18 Aralık*. Almancada sıra sayısıyla söylenir: *der achtzehnte Dezember*, yani “Aralık’ın on sekizincisi”."
+    ],
+    [
+     "h",
+     [
+      "2",
+      "Nerede kullanırım?",
+      "Günlük hayatta ve sınavda"
+     ]
+    ],
+    [
+     "th",
+     [
+      "Durum",
+      "Örnek",
+      "Sınavda"
+     ]
+    ],
+    [
+     "t",
+     [
+      "Randevu",
+      "Der Termin ist *am zwölften* Januar.",
+      "Hören, Sprechen"
+     ]
+    ],
+    [
+     "t",
+     [
+      "Doğum günü",
+      "Ich habe *am dritten* Mai Geburtstag.",
+      "Sprechen (tanışma)"
+     ]
+    ],
+    [
+     "t",
+     [
+      "E-posta, mektup",
+      "Ich bin *vom 22. bis zum 30.* Dezember weg.",
+      "Schreiben"
+     ]
+    ],
+    [
+     "t",
+     [
+      "İlan, form, son tarih",
+      "Anmeldung *bis zum 15.* Januar",
+      "Lesen"
+     ]
+    ],
+    [
+     "t",
+     [
+      "Binada kat",
+      "Die Praxis ist *im dritten* Stock.",
+      "Hören"
+     ]
+    ],
+    [
+     "t",
+     [
+      "Sıralama, ilk kez",
+      "*Erstens* … *zweitens* … · *zum ersten* Mal",
+      "Schreiben, Sprechen"
+     ]
+    ],
+    [
+     "h",
+     [
+      "3",
+      "Nasıl kullanırım?",
+      "Kuruluş, ek ve 5 kalıp"
+     ]
+    ],
+    [
+     "s",
+     "Kuruluş: sayı + te ya da ste"
+    ],
+    [
+     "th",
+     [
+      "Sayı",
+      "Kural",
+      "Sıra sayısı"
+     ]
+    ],
+    [
+     "t",
+     [
+      "2, 4, 5, 6, 9 … 19",
+      "sayı + *te*",
+      "zwei*te*, vier*te*, fünf*te*, sechs*te*, neun*te*, zwölf*te*, neunzehn*te*"
+     ]
+    ],
+    [
+     "t",
+     [
+      "20 ve üstü",
+      "sayı + *ste*",
+      "zwanzig*ste*, einundzwanzig*ste*, dreißig*ste*, einunddreißig*ste*"
+     ]
+    ],
+    [
+     "t",
+     [
+      "1, 3, 7, 8",
+      "özel",
+      "*erste*, *dritte*, *siebte*, *achte* (tek t)"
+     ]
+    ],
+    [
+     "s",
+     "Ek: tarihte yalnız iki ek var"
+    ],
+    [
+     "th",
+     [
+      "Ne zaman?",
+      "Ek",
+      "Örnek"
+     ]
+    ],
+    [
+     "t",
+     [
+      "“Heute ist / Morgen ist …” (Nominativ)",
+      "*-e*",
+      "Heute ist *der dritte* Mai."
+     ]
+    ],
+    [
+     "t",
+     [
+      "Edattan sonra: am, vom, zum, bis zum, seit dem, ab dem",
+      "*-en*",
+      "*am dritten* Mai · *vom ersten bis zum fünften*"
+     ]
+    ],
+    [
+     "t",
+     [
+      "“haben” ya da “verschieben auf” ile (Akkusativ)",
+      "*-en*",
+      "Heute haben wir *den dritten* Mai."
+     ]
+    ],
+    [
+     "k",
+     "Tarihte *der …-e* yalnız “Heute ist der …” cümlesinde. Geri kalan her yerde *-en*."
+    ],
+    [
+     "s",
+     "5 kalıp"
+    ],
+    [
+     "x",
+     [
+      "Der Wievielte ist heute? – Heute ist der achtzehnte Dezember.",
+      "Bugün ayın kaçı? – Bugün 18 Aralık."
+     ]
+    ],
+    [
+     "x",
+     [
+      "Wann hast du Geburtstag? – Am dritten Mai.",
+      "Doğum günün ne zaman? – 3 Mayıs’ta."
+     ]
+    ],
+    [
+     "x",
+     [
+      "Von wann bis wann? – Vom ersten bis zum fünften Juni.",
+      "Ne zamandan ne zamana? – 1–5 Haziran arası."
+     ]
+    ],
+    [
+     "x",
+     [
+      "Bis wann? – Bis zum zehnten Januar.",
+      "Ne zamana kadar? – 10 Ocak’a kadar."
+     ]
+    ],
+    [
+     "x",
+     [
+      "Seit wann? – Seit dem fünfzehnten August.",
+      "Ne zamandan beri? – 15 Ağustos’tan beri."
+     ]
+    ],
+    [
+     "s",
+     "Yazarken ve okurken"
+    ],
+    [
+     "p",
+     "Rakamdan sonra nokta = sıra sayısı: *3. Mai* “am *dritten* Mai” diye okunur. Türkçede de öyle: *3. kat* “üçüncü kat” diye okunur."
+    ],
+    [
+     "x",
+     [
+      "Berlin, den 18. Dezember 2026",
+      "Mektubun başı: “Berlin, 18 Aralık 2026”"
+     ]
+    ],
+    [
+     "x",
+     [
+      "Ich bin 1990 geboren.",
+      "1990’da doğdum. “neunzehnhundertneunzig” diye okunur; Almancada “in 1990” denmez."
+     ]
+    ],
+    [
+     "h",
+     [
+      "4",
+      "Bunun için neyi bilmem gerek?",
+      "Eksikse önce bunlar otursun"
+     ]
+    ],
+    [
+     "c",
+     [
+      "*1–31 arası sayılar*: 21 = *einundzwanzig* (“bir-ve-yirmi”: birler önce gelir), 31 = *einunddreißig*.",
+      "*12 ay* (hepsi *der*): Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember.",
+      "*Zaman edatları*: *am* + gün ya da tarih (am Montag, am 3. Mai) · *im* + ay (im Mai) · *um* + saat (um 9 Uhr).",
+      "*am = an + dem*: içinde *dem* var, yani Dativ. Tarihin sonundaki *-en* buradan gelir."
+     ]
+    ],
+    [
+     "h",
+     [
+      "5",
+      "Ne ezberleyeceğim?",
+      "Hepsi bu: 6 satır"
+     ]
+    ],
+    [
+     "d",
+     [
+      "1–19 → sayı + *te* · 20 ve üstü → sayı + *ste*",
+      "Özel dört: *erste* · *dritte* · *siebte* · *achte* (tek t)",
+      "“Heute ist *der dritte* Mai.” → *-e* (yalnız bu cümlede)",
+      "*am · vom · zum · bis zum · seit dem · ab dem · den* → *dritten* (-en)",
+      "*Der Wievielte ist heute?* = Bugün ayın kaçı?",
+      "Yıl: 1990 = *neunzehnhundertneunzig* · 2026 = *zweitausendsechsundzwanzig*"
+     ]
+    ],
+    [
+     "h",
+     [
+      "6",
+      "Nasıl kolay ezberlerim?",
+      "Hafıza ipuçları ve günde 5 dakika"
+     ]
+    ],
+    [
+     "m",
+     [
+      "Bir, üç, yedi: kuralı deldi",
+      "*erste, dritte, siebte* kuralı bozar: “einste, dreite, siebente” değil. Sekizde t zaten var: *acht* + e = *achte*."
+     ]
+    ],
+    [
+     "m",
+     [
+      "20 ve üSTü → -ST",
+      "“üstü” kelimesinde *st* var: 20 ve üstü sayılara *-ste* gelir: zwanzig*ste*, dreißig*ste*."
+     ]
+    ],
+    [
+     "m",
+     [
+      "wie viel + te = wievielte",
+      "*wie viel* = kaç, *-te* = -ıncı → *wievielte* = kaçıncı. Soruyu hatırlarsan kural da gelir: sayı + te."
+     ]
+    ],
+    [
+     "m",
+     [
+      "“ist” kısa, edat uzun",
+      "*Heute ist der dritte* Mai: edat yok, kısa ek *-e*. *Am / vom / zum dritten*: edat var, uzun ek *-en*."
+     ]
+    ],
+    [
+     "s",
+     "Her gün 5 dakika"
+    ],
+    [
+     "pl",
+     [
+      [
+       "Her sabah",
+       "Tarihi sesli söyle: “Heute ist Freitag, der achtzehnte Dezember.” Sonra “Morgen ist …”, “Gestern war …”. Bir haftada 21 tarih söylemiş olursun."
+      ],
+      [
+       "Bir kez",
+       "Deftere 3 sütun yaz: *3.* · *dritte* · *am dritten*. 1’den 31’e kadar. Sonra 2. ve 3. sütunu kapat, sesli söyle."
+      ],
+      [
+       "Bir kez",
+       "Ailenin 5 doğum gününü yaz: “Meine Mutter hat am … Geburtstag.” Kendi tarihlerin daha kolay kalır."
+      ],
+      [
+       "Dinlerken",
+       "13 ile 30’a dikkat: *dreizehnten* (13.) ≠ *dreißigsten* (30.)."
+      ]
+     ]
+    ],
+    [
+     "s",
+     "Kendini dene"
+    ],
+    [
+     "q",
+     [
+      "Heute ist der ___ Juni. (1.)",
+      "Heute ist der erste Juni."
+     ]
+    ],
+    [
+     "q",
+     [
+      "Wir fahren am ___ August. (7.)",
+      "Wir fahren am siebten August."
+     ]
+    ],
+    [
+     "q",
+     [
+      "Der Kurs geht vom ___ bis zum ___ März. (3. / 20.)",
+      "Der Kurs geht vom dritten bis zum zwanzigsten März."
+     ]
+    ],
+    [
+     "q",
+     [
+      "Ich wohne im ___ Stock. (8.)",
+      "Ich wohne im achten Stock."
+     ]
+    ],
+    [
+     "q",
+     [
+      "Der ___ ist heute? – Heute ist der 31. Mai.",
+      "Der Wievielte ist heute? – Heute ist der einunddreißigste Mai."
+     ]
+    ],
+    [
+     "q",
+     [
+      "Bitte antworten Sie bis zum ___ Januar. (12.)",
+      "Bitte antworten Sie bis zum zwölften Januar."
+     ]
+    ],
+    [
+     "q",
+     [
+      "Heute haben wir den ___ Mai. (21.)",
+      "Heute haben wir den einundzwanzigsten Mai."
+     ]
+    ],
+    [
+     "q",
+     [
+      "Ich bin ___ geboren. (1995)",
+      "Ich bin neunzehnhundertfünfundneunzig geboren."
+     ]
+    ]
+   ]
+  },
+  {
+   "k": "b",
+   "n": "B · Türkçeden köprü",
+   "d": "Bildiğin Türkçeden Almancaya geçerek",
+   "t": "Tarihi Türkçeden Almancaya taşı",
+   "b": [
+    [
+     "h",
+     [
+      "1",
+      "Bunu zaten biliyorsun",
+      "Türkçede sıra sayısı"
+     ]
+    ],
+    [
+     "p",
+     "Türkçede sayıya *-(i)nci* eklersen sıra sayısı olur: bir → *birinci*, üç → *üçüncü*. Almanca da aynısını yapar: sayıya *-te* ekler. Tek fark: ondan sonra der/die/das ve küçük bir ek gelir."
+    ],
+    [
+     "b",
+     [
+      "iki → ikinci",
+      "zwei → *zweite*",
+      "sayı + te"
+     ]
+    ],
+    [
+     "b",
+     [
+      "dört → dördüncü",
+      "vier → *vierte*",
+      "sayı + te"
+     ]
+    ],
+    [
+     "b",
+     [
+      "on dokuz → on dokuzuncu",
+      "neunzehn → *neunzehnte*",
+      "19’a kadar: sayı + te"
+     ]
+    ],
+    [
+     "b",
+     [
+      "yirmi → yirminci",
+      "zwanzig → *zwanzigste*",
+      "20’den sonra: sayı + ste"
+     ]
+    ],
+    [
+     "b",
+     [
+      "bir → birinci",
+      "eins → *erste*",
+      "özel"
+     ]
+    ],
+    [
+     "b",
+     [
+      "üç → üçüncü",
+      "drei → *dritte*",
+      "özel"
+     ]
+    ],
+    [
+     "b",
+     [
+      "yedi → yedinci",
+      "sieben → *siebte*",
+      "özel"
+     ]
+    ],
+    [
+     "b",
+     [
+      "sekiz → sekizinci",
+      "acht → *achte*",
+      "tek t"
+     ]
+    ],
+    [
+     "k",
+     "Türkçe: sayı + *-inci*. Almanca: sayı + *te* (1–19), sayı + *ste* (20 ve üstü). Özel dört: *erste, dritte, siebte, achte*."
+    ],
+    [
+     "h",
+     [
+      "2",
+      "Asıl fark: tarih",
+      "Türkçe düz sayı, Almanca sıra sayısı"
+     ]
+    ],
+    [
+     "p",
+     "Türkçede “3 Mayıs” deriz; sayı düzdür. Almanca “Mayıs’ın üçüncüsü” der: *der dritte Mai*. Yazarken sayının yanına nokta konur: *3. Mai*. Türkçede de *3. kat* “üçüncü kat” diye okunur; aynı mantık."
+    ],
+    [
+     "b",
+     [
+      "Bugün ayın kaçı?",
+      "*Der Wievielte* ist heute?",
+      "kaçıncı = wievielte"
+     ]
+    ],
+    [
+     "b",
+     [
+      "Bugün 3 Mayıs.",
+      "Heute ist *der dritte* Mai.",
+      "“ist” ile: -e"
+     ]
+    ],
+    [
+     "b",
+     [
+      "3 Mayıs’ta",
+      "*am dritten* Mai",
+      "-ta = am … -en"
+     ]
+    ],
+    [
+     "b",
+     [
+      "1 Mayıs’tan 5 Mayıs’a kadar",
+      "*vom ersten bis zum fünften* Mai",
+      "-tan = vom · -a kadar = bis zum"
+     ]
+    ],
+    [
+     "b",
+     [
+      "15 Ağustos’tan beri",
+      "*seit dem fünfzehnten* August",
+      "-tan beri = seit dem"
+     ]
+    ],
+    [
+     "b",
+     [
+      "10 Ocak’a kadar",
+      "*bis zum zehnten* Januar",
+      "-a kadar = bis zum"
+     ]
+    ],
+    [
+     "b",
+     [
+      "Toplantıyı ayın 12’sine aldık.",
+      "Wir haben das Treffen *auf den zwölften* verschoben.",
+      "auf den … -en"
+     ]
+    ],
+    [
+     "k",
+     "Türkçede hâl eki tarihin sonuna gelir: *-ta, -tan, -a kadar*. Almancada önüne edat gelir: *am, vom, bis zum*. Sıra sayısı da *-en* alır. Yalnız “Heute ist der …” cümlesinde *-e*."
+    ],
+    [
+     "h",
+     [
+      "3",
+      "Türkçe cümle → Almanca cümle",
+      "Günlük hayattan ve sınavdan"
+     ]
+    ],
+    [
+     "x",
+     [
+      "Ich habe am dritten Mai Geburtstag.",
+      "Doğum günüm 3 Mayıs’ta."
+     ]
+    ],
+    [
+     "x",
+     [
+      "Der Termin ist am Dienstag, dem zwölften Januar, um 10 Uhr.",
+      "Randevu 12 Ocak Salı, saat 10’da."
+     ]
+    ],
+    [
+     "x",
+     [
+      "Ich bin vom 22. bis zum 30. Dezember im Urlaub.",
+      "22–30 Aralık arası izindeyim."
+     ]
+    ],
+    [
+     "x",
+     [
+      "Die Praxis ist im dritten Stock.",
+      "Muayenehane üçüncü katta."
+     ]
+    ],
+    [
+     "x",
+     [
+      "Ich bin zum ersten Mal in Hamburg.",
+      "İlk kez Hamburg’dayım."
+     ]
+    ],
+    [
+     "x",
+     [
+      "Erstens ist das Zimmer zu klein, zweitens ist es zu teuer.",
+      "Birincisi oda çok küçük, ikincisi çok pahalı."
+     ]
+    ],
+    [
+     "x",
+     [
+      "Ich bin 1990 geboren.",
+      "1990’da doğdum. (“in 1990” denmez)"
+     ]
+    ],
+    [
+     "h",
+     [
+      "4",
+      "Önce bunları bil",
+      "Eksikse önce bunlara bak"
+     ]
+    ],
+    [
+     "c",
+     [
+      "*1–31 arası sayılar*: 21 = *einundzwanzig* (“bir-ve-yirmi”: birler önce gelir), 31 = *einunddreißig*.",
+      "*12 ay* (hepsi *der*): Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember.",
+      "*Zaman edatları*: *am* + gün ya da tarih (am Montag, am 3. Mai) · *im* + ay (im Mai) · *um* + saat (um 9 Uhr).",
+      "*am = an + dem*: içinde *dem* var, yani Dativ. Tarihin sonundaki *-en* buradan gelir."
+     ]
+    ],
+    [
+     "h",
+     [
+      "5",
+      "Ezber kartı",
+      "Deftere bunu yaz, gerisi gelir"
+     ]
+    ],
+    [
+     "d",
+     [
+      "1–19 → sayı + *te* · 20 ve üstü → sayı + *ste*",
+      "Özel dört: *erste* · *dritte* · *siebte* · *achte* (tek t)",
+      "“Heute ist *der dritte* Mai.” → *-e* (yalnız bu cümlede)",
+      "*am · vom · zum · bis zum · seit dem · ab dem · den* → *dritten* (-en)",
+      "*Der Wievielte ist heute?* = Bugün ayın kaçı?",
+      "Yıl: 1990 = *neunzehnhundertneunzig* · 2026 = *zweitausendsechsundzwanzig*"
+     ]
+    ],
+    [
+     "m",
+     [
+      "Türkçe anahtar",
+      "*kaçıncı = wievielte*: wie viel = kaç, -te = -ıncı. Soruyu hatırlarsan kural da gelir."
+     ]
+    ],
+    [
+     "m",
+     [
+      "Bir, üç, yedi: kuralı deldi",
+      "*erste, dritte, siebte* kuralı bozar: “einste, dreite, siebente” değil. Sekizde t zaten var: *acht* + e = *achte*."
+     ]
+    ],
+    [
+     "m",
+     [
+      "-ta duyduğun yerde -en",
+      "Türkçede *-ta / -tan / -a kadar* olan her tarihte Almancada sona *-en* gelir: am dritt*en*, vom erst*en*, bis zum zehnt*en*."
+     ]
+    ],
+    [
+     "s",
+     "Kendini dene: Türkçeden çevir"
+    ],
+    [
+     "q",
+     [
+      "3 Mayıs’ta",
+      "am dritten Mai"
+     ]
+    ],
+    [
+     "q",
+     [
+      "Bugün 1 Haziran.",
+      "Heute ist der erste Juni."
+     ]
+    ],
+    [
+     "q",
+     [
+      "7 Ağustos’ta gidiyoruz.",
+      "Wir fahren am siebten August."
+     ]
+    ],
+    [
+     "q",
+     [
+      "20 Mart’a kadar",
+      "bis zum zwanzigsten März"
+     ]
+    ],
+    [
+     "q",
+     [
+      "Sekizinci katta oturuyorum.",
+      "Ich wohne im achten Stock."
+     ]
+    ],
+    [
+     "q",
+     [
+      "Bugün ayın kaçı?",
+      "Der Wievielte ist heute?"
+     ]
+    ],
+    [
+     "q",
+     [
+      "13 Ekim’den beri",
+      "seit dem dreizehnten Oktober"
+     ]
+    ]
+   ]
+  },
+  {
+   "k": "c",
+   "n": "C · Sınav ve durumlar",
+   "d": "Önce nerede kullanacağın, sonra kural",
+   "t": "Tarih: sınavda ve hayatta nerede karşına çıkar?",
+   "b": [
+    [
+     "h",
+     [
+      "1",
+      "Bu konu ne?",
+      "Bir cümlede"
+     ]
+    ],
+    [
+     "p",
+     "*Ordinalzahlen* = sıra sayıları (birinci, ikinci…), *Datum* = tarih. Almancada tarih sıra sayısıyla söylenir: *am dritten Mai* = 3 Mayıs’ta. B1 sınavının her bölümünde tarih geçer; yanlış duyarsan soruyu kaçırırsın."
+    ],
+    [
+     "h",
+     [
+      "2",
+      "6 durum, 6 kalıp",
+      "Önce kullan, sonra kurala bak"
+     ]
+    ],
+    [
+     "u",
+     [
+      "📞 Randevu",
+      "Hören · Sprechen",
+      [
+       "Haben Sie *am Dienstag, dem zwölften*, Zeit?",
+       "Wir müssen den Termin *auf den fünfzehnten* verschieben."
+      ],
+      "Salı, ayın 12’sinde vaktiniz var mı? · Randevuyu 15’ine almamız gerek."
+     ]
+    ],
+    [
+     "u",
+     [
+      "🎂 Doğum günü",
+      "Sprechen · tanışma",
+      [
+       "Wann hast du Geburtstag? – *Am dritten* Mai.",
+       "Ich bin *am 3. Mai 1990* geboren."
+      ],
+      "Doğum günün ne zaman? – 3 Mayıs’ta. · 3 Mayıs 1990’da doğdum."
+     ]
+    ],
+    [
+     "u",
+     [
+      "✉️ E-posta",
+      "Schreiben",
+      [
+       "Köln, *den 18. Dezember* 2026",
+       "Ich bin *vom 22. bis zum 30.* Dezember im Urlaub."
+      ],
+      "Mektubun başı · 22–30 Aralık arası izindeyim."
+     ]
+    ],
+    [
+     "u",
+     [
+      "📄 İlan, form",
+      "Lesen",
+      [
+       "Anmeldung *bis zum 15. Januar*",
+       "gültig *ab dem 1. März*",
+       "Geburtsdatum: 03.05.1990"
+      ],
+      "15 Ocak’a kadar kayıt · 1 Mart’tan itibaren geçerli · doğum tarihi"
+     ]
+    ],
+    [
+     "u",
+     [
+      "🏢 Bina",
+      "Hören",
+      [
+       "Die Praxis ist *im dritten* Stock.",
+       "Der Kurs ist *im ersten* Stock, Raum 104."
+      ],
+      "Muayenehane üçüncü katta. · Erdgeschoss = zemin kat."
+     ]
+    ],
+    [
+     "u",
+     [
+      "🗣️ Sıralama",
+      "Schreiben · Sprechen",
+      [
+       "*Erstens* ist es billig, *zweitens* ist es nah.",
+       "Ich mache das *zum ersten* Mal."
+      ],
+      "Birincisi ucuz, ikincisi yakın. · Bunu ilk kez yapıyorum."
+     ]
+    ],
+    [
+     "h",
+     [
+      "3",
+      "Kural: bir dakikalık",
+      "Bu kadarı yetiyor"
+     ]
+    ],
+    [
+     "th",
+     [
+      "Ne?",
+      "Nasıl?",
+      "Örnek"
+     ]
+    ],
+    [
+     "t",
+     [
+      "1–19",
+      "sayı + *te*",
+      "zweite, vierte, zwölfte, neunzehnte"
+     ]
+    ],
+    [
+     "t",
+     [
+      "20 ve üstü",
+      "sayı + *ste*",
+      "zwanzigste, einunddreißigste"
+     ]
+    ],
+    [
+     "t",
+     [
+      "Özel",
+      "ezberle",
+      "*erste, dritte, siebte, achte*"
+     ]
+    ],
+    [
+     "t",
+     [
+      "“Heute ist …” cümlesi",
+      "*-e*",
+      "Heute ist *der dritte* Mai."
+     ]
+    ],
+    [
+     "t",
+     [
+      "am, vom, zum, bis zum, seit, ab, den",
+      "*-en*",
+      "*am dritten* · *vom ersten bis zum fünften*"
+     ]
+    ],
+    [
+     "h",
+     [
+      "4",
+      "Sınav tuzakları",
+      "Hören’de en çok buralarda puan kaçar"
+     ]
+    ],
+    [
+     "n",
+     "*dreizehnten* (13.) ile *dreißigsten* (30.) çok benzer. *-zehn* = 13–19, *-ßig / -zig* = 20, 30."
+    ],
+    [
+     "n",
+     "Duyuruda iki tarih geçerse doğru cevap genelde *değişen* tarihtir: “… nicht am zwölften, sondern *am fünfzehnten*.” *verschoben auf* + yeni tarih."
+    ],
+    [
+     "n",
+     "Tarih ile saati karıştırma: *am zwölften* (ayın 12’sinde) ≠ *um zwölf* (saat 12’de)."
+    ],
+    [
+     "n",
+     "Rakamla söylenen ay: *am 3.5.* = “am dritten Fünften” (3 Mayıs). Böyle de duyabilirsin."
+    ],
+    [
+     "h",
+     [
+      "5",
+      "Önce bunları bil",
+      "Eksikse önce bunlar"
+     ]
+    ],
+    [
+     "c",
+     [
+      "*1–31 arası sayılar*: 21 = *einundzwanzig* (“bir-ve-yirmi”: birler önce gelir), 31 = *einunddreißig*.",
+      "*12 ay* (hepsi *der*): Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember.",
+      "*Zaman edatları*: *am* + gün ya da tarih (am Montag, am 3. Mai) · *im* + ay (im Mai) · *um* + saat (um 9 Uhr).",
+      "*am = an + dem*: içinde *dem* var, yani Dativ. Tarihin sonundaki *-en* buradan gelir."
+     ]
+    ],
+    [
+     "h",
+     [
+      "6",
+      "Ezber: 7 günde, günde 5 dakika",
+      "Ne ezberleyeceğim, nasıl?"
+     ]
+    ],
+    [
+     "d",
+     [
+      "1–19 → sayı + *te* · 20 ve üstü → sayı + *ste*",
+      "Özel dört: *erste* · *dritte* · *siebte* · *achte* (tek t)",
+      "“Heute ist *der dritte* Mai.” → *-e* (yalnız bu cümlede)",
+      "*am · vom · zum · bis zum · seit dem · ab dem · den* → *dritten* (-en)",
+      "*Der Wievielte ist heute?* = Bugün ayın kaçı?",
+      "Yıl: 1990 = *neunzehnhundertneunzig* · 2026 = *zweitausendsechsundzwanzig*"
+     ]
+    ],
+    [
+     "pl",
+     [
+      [
+       "1. gün",
+       "Kural ve özel dört. Deftere 1–31 tablosu: *3.* · *dritte* · *am dritten*."
+      ],
+      [
+       "2. gün",
+       "Tabloyu kapat, 1–31’i sesli say. Özel olanları vurgula: ERSTE, zweite, DRITTE … SIEBTE, ACHTE."
+      ],
+      [
+       "3. gün",
+       "5 kalıp: Der Wievielte ist heute? · Wann? · Von wann bis wann? · Bis wann? · Seit wann?"
+      ],
+      [
+       "4. gün",
+       "Ailenin doğum günleri: “Mein Bruder hat am … Geburtstag.”"
+      ],
+      [
+       "5. gün",
+       "Hören tuzağı: 13/30. Kendin söyle, yazarak kontrol et."
+      ],
+      [
+       "6. gün",
+       "Kısa bir e-posta yaz: iki tarih ve bir “vom … bis zum …”."
+      ],
+      [
+       "7. gün",
+       "Hızlı test. Yanlışlarını deftere yaz."
+      ]
+     ]
+    ],
+    [
+     "m",
+     [
+      "Her sabah 10 saniye",
+      "“Heute ist Freitag, der achtzehnte Dezember.” Hafta sonunda 7 farklı tarihi söylemiş olursun."
+     ]
+    ],
+    [
+     "m",
+     [
+      "Bir, üç, yedi: kuralı deldi",
+      "*erste, dritte, siebte* kuralı bozar: “einste, dreite, siebente” değil. Sekizde t zaten var: *acht* + e = *achte*."
+     ]
+    ],
+    [
+     "m",
+     [
+      "20 ve üSTü → -ST",
+      "“üstü” kelimesinde *st* var: 20 ve üstü sayılara *-ste* gelir: zwanzig*ste*, dreißig*ste*."
+     ]
+    ],
+    [
+     "s",
+     "Hızlı test"
+    ],
+    [
+     "q",
+     [
+      "Haben Sie am ___ Zeit? (Dienstag, 12.)",
+      "Haben Sie am Dienstag, dem zwölften, Zeit?"
+     ]
+    ],
+    [
+     "q",
+     [
+      "Der Termin ist verschoben – auf den ___ . (15.)",
+      "auf den fünfzehnten"
+     ]
+    ],
+    [
+     "q",
+     [
+      "Ich bin vom ___ bis zum ___ Juli weg. (1. / 14.)",
+      "vom ersten bis zum vierzehnten Juli"
+     ]
+    ],
+    [
+     "q",
+     [
+      "Die Wohnung ist im ___ Stock. (3.)",
+      "im dritten Stock"
+     ]
+    ],
+    [
+     "q",
+     [
+      "Hörst du 13. oder 30.? „am dreißigsten“",
+      "30."
+     ]
+    ],
+    [
+     "q",
+     [
+      "Ich mache das zum ___ Mal. (1.)",
+      "zum ersten Mal"
+     ]
+    ]
+   ]
+  }
+ ]
+}
