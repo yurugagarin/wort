@@ -25,7 +25,7 @@
 ["u",["Kafe","",["Das Café, *wo* wir uns kennengelernt haben, gibt es nicht mehr."],"Tanıştığımız kafe artık yok."]],
 ["u",["Yemek","",["Das ist das Beste, *was* ich je gegessen habe."],"Bu şimdiye kadar yediğim en iyi şey."]],
 ["u",["Bilgi","",["Das ist alles, *was* ich darüber weiß."],"Bu konuda bildiğim her şey bu."]],
-["u",["İş","",["Ich habe den Job bekommen, *worauf* ich lange gewartet habe."],"İşi aldım; uzun zamandır bunu bekliyordum."]],
+["u",["İş","",["Ich habe den Job bekommen, *worüber* ich mich sehr freue."],"İşi aldım, buna çok seviniyorum."]],
 ["u",["Arkadaş","",["Sie hat mir beim Umzug geholfen, *wofür* ich ihr sehr dankbar bin."],"Taşınırken bana yardım etti, bunun için ona çok minnettarım."]],
 ["u",["İş arkadaşı","",["Er kommt immer zu spät, *worüber* sich alle ärgern."],"Hep geç geliyor, buna herkes kızıyor."]],
 ["u",["Sevinç","",["Mein Bruder hat die Prüfung bestanden, *was* mich sehr freut."],"Kardeşim sınavı geçti, bu da beni çok sevindiriyor."]],
@@ -71,9 +71,9 @@
 ["t",["!bütün cümle + edat","!*wo(r) + edat*","…, worüber ich mich freue","…, buna seviniyorum"]],
 ["h",["7","Nasıl kolay ezberlerim?","Kelime grupları ve ses kancaları"]],
 ["p","İlk beş kanca kuralı tutuyor; son üçü alışkanlık."],
-["m",["Belirsizden sonra was","*alles, nichts, etwas, vieles* belirsiz kelimeler, artikelleri yok. Artikeli yoksa *was*. *das Buch*’un artikeli var → *das*."]],
+["m",["Belirsizden sonra was","*alles, nichts, etwas, vieles* belirsiz kelimeler, isim değil. Bunlardan sonra *was*. *das Buch* bir isim → *das*."]],
 ["m",["Yer sorusu wo","Soru kelimesi neyse ilgi zamiri o: *Wo wohnst du?* → *die Stadt, wo ich wohne*. *Woher kommst du?* → *das Land, woher ich komme*."]],
-["m",["r köprüsü","İki sesli harf yan yana gelmesin diye araya *r* girer: *wo-r-über, wo-r-auf*. *wo-für*’da gerek yok."]],
+["m",["r köprüsü","İki sesli harf yan yana gelmesin diye araya *r* girer: *wo-r-über, wo-r-auf*. *wo-für*’de gerek yok."]],
 ["m",["Bütün cümle = “bu da”","Türkçede “bu da” diyebiliyorsan *was*: *Er kam, was mich freute.* = Geldi, bu da beni sevindirdi."]],
 ["m",["İngilizce köprüsü","*everything that I know* = *alles, was ich weiß*. *the city where I live* = *die Stadt, wo ich wohne*. İngilizce *where* = *wo*."]],
 ["m",["Günde 10 saniye","Memleketini söyle: *Ich komme aus …, wo …* Bugün seni sevindiren şeyi söyle: *…, was mich freut.*"]],
@@ -85,6 +85,6 @@
 ["w",["Das Buch, was ich lese, ist spannend.","Das Buch, das ich lese, ist spannend.","İsim → das"]],
 ["w",["Er hat gelogen, über was ich mich ärgere.","Er hat gelogen, worüber ich mich ärgere.","Yazıda wo(r) + edat"]],
 ["w",["Er ist gekommen, das mich freut.","Er ist gekommen, was mich freut.","Bütün cümle → was"]],
-["w",["Ich habe den Job bekommen, woauf ich gewartet habe.","Ich habe den Job bekommen, worauf ich gewartet habe.","Sesli harften önce r"]],
+["w",["Ich habe den Job bekommen, woüber ich mich freue.","Ich habe den Job bekommen, worüber ich mich freue.","Sesli harften önce r"]],
 ["w",["Das ist die Stadt, was ich wohne.","Das ist die Stadt, wo ich wohne.","Yer → wo"]]
 ]}
