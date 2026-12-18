@@ -62,7 +62,7 @@
 ["p","İlk beş kanca kuralı tutuyor; son ikisi alışkanlık."],
 ["m",["werden duyunca sona bak","*werden* duyduğunda cümlenin sonuna bak: mastar (*kommen*) → gelecek; sıfat (*müde*) → olmak; Partizip (*gefragt*) → edilgen."]],
 ["m",["Söz = werde","Söz verirken *werde* kullan: *Ich werde dich anrufen.* Güven verir; Türkçedeki “-eceğim” gibi kesin."]],
-["m",["wohl = herhalde","*wird wohl* = “herhalde, muhtemelen”: *Er wird wohl müde sein* = herhalde yorgundur. Geleceği değil, şimdiyi tahmin eder."]],
+["m",["wohl = herhalde","*wird wohl* = “herhalde, muhtemelen”: *Er wird wohl müde sein* = herhalde yorgundur. *wird wohl … sein* çoğunlukla şimdiyi tahmin eder."]],
 ["m",["Yarın + Präsens","Cümlede *morgen, nächste Woche* gibi bir zaman kelimesi varsa Präsens yeter. Almanlar da çoğu zaman böyle konuşur."]],
 ["m",["Mastar birleşik","Ayrılan fiil mastarda birleşir: *Ich werde dich morgen anrufen* (*rufe … an* değil)."]],
 ["m",["Günde 10 saniye","Yarın için bir söz ver: *Morgen werde ich …*"]],
@@ -75,5 +75,5 @@
 ["w",["Ich werde dich morgen rufen an.","Ich werde dich morgen anrufen.","Mastarda ayrılan fiil birleşik"]],
 ["w",["Du wirdst das schaffen.","Du wirst das schaffen.","du wirst"]],
 ["w",["Ich werde zu kommen.","Ich werde kommen.","werden + mastar: zu yok"]],
-["w",["Er wird wohl krank.","Er wird wohl krank sein.","Tahmin: … sein sonda"]]
+["w",["Er wird wohl krank ist.","Er wird wohl krank sein.","Tahmin: werden + … + mastar (sein) sonda"]]
 ]}
